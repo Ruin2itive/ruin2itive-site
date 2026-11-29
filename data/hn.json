@@ -4,18 +4,8 @@
     "label": "hn",
     "source_url": "https://hnrss.org/newest?points=1",
     "take": 2,
-    "built_at": "2026-11-29T03:04:24.371Z"
+    "built_at": "2026-11-29T04:03:48.395Z"
   },
-  "items": [
-    {
-      "title": "Programming Languages Are for Humans",
-      "url": "https://fzakaria.com/2026/11/27/programming-languages-are-for-humans",
-      "date": "2026-11-29T03:03:15.000Z"
-    },
-    {
-      "title": "Keeps – Your Internet, Curated",
-      "url": "https://apps.apple.com/in/app/keeps-your-internet-curated/id6759448141",
-      "date": "2026-11-29T03:02:45.000Z"
-    }
-  ]
+  "error": "HTTP 502",
+  "items": []
 }
