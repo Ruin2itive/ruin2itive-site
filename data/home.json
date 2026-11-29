@@ -1,6 +1,6 @@
 {
-  "updated_iso": "2026-11-29T17:09:11.953Z",
-  "updated_local": "11/29/2026, 5:09:11 PM",
+  "updated_iso": "2026-11-29T18:07:15.882Z",
+  "updated_local": "11/29/2026, 6:07:15 PM",
   "sections": {
     "crypto": [
       {
@@ -36,22 +36,22 @@
     ],
     "hacker": [
       {
+        "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+        "url": "https://arxiv.org/abs/2611.27425",
+        "source": "hn",
+        "time": "11/29/2026, 5:12:02 PM"
+      },
+      {
+        "title": "If you want failover to work well, use it often",
+        "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+        "source": "hn",
+        "time": "11/29/2026, 5:02:54 PM"
+      },
+      {
         "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
         "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
         "source": "hn",
         "time": "11/29/2026, 10:46:31 AM"
-      },
-      {
-        "title": "Your family should have a shared two-factor authentication code",
-        "url": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/",
-        "source": "hn",
-        "time": "11/29/2026, 1:02:00 PM"
-      },
-      {
-        "title": "Perplexity and Cloudflare Decision Models Carry China Bias",
-        "url": "https://www.hirundo.io/blog/perplexity-and-cloudflare-decision-models-carry-china-bias",
-        "source": "hn",
-        "time": "11/29/2026, 3:38:02 PM"
       },
       {
         "title": "Borland's DOS compilers, rebuilt from their own binaries",
@@ -60,10 +60,10 @@
         "time": "11/29/2026, 12:51:39 PM"
       },
       {
-        "title": "Google account banned due to Gemini usage",
-        "url": "https://twitter.com/complex_maths/status/2126864616538165581",
+        "title": "Salesforce: Turning a Freescale Dev Board into a Macintosh",
+        "url": "https://bbenchoff.com/pages/Salesforce.html",
         "source": "hn",
-        "time": "11/29/2026, 2:01:07 PM"
+        "time": "11/29/2026, 4:32:52 PM"
       }
     ],
     "world": [
