@@ -4,18 +4,18 @@
     "label": "hn",
     "source_url": "https://hnrss.org/newest?points=1",
     "take": 2,
-    "built_at": "2026-11-29T06:05:17.846Z"
+    "built_at": "2026-11-29T07:03:29.319Z"
   },
   "items": [
     {
-      "title": "MiniTorch: A DIY teaching library for machine learning engineers",
-      "url": "https://minitorch.github.io/",
-      "date": "2026-11-29T05:57:44.000Z"
+      "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
+      "url": "https://arxiv.org/abs/2609.37693",
+      "date": "2026-11-29T06:58:25.000Z"
     },
     {
-      "title": "Finish engineering – the half AI doesn't make cheap",
-      "url": "https://roderick.dev/writing/2026-11-28-finish-engineering/",
-      "date": "2026-11-29T05:46:39.000Z"
+      "title": "Bare metal bootable Qwen3-0.6B inference in pure x86-64 assembly",
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "date": "2026-11-29T06:50:30.000Z"
     }
   ]
 }
