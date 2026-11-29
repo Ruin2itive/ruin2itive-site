@@ -4,18 +4,8 @@
     "label": "hn",
     "source_url": "https://hnrss.org/newest?points=1",
     "take": 2,
-    "built_at": "2026-11-28T22:02:56.832Z"
+    "built_at": "2026-11-29T00:09:53.885Z"
   },
-  "items": [
-    {
-      "title": "Patiele: A Practical Case of Infrastructure",
-      "url": "https://patiele.io/en/inside-patiele/radical-infrastructure/",
-      "date": "2026-11-28T21:59:54.000Z"
-    },
-    {
-      "title": "Musk Wants AI in Space. It's About Money, Not Mars",
-      "url": "https://www.youtube.com/watch?v=yGuj9rIUfWI",
-      "date": "2026-11-28T21:54:08.000Z"
-    }
-  ]
+  "error": "HTTP 502",
+  "items": []
 }
