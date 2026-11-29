@@ -4,18 +4,8 @@
     "label": "hn",
     "source_url": "https://hnrss.org/newest?points=1",
     "take": 2,
-    "built_at": "2026-11-29T15:02:50.172Z"
+    "built_at": "2026-11-29T16:03:24.295Z"
   },
-  "items": [
-    {
-      "title": "LavaUI – A declarative UI framework in Swift and Linux desktop environment",
-      "url": "https://github.com/nikitapn/LavaUI",
-      "date": "2026-11-29T15:01:19.000Z"
-    },
-    {
-      "title": "Databricks SQL: Serverless, Pro or Classic is a cost decision",
-      "url": "https://medium.com/@yanivleven/serverless-pro-or-classic-your-warehouse-type-is-a-cost-decision-4c6ac7a154d9",
-      "date": "2026-11-29T14:59:53.000Z"
-    }
-  ]
+  "error": "fetch failed",
+  "items": []
 }
