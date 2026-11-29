@@ -1,6 +1,6 @@
 {
-  "updated_iso": "2026-11-29T05:11:36.660Z",
-  "updated_local": "11/29/2026, 5:11:36 AM",
+  "updated_iso": "2026-11-29T06:10:38.569Z",
+  "updated_local": "11/29/2026, 6:10:38 AM",
   "sections": {
     "crypto": [
       {
@@ -42,6 +42,12 @@
         "time": "11/29/2026, 2:24:23 AM"
       },
       {
+        "title": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
+        "url": "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf",
+        "source": "hn",
+        "time": "11/29/2026, 5:43:28 AM"
+      },
+      {
         "title": "Optimizing Rustc's next trait solver",
         "url": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
         "source": "hn",
@@ -58,12 +64,6 @@
         "url": "https://tinysfo.com/",
         "source": "hn",
         "time": "11/28/2026, 8:19:37 PM"
-      },
-      {
-        "title": "The importance of understanding what the fuck is going on",
-        "url": "https://blog.jsbarretto.com/post/understanding",
-        "source": "hn",
-        "time": "11/28/2026, 9:41:36 PM"
       }
     ],
     "world": [
@@ -72,6 +72,12 @@
         "url": "https://www.bbc.co.uk/news/articles/cmlyeqd14d7qo?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
         "time": "Sat, 28 Nov 2026 21:22:56 GMT"
+      },
+      {
+        "title": "The Beach Boys co-founder Mike Love dies aged 85",
+        "url": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo?at_medium=RSS&amp;at_campaign=rss",
+        "source": "world",
+        "time": "Sun, 29 Nov 2026 05:58:50 GMT"
       },
       {
         "title": "Israeli leadership rivals to hold critical talks to break election deadlock",
@@ -90,12 +96,6 @@
         "url": "https://www.bbc.co.uk/news/articles/crp3evzxy71lo?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
         "time": "Sun, 29 Nov 2026 02:37:22 GMT"
-      },
-      {
-        "title": "Burnham's No 10 influencer row shows reach matters - but so does scrutiny",
-        "url": "https://www.bbc.co.uk/news/articles/c6074pyreg2eo?at_medium=RSS&amp;at_campaign=rss",
-        "source": "world",
-        "time": "Sat, 28 Nov 2026 16:18:15 GMT"
       }
     ],
     "projects": [
