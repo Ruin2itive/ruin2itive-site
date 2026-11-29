@@ -4,8 +4,18 @@
     "label": "hn",
     "source_url": "https://hnrss.org/newest?points=1",
     "take": 2,
-    "built_at": "2026-11-29T04:03:48.395Z"
+    "built_at": "2026-11-29T06:05:17.846Z"
   },
-  "error": "HTTP 502",
-  "items": []
+  "items": [
+    {
+      "title": "MiniTorch: A DIY teaching library for machine learning engineers",
+      "url": "https://minitorch.github.io/",
+      "date": "2026-11-29T05:57:44.000Z"
+    },
+    {
+      "title": "Finish engineering – the half AI doesn't make cheap",
+      "url": "https://roderick.dev/writing/2026-11-28-finish-engineering/",
+      "date": "2026-11-29T05:46:39.000Z"
+    }
+  ]
 }
