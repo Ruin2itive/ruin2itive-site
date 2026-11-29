@@ -1,6 +1,6 @@
 {
-  "updated_iso": "2026-11-29T11:09:59.101Z",
-  "updated_local": "11/29/2026, 11:09:59 AM",
+  "updated_iso": "2026-11-29T12:08:55.334Z",
+  "updated_local": "11/29/2026, 12:08:55 PM",
   "sections": {
     "crypto": [
       {
@@ -36,6 +36,12 @@
     ],
     "hacker": [
       {
+        "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+        "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+        "source": "hn",
+        "time": "11/29/2026, 10:46:31 AM"
+      },
+      {
         "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
         "url": "https://arxiv.org/abs/2609.37693",
         "source": "hn",
@@ -58,12 +64,6 @@
         "url": "http://telecom.csail.mit.edu/judy-sammel.html",
         "source": "hn",
         "time": "11/29/2026, 8:37:49 AM"
-      },
-      {
-        "title": "The M-Vave FM-1 FM Synthesizer and the Success of Open Source",
-        "url": "https://www.hashbangcode.com/article/m-vave-fm-1-fm-synthesizer-and-success-open-source",
-        "source": "hn",
-        "time": "11/24/2026, 3:43:52 PM"
       }
     ],
     "world": [
@@ -80,22 +80,22 @@
         "time": "Sun, 29 Nov 2026 08:04:28 GMT"
       },
       {
-        "title": "Huw Edwards says he sometimes regrets pleading guilty to making indecent images of children",
-        "url": "https://www.bbc.co.uk/news/articles/crp3evzxy71lo?at_medium=RSS&amp;at_campaign=rss",
-        "source": "world",
-        "time": "Sun, 29 Nov 2026 11:00:22 GMT"
-      },
-      {
         "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
         "url": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
         "time": "Sun, 29 Nov 2026 08:54:20 GMT"
       },
       {
-        "title": "Former Philippines president's murder trial re-opens memories of violent drug war",
-        "url": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&amp;at_campaign=rss",
+        "title": "Murder suspect was on bail before death of 16-year-old girl in London",
+        "url": "https://www.bbc.co.uk/news/articles/cmze7wzl9z8xo?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Sat, 28 Nov 2026 23:14:55 GMT"
+        "time": "Sun, 29 Nov 2026 11:33:16 GMT"
+      },
+      {
+        "title": "Huw Edwards says he sometimes regrets pleading guilty to making indecent images of children",
+        "url": "https://www.bbc.co.uk/news/articles/crp3evzxy71lo?at_medium=RSS&amp;at_campaign=rss",
+        "source": "world",
+        "time": "Sun, 29 Nov 2026 11:00:22 GMT"
       }
     ],
     "projects": [
