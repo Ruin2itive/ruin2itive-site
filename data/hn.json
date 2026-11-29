@@ -4,18 +4,8 @@
     "label": "hn",
     "source_url": "https://hnrss.org/newest?points=1",
     "take": 2,
-    "built_at": "2026-11-29T20:03:23.010Z"
+    "built_at": "2026-11-29T22:03:09.949Z"
   },
-  "items": [
-    {
-      "title": "Scientists Discover Most Neurons Are Jacks-of-All-Trades",
-      "url": "https://zuckermaninstitute.columbia.edu/upending-decades-debate-scientists-discover-most-neurons-are-jacks-all-trades",
-      "date": "2026-11-29T20:01:32.000Z"
-    },
-    {
-      "title": "What formal verification is in reality",
-      "url": "https://formalverification.fail/",
-      "date": "2026-11-29T20:01:29.000Z"
-    }
-  ]
+  "error": "HTTP 502",
+  "items": []
 }
