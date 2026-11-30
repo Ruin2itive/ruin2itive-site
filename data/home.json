@@ -1,8 +1,20 @@
 {
-  "updated_iso": "2026-11-30T12:17:55.163Z",
-  "updated_local": "11/30/2026, 12:17:55 PM",
+  "updated_iso": "2026-11-30T13:07:26.458Z",
+  "updated_local": "11/30/2026, 1:07:26 PM",
   "sections": {
     "crypto": [
+      {
+        "title": "Morning Minute: AI Encryption Panic—Real or FUD?",
+        "url": "https://decrypt.co/384245/morning-minute-ai-encryption-panic-real-or-fud",
+        "source": "crypto",
+        "time": "Mon, 30 Nov 2026 13:05:45 +0000"
+      },
+      {
+        "title": "Coinbase CEO Says Bitcoin Has &#39;Probably&#39; Bottomed as It Heads for Worst Month Since 2022",
+        "url": "https://decrypt.co/384242/coinbase-ceo-says-bitcoin-has-probably-bottomed-as-it-heads-for-worst-month-since-2022",
+        "source": "crypto",
+        "time": "Mon, 30 Nov 2026 12:42:26 +0000"
+      },
       {
         "title": "Lagging Governments Risk Becoming &#39;Part of the Threat&#39; on Crypto Crime: RUSI",
         "url": "https://decrypt.co/384239/lagging-governments-risk-becoming-part-of-the-threat-on-crypto-crime-rusi",
@@ -20,44 +32,32 @@
         "url": "https://decrypt.co/384229/bitcoin-etfs-worst-month-ever-outflows-top-5-billion",
         "source": "crypto",
         "time": "Sun, 29 Nov 2026 17:01:02 +0000"
-      },
-      {
-        "title": "What Is Qwen? A Guide to Alibaba’s AI Model Family",
-        "url": "https://decrypt.co/resources/what-is-qwen-guide-alibaba-ai-model-family",
-        "source": "crypto",
-        "time": "Sun, 29 Nov 2026 16:01:02 +0000"
-      },
-      {
-        "title": "AI Usage Is Soaring But Spending Has Stalled. Here&#39;s What It Means",
-        "url": "https://decrypt.co/384204/ai-usage-soaring-spending-stalled-openrouter",
-        "source": "crypto",
-        "time": "Sat, 28 Nov 2026 18:01:02 +0000"
       }
     ],
     "hacker": [
+      {
+        "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+        "url": "https://github.com/QuixiAI/nvdriver",
+        "source": "hn",
+        "time": "11/30/2026, 12:24:47 PM"
+      },
+      {
+        "title": "People report Claude sabotages any ML-related projects/tasks",
+        "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
+        "source": "hn",
+        "time": "11/30/2026, 12:09:28 PM"
+      },
+      {
+        "title": "Roc version 0.1.0, eight years in the making",
+        "url": "https://rtfeldman.com/roc-0.1.0",
+        "source": "hn",
+        "time": "11/30/2026, 12:15:41 PM"
+      },
       {
         "title": "Sudoku's Hidden Rule",
         "url": "https://cyrusjavan.com/posts/solving-with-uniqueness/",
         "source": "hn",
         "time": "11/30/2026, 3:49:48 AM"
-      },
-      {
-        "title": "The state of Rust allocators in 2026: stabilised",
-        "url": "https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/",
-        "source": "hn",
-        "time": "11/28/2026, 9:42:09 AM"
-      },
-      {
-        "title": "Post-quantum encryption adoption",
-        "url": "https://radar.cloudflare.com/post-quantum",
-        "source": "hn",
-        "time": "11/29/2026, 11:31:48 PM"
-      },
-      {
-        "title": "Claude and I found a dwarf planet candidate",
-        "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
-        "source": "hn",
-        "time": "11/29/2026, 11:39:37 PM"
       }
     ],
     "world": [
@@ -83,7 +83,7 @@
         "title": "Chancellor to advise households to consider fixing energy prices ahead of January increase",
         "url": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Mon, 30 Nov 2026 11:18:12 GMT"
+        "time": "Mon, 30 Nov 2026 12:22:00 GMT"
       },
       {
         "title": "BBC Sound of 2027: Meet your new favourite artists",
