@@ -4,18 +4,8 @@
     "label": "hn",
     "source_url": "https://hnrss.org/newest?points=1",
     "take": 2,
-    "built_at": "2026-11-30T17:03:02.139Z"
+    "built_at": "2026-11-30T18:04:41.508Z"
   },
-  "items": [
-    {
-      "title": "An Actual End-to-End Encrypted AI Chatbot Has Arrived–Sort Of",
-      "url": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/",
-      "date": "2026-11-30T17:01:59.000Z"
-    },
-    {
-      "title": "AI Science Tracker – what AI found and what scientists tested",
-      "url": "https://aisciencetracker.org/",
-      "date": "2026-11-30T17:01:55.000Z"
-    }
-  ]
+  "error": "HTTP 502",
+  "items": []
 }
