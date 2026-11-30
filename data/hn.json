@@ -4,18 +4,8 @@
     "label": "hn",
     "source_url": "https://hnrss.org/newest?points=1",
     "take": 2,
-    "built_at": "2026-11-30T12:05:15.370Z"
+    "built_at": "2026-11-30T13:03:35.718Z"
   },
-  "items": [
-    {
-      "title": "Remus malware steals Gmail messages via fake Google Sheets extension",
-      "url": "https://www.bleepingcomputer.com/news/security/remus-malware-steals-gmail-messages-via-fake-google-sheets-extension/",
-      "date": "2026-11-30T12:03:20.000Z"
-    },
-    {
-      "title": "State of Software Factories 2026",
-      "url": "https://camplight.net/state-of-software-factories-2026/",
-      "date": "2026-11-30T12:01:25.000Z"
-    }
-  ]
+  "error": "HTTP 502",
+  "items": []
 }
