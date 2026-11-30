@@ -1,8 +1,14 @@
 {
-  "updated_iso": "2026-11-30T19:09:47.346Z",
-  "updated_local": "11/30/2026, 7:09:47 PM",
+  "updated_iso": "2026-11-30T20:06:48.285Z",
+  "updated_local": "11/30/2026, 8:06:48 PM",
   "sections": {
     "crypto": [
+      {
+        "title": "This AI System Automatically Finds Ways to Beat Nation-State Internet Censorship",
+        "url": "https://decrypt.co/384265/ai-system-circumvolve-beat-nation-state-internet-censorship",
+        "source": "crypto",
+        "time": "Mon, 30 Nov 2026 19:36:02 +0000"
+      },
       {
         "title": "SpaceX-Tesla Merger Is Getting Closer—And With It, a $1.8 Billion Bitcoin Pile",
         "url": "https://decrypt.co/384262/spacex-tesla-merger-getting-closer-1-8-billion-bitcoin-pile",
@@ -26,27 +32,9 @@
         "url": "https://decrypt.co/384254/anthropic-crypto-breakthrough-real-bitcoin-safe-cryptography",
         "source": "crypto",
         "time": "Mon, 30 Nov 2026 16:36:27 +0000"
-      },
-      {
-        "title": "&#39;We&#39;re Entering Endgame&#39;: GTA 6 PC Ports Are Nearly Playable",
-        "url": "https://decrypt.co/384250/were-entering-endgame-gta-6-pc-ports-are-nearly-playable",
-        "source": "crypto",
-        "time": "Mon, 30 Nov 2026 16:07:17 +0000"
       }
     ],
     "hacker": [
-      {
-        "title": "A 5090 has more transistors than existed on the planet in 1968",
-        "url": "https://piyh.github.io/transistor-history-vs-flagship-devices/",
-        "source": "hn",
-        "time": "11/30/2026, 6:28:15 PM"
-      },
-      {
-        "title": "Now It Can Be Told",
-        "url": "https://scottaaronson.blog/?p=10405",
-        "source": "hn",
-        "time": "11/30/2026, 6:22:27 PM"
-      },
       {
         "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
         "url": "https://github.com/QuixiAI/nvdriver",
@@ -54,16 +42,28 @@
         "time": "11/30/2026, 12:24:47 PM"
       },
       {
-        "title": "I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
+        "title": "Cryptanalytic result from Anthropic: paper title leaked",
+        "url": "https://twitter.com/justalexoki/status/2127397764250456277",
+        "source": "hn",
+        "time": "11/30/2026, 3:41:36 PM"
+      },
+      {
+        "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
+        "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
+        "source": "hn",
+        "time": "11/30/2026, 6:11:45 PM"
+      },
+      {
+        "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
         "url": "https://weights-as-code.pages.dev/",
         "source": "hn",
         "time": "11/30/2026, 1:00:19 PM"
       },
       {
-        "title": "People must remain in control of the future",
-        "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+        "title": "A 5090 has more transistors than existed on the planet in 1972",
+        "url": "https://piyh.github.io/transistor-history-vs-flagship-devices/",
         "source": "hn",
-        "time": "11/30/2026, 6:49:06 PM"
+        "time": "11/30/2026, 6:28:15 PM"
       }
     ],
     "world": [
@@ -92,10 +92,10 @@
         "time": "Mon, 30 Nov 2026 17:08:12 GMT"
       },
       {
-        "title": "Two men plead guilty to burglary at home of William and Catherine",
-        "url": "https://www.bbc.co.uk/news/articles/cqm25l1m7rl5o?at_medium=RSS&amp;at_campaign=rss",
+        "title": "PM says Channel 4 must 'listen carefully' to abuse victims over Huw Edwards film",
+        "url": "https://www.bbc.co.uk/news/articles/c9ly4zz6vr22o?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Mon, 30 Nov 2026 17:46:27 GMT"
+        "time": "Mon, 30 Nov 2026 14:36:25 GMT"
       }
     ],
     "projects": [
