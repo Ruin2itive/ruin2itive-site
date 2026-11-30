@@ -4,8 +4,18 @@
     "label": "hn",
     "source_url": "https://hnrss.org/newest?points=1",
     "take": 2,
-    "built_at": "2026-11-30T10:03:38.416Z"
+    "built_at": "2026-11-30T11:03:18.159Z"
   },
-  "error": "HTTP 502",
-  "items": []
+  "items": [
+    {
+      "title": "GitHub Action that shows what a Dependabot PR breaks in your Java code",
+      "url": "https://github.com/gilware/bumpwise-action",
+      "date": "2026-11-30T11:02:03.000Z"
+    },
+    {
+      "title": "Keep It SSA, Stupid",
+      "url": "https://fzakaria.com/2026/11/28/keep-it-ssa-stupid",
+      "date": "2026-11-30T11:01:53.000Z"
+    }
+  ]
 }
