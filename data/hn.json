@@ -4,18 +4,8 @@
     "label": "hn",
     "source_url": "https://hnrss.org/newest?points=1",
     "take": 2,
-    "built_at": "2026-12-01T18:22:44.869Z"
+    "built_at": "2026-12-02T15:21:56.390Z"
   },
-  "items": [
-    {
-      "title": "Show HN: Fretlark – Open-source Guitar Pro alternative with shareable tabs",
-      "url": "https://fretlark.com/",
-      "date": "2026-12-01T18:22:12.000Z"
-    },
-    {
-      "title": "AWS Greenlight creates proven rules and boundaries that agents can't work around",
-      "url": "https://www.aboutamazon.com/news/aws/aws-greenlight-automated-reasoning-ai-agents",
-      "date": "2026-12-01T18:21:08.000Z"
-    }
-  ]
+  "error": "This operation was aborted",
+  "items": []
 }
