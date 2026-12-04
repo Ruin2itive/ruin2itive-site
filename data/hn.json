@@ -4,8 +4,18 @@
     "label": "hn",
     "source_url": "https://hnrss.org/newest?points=1",
     "take": 2,
-    "built_at": "2026-12-03T17:40:58.317Z"
+    "built_at": "2026-12-04T09:25:10.213Z"
   },
-  "error": "HTTP 502",
-  "items": []
+  "items": [
+    {
+      "title": "Euclyd takes aim at Nvidia with 100x more efficient AI chip",
+      "url": "https://ioplus.nl/en/posts/euclyd-takes-aim-at-nvidia-with-100x-more-efficient-ai-chip",
+      "date": "2026-12-04T09:20:56.000Z"
+    },
+    {
+      "title": "Show HN: Oh-My-CPA – dashboard for all AI subscriptions (usage, cost, quotas)",
+      "url": "https://github.com/WizisCool/oh-my-cpa",
+      "date": "2026-12-04T09:20:05.000Z"
+    }
+  ]
 }
