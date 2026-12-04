@@ -1,6 +1,6 @@
 {
-  "updated_iso": "2026-12-04T09:28:04.068Z",
-  "updated_local": "12/4/2026, 9:28:04 AM",
+  "updated_iso": "2026-12-04T09:53:12.129Z",
+  "updated_local": "12/4/2026, 9:53:12 AM",
   "sections": {
     "crypto": [
       {
@@ -36,28 +36,28 @@
     ],
     "hacker": [
       {
-        "title": "Intellectual Debt After Generative AI",
-        "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-        "source": "hn",
-        "time": "12/4/2026, 7:24:44 AM"
-      },
-      {
         "title": "Keeping HTTPS Connections Safe in Chrome",
         "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
         "source": "hn",
         "time": "12/4/2026, 5:16:56 AM"
       },
       {
+        "title": "How I almost found the eMudhra d=4 Private Key",
+        "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
+        "source": "hn",
+        "time": "12/4/2026, 9:15:31 AM"
+      },
+      {
+        "title": "Intellectual Debt After Generative AI",
+        "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+        "source": "hn",
+        "time": "12/4/2026, 7:24:44 AM"
+      },
+      {
         "title": "Future of Software Is Open Source",
         "url": "https://bexx.io/post/future-of-software-is-open-source/",
         "source": "hn",
         "time": "12/4/2026, 6:34:56 AM"
-      },
-      {
-        "title": "I quit big tech to build with AI",
-        "url": "https://drawsolve.com/blog/building-with-ai",
-        "source": "hn",
-        "time": "12/4/2026, 12:55:48 AM"
       },
       {
         "title": "Memtest86 v9.10 adds NUMA support for multi-socket servers",
@@ -86,16 +86,16 @@
         "time": "Fri, 04 Dec 2026 05:59:48 GMT"
       },
       {
-        "title": "Bitcoin hits two-year low over AI encryption fears",
-        "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&amp;at_campaign=rss",
-        "source": "world",
-        "time": "Fri, 04 Dec 2026 08:48:49 GMT"
-      },
-      {
         "title": "Five dead in serious incident at Russian nuclear centre, officials say",
         "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
         "time": "Fri, 04 Dec 2026 09:21:24 GMT"
+      },
+      {
+        "title": "Bitcoin hits two-year low over AI encryption fears",
+        "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&amp;at_campaign=rss",
+        "source": "world",
+        "time": "Fri, 04 Dec 2026 09:37:17 GMT"
       }
     ],
     "projects": [
