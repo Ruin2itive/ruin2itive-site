@@ -1,8 +1,26 @@
 {
-  "updated_iso": "2026-12-05T10:28:49.303Z",
-  "updated_local": "12/5/2026, 10:28:49 AM",
+  "updated_iso": "2026-12-05T19:03:57.570Z",
+  "updated_local": "12/5/2026, 7:03:57 PM",
   "sections": {
     "crypto": [
+      {
+        "title": "Ripple CEO Says 2028 &#39;No Longer Soon Enough&#39; for Quantum-Safe XRP",
+        "url": "https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp",
+        "source": "crypto",
+        "time": "Sat, 05 Dec 2026 17:01:02 +0000"
+      },
+      {
+        "title": "If an AI Helps Hack Your Company, Who Pays? Big Companies Don’t Really Know",
+        "url": "https://decrypt.co/384639/if-ai-helps-hack-your-company-who-pays-big-companies",
+        "source": "crypto",
+        "time": "Sat, 05 Dec 2026 16:01:02 +0000"
+      },
+      {
+        "title": "From Bitcoin to Zcash: How Crypto Projects Are Moving to Go Quantum-Safe",
+        "url": "https://decrypt.co/384554/from-bitcoin-to-zcash-how-crypto-projects-are-moving-to-go-quantum-safe",
+        "source": "crypto",
+        "time": "Sat, 05 Dec 2026 14:01:04 +0000"
+      },
       {
         "title": "Trump Media Could Get Rekt as Bitcoin Breaches Estimated Loan Liquidation Levels",
         "url": "https://decrypt.co/384617/trump-media-could-get-rekt-bitcoin-breaches-estimated-loan-liquidation",
@@ -14,27 +32,27 @@
         "url": "https://decrypt.co/384615/cftc-draws-line-sports-betting-contracts-prediction-market-rule",
         "source": "crypto",
         "time": "Fri, 04 Dec 2026 21:05:03 +0000"
-      },
-      {
-        "title": "Cathie Wood’s ARK Buys $37 Million in Crypto Stocks, Bitcoin ETF as Market Crashes",
-        "url": "https://decrypt.co/384602/cathie-woods-ark-buys-37-million-crypto-stocks-bitcoin-etf",
-        "source": "crypto",
-        "time": "Fri, 04 Dec 2026 20:06:06 +0000"
-      },
-      {
-        "title": "Bitcoin Crashes Below $50K as Crypto Fear Hits Record Low: What&#39;s Next?",
-        "url": "https://decrypt.co/384578/bitcoin-price-crashes-below-50k-crypto-fear-hits-record-low",
-        "source": "crypto",
-        "time": "Fri, 04 Dec 2026 18:44:59 +0000"
-      },
-      {
-        "title": "Elon Musk Says Bitcoin Faces &#39;No Immediate Risk&#39; From AI as Crypto Security Fears Mount",
-        "url": "https://decrypt.co/384573/elon-muskbitcoin-faces-no-immediate-risk-ai-crypto-security-fears",
-        "source": "crypto",
-        "time": "Fri, 04 Dec 2026 18:15:47 +0000"
       }
     ],
     "hacker": [
+      {
+        "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+        "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+        "source": "hn",
+        "time": "12/5/2026, 5:22:31 PM"
+      },
+      {
+        "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+        "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+        "source": "hn",
+        "time": "12/5/2026, 12:51:07 PM"
+      },
+      {
+        "title": "Mistral Vibe: The coding agent for chonky codebases",
+        "url": "https://mistral.ai/products/vibe/",
+        "source": "hn",
+        "time": "12/5/2026, 3:38:36 PM"
+      },
       {
         "title": "Google Play Integrity locks out alternative operating systems",
         "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
@@ -42,36 +60,30 @@
         "time": "12/5/2026, 6:44:19 AM"
       },
       {
-        "title": "My OpenAI Dot made a discovery without me asking",
-        "url": "https://echo.ls/dots-cwc/",
+        "title": "Why not rewrite ESLint in Rust?",
+        "url": "https://github.com/eslint/eslint/discussions/21626",
         "source": "hn",
-        "time": "12/5/2026, 12:32:42 AM"
-      },
-      {
-        "title": "BetterSPICE is a free, open-source SPICE circuit simulator",
-        "url": "https://bspicesim.com/",
-        "source": "hn",
-        "time": "12/5/2026, 4:52:49 AM"
-      },
-      {
-        "title": "What broke when I enabled PQC for Git and SSH",
-        "url": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
-        "source": "hn",
-        "time": "12/5/2026, 4:34:53 AM"
-      },
-      {
-        "title": "Making cement in seconds just needs a big microwave",
-        "url": "https://arstechnica.com/science/2026/12/making-cement-in-seconds-just-needs-a-really-big-microwave/",
-        "source": "hn",
-        "time": "12/2/2026, 12:13:24 AM"
+        "time": "12/5/2026, 1:19:55 PM"
       }
     ],
     "world": [
       {
+        "title": "MI6 chief accuses Russia of sabotage, assassinations and cyber attacks",
+        "url": "https://www.bbc.co.uk/news/articles/c63rgz4d957qo?at_medium=RSS&amp;at_campaign=rss",
+        "source": "world",
+        "time": "Sat, 05 Dec 2026 12:57:42 GMT"
+      },
+      {
         "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
         "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Sat, 05 Dec 2026 06:57:02 GMT"
+        "time": "Sat, 05 Dec 2026 10:59:40 GMT"
+      },
+      {
+        "title": "Man Utd game goes ahead after fan protest blocked team bus",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cqn0de2xn63wo?at_medium=RSS&amp;at_campaign=rss",
+        "source": "world",
+        "time": "Sat, 05 Dec 2026 16:38:39 GMT"
       },
       {
         "title": "Heart surgeon linked to seven patient deaths sacked by NHS",
@@ -80,22 +92,10 @@
         "time": "Sat, 05 Dec 2026 08:53:14 GMT"
       },
       {
-        "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+        "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
         "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Sat, 05 Dec 2026 08:10:36 GMT"
-      },
-      {
-        "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-        "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&amp;at_campaign=rss",
-        "source": "world",
-        "time": "Sat, 05 Dec 2026 08:40:39 GMT"
-      },
-      {
-        "title": "New questions raised by BBC investigation into couple's limoncello poisoning deaths",
-        "url": "https://www.bbc.co.uk/news/articles/cx987p44lrdgo?at_medium=RSS&amp;at_campaign=rss",
-        "source": "world",
-        "time": "Sat, 05 Dec 2026 06:02:51 GMT"
+        "time": "Sat, 05 Dec 2026 18:08:07 GMT"
       }
     ],
     "projects": [
