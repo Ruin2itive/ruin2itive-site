@@ -1,8 +1,26 @@
 {
-  "updated_iso": "2026-12-04T18:53:39.493Z",
-  "updated_local": "12/4/2026, 6:53:39 PM",
+  "updated_iso": "2026-12-05T01:31:22.294Z",
+  "updated_local": "12/5/2026, 1:31:22 AM",
   "sections": {
     "crypto": [
+      {
+        "title": "Trump Media Could Get Rekt as Bitcoin Breaches Estimated Loan Liquidation Levels",
+        "url": "https://decrypt.co/384617/trump-media-could-get-rekt-bitcoin-breaches-estimated-loan-liquidation",
+        "source": "crypto",
+        "time": "Fri, 04 Dec 2026 22:06:02 +0000"
+      },
+      {
+        "title": "CFTC Draws the Line on Sports Betting Contracts in New Prediction-Market Rule",
+        "url": "https://decrypt.co/384615/cftc-draws-line-sports-betting-contracts-prediction-market-rule",
+        "source": "crypto",
+        "time": "Fri, 04 Dec 2026 21:05:03 +0000"
+      },
+      {
+        "title": "Cathie Wood’s ARK Buys $37 Million in Crypto Stocks, Bitcoin ETF as Market Crashes",
+        "url": "https://decrypt.co/384602/cathie-woods-ark-buys-37-million-crypto-stocks-bitcoin-etf",
+        "source": "crypto",
+        "time": "Fri, 04 Dec 2026 20:06:06 +0000"
+      },
       {
         "title": "Bitcoin Crashes Below $50K as Crypto Fear Hits Record Low: What&#39;s Next?",
         "url": "https://decrypt.co/384578/bitcoin-price-crashes-below-50k-crypto-fear-hits-record-low",
@@ -14,24 +32,6 @@
         "url": "https://decrypt.co/384573/elon-muskbitcoin-faces-no-immediate-risk-ai-crypto-security-fears",
         "source": "crypto",
         "time": "Fri, 04 Dec 2026 18:15:47 +0000"
-      },
-      {
-        "title": "Mark Cuban Turns Bearish on Bitcoin, But Holds Millions &#39;Just in Case&#39;",
-        "url": "https://decrypt.co/384571/mark-cuban-bearish-bitcoin-holds-millions-just-in-case",
-        "source": "crypto",
-        "time": "Fri, 04 Dec 2026 17:36:03 +0000"
-      },
-      {
-        "title": "Google to Block Certain Elliptic Curve Cryptography Certificates: What It Means for Bitcoin",
-        "url": "https://decrypt.co/384555/google-block-elliptic-curve-cryptography-what-means-bitcoin",
-        "source": "crypto",
-        "time": "Fri, 04 Dec 2026 16:57:10 +0000"
-      },
-      {
-        "title": "Standard Chartered Halves Long-Term Bitcoin Forecasts Over AI, Quantum Risks",
-        "url": "https://decrypt.co/384551/standard-chartered-halves-long-term-bitcoin-forecasts-over-ai-quantum-risks",
-        "source": "crypto",
-        "time": "Fri, 04 Dec 2026 15:45:42 +0000"
       }
     ],
     "hacker": [
@@ -42,28 +42,28 @@
         "time": "12/4/2026, 4:00:11 PM"
       },
       {
-        "title": "Anthropic's Claude Still Falls for Old Jailbreak Exploits",
+        "title": "My OpenAI Dot made a discovery without me asking",
+        "url": "https://echo.ls/dots-cwc/",
+        "source": "hn",
+        "time": "12/5/2026, 12:32:42 AM"
+      },
+      {
+        "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+        "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+        "source": "hn",
+        "time": "12/4/2026, 10:28:51 PM"
+      },
+      {
+        "title": "Claude still falls for old jailbreak exploits",
         "url": "https://spectrum.ieee.org/anthropic-ipo-security",
         "source": "hn",
         "time": "12/4/2026, 6:03:19 PM"
       },
       {
-        "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
-        "url": "https://cleanyour.tv",
+        "title": "Into which trinitarian heresy hath ye fallen?",
+        "url": "https://blesswrong.com",
         "source": "hn",
-        "time": "12/4/2026, 3:44:29 PM"
-      },
-      {
-        "title": "Icewind Dale",
-        "url": "https://www.filfre.net/2026/12/icewind-dale/",
-        "source": "hn",
-        "time": "12/4/2026, 5:08:25 PM"
-      },
-      {
-        "title": "Rare books destroyed in freakish truck crash, upending Oakland man's future",
-        "url": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
-        "source": "hn",
-        "time": "12/4/2026, 5:56:12 PM"
+        "time": "12/4/2026, 5:48:54 PM"
       }
     ],
     "world": [
@@ -72,12 +72,6 @@
         "url": "https://www.bbc.co.uk/news/articles/c98r7mne5pxyo?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
         "time": "Fri, 04 Dec 2026 15:32:43 GMT"
-      },
-      {
-        "title": "'Dexter' killer binge-watched every episode one summer - months later he murdered a woman",
-        "url": "https://www.bbc.co.uk/news/articles/cmdx1l9lze0zo?at_medium=RSS&amp;at_campaign=rss",
-        "source": "world",
-        "time": "Fri, 04 Dec 2026 13:27:20 GMT"
       },
       {
         "title": "Five killed in explosion at Russian nuclear centre, officials say",
@@ -96,6 +90,12 @@
         "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
         "time": "Fri, 04 Dec 2026 18:34:47 GMT"
+      },
+      {
+        "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+        "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&amp;at_campaign=rss",
+        "source": "world",
+        "time": "Fri, 04 Dec 2026 22:26:29 GMT"
       }
     ],
     "projects": [
