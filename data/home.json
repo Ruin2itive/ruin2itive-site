@@ -1,6 +1,6 @@
 {
-  "updated_iso": "2026-12-06T18:30:45.920Z",
-  "updated_local": "12/6/2026, 6:30:45 PM",
+  "updated_iso": "2026-12-06T19:08:44.955Z",
+  "updated_local": "12/6/2026, 7:08:44 PM",
   "sections": {
     "crypto": [
       {
@@ -36,7 +36,7 @@
     ],
     "hacker": [
       {
-        "title": "Tencent solves 65 unsolved math problems with open-weight models and traces",
+        "title": "Making Open-Source Models Reliable Research Assistants for Mathematicians",
         "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
         "source": "hn",
         "time": "12/6/2026, 4:04:41 PM"
@@ -48,25 +48,31 @@
         "time": "12/6/2026, 4:20:37 PM"
       },
       {
-        "title": "How fast can *you* break an elliptic curve?",
+        "title": "How fast can you break an elliptic curve?",
         "url": "https://ecdlp.live/",
         "source": "hn",
         "time": "12/6/2026, 5:44:04 PM"
-      },
-      {
-        "title": "Mt. Gox still hasn't finished paying creditors, 12 years on",
-        "url": "https://blog.everstrike.io/mt-gox-repayment-timeline/",
-        "source": "hn",
-        "time": "12/6/2026, 2:28:54 PM"
       },
       {
         "title": "I Randomly Started Caring About Coconut Water",
         "url": "https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html",
         "source": "hn",
         "time": "12/1/2026, 4:14:11 PM"
+      },
+      {
+        "title": "Mt. Gox still hasn't finished paying creditors, 12 years on",
+        "url": "https://blog.everstrike.io/mt-gox-repayment-timeline/",
+        "source": "hn",
+        "time": "12/6/2026, 2:28:54 PM"
       }
     ],
     "world": [
+      {
+        "title": "'No doubt' Man City chairman knew of disguised funding, says new 958-page document",
+        "url": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&amp;at_campaign=rss",
+        "source": "world",
+        "time": "Sun, 06 Dec 2026 18:46:09 GMT"
+      },
       {
         "title": "Criticism grows of potential BBC funding proposal as licence fee decision looms",
         "url": "https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&amp;at_campaign=rss",
@@ -90,12 +96,6 @@
         "url": "https://www.bbc.co.uk/news/articles/cqly42yxz4pro?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
         "time": "Sun, 06 Dec 2026 13:48:30 GMT"
-      },
-      {
-        "title": "One year on from Bondi Beach shooting, Australia remembers",
-        "url": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&amp;at_campaign=rss",
-        "source": "world",
-        "time": "Sun, 06 Dec 2026 13:04:25 GMT"
       }
     ],
     "projects": [
