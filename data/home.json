@@ -1,6 +1,6 @@
 {
-  "updated_iso": "2026-12-06T01:34:58.987Z",
-  "updated_local": "12/6/2026, 1:34:58 AM",
+  "updated_iso": "2026-12-06T09:52:30.817Z",
+  "updated_local": "12/6/2026, 9:52:30 AM",
   "sections": {
     "crypto": [
       {
@@ -36,34 +36,34 @@
     ],
     "hacker": [
       {
+        "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+        "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+        "source": "hn",
+        "time": "12/6/2026, 5:37:18 AM"
+      },
+      {
+        "title": "Intel confirms unfixable Hyper-Threading flaw in several CPUs",
+        "url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
+        "source": "hn",
+        "time": "12/6/2026, 7:53:47 AM"
+      },
+      {
+        "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+        "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+        "source": "hn",
+        "time": "12/6/2026, 4:03:56 AM"
+      },
+      {
         "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
         "url": "https://www.anthropic.com/news/joint-statement-cryptography",
         "source": "hn",
         "time": "12/5/2026, 5:22:31 PM"
       },
       {
-        "title": "The bitter lesson for agent memory",
-        "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+        "title": "Minisign 2 Is Here",
+        "url": "https://00f.net/2026/12/04/minisign2/",
         "source": "hn",
-        "time": "12/6/2026, 12:06:28 AM"
-      },
-      {
-        "title": "OpenBridge, a modern standard for industrial UIs",
-        "url": "https://www.openbridge.no",
-        "source": "hn",
-        "time": "12/5/2026, 9:31:51 PM"
-      },
-      {
-        "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
-        "url": "https://github.com/ActionRetro/nugget-linux",
-        "source": "hn",
-        "time": "12/6/2026, 12:37:45 AM"
-      },
-      {
-        "title": "Your Attention Costs $100k",
-        "url": "https://tornikeo.com/your-attention-costs-100k/",
-        "source": "hn",
-        "time": "12/5/2026, 10:41:53 AM"
+        "time": "12/6/2026, 6:49:14 AM"
       }
     ],
     "world": [
@@ -74,28 +74,28 @@
         "time": "Sat, 05 Dec 2026 21:48:29 GMT"
       },
       {
-        "title": "MI6 chief accuses Russia of sabotage, assassinations and cyber attacks",
-        "url": "https://www.bbc.co.uk/news/articles/c63rgz4d957qo?at_medium=RSS&amp;at_campaign=rss",
+        "title": "Adding BBC licence fee to streaming subscriptions would be unfair, says Badenoch",
+        "url": "https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Sat, 05 Dec 2026 12:57:42 GMT"
+        "time": "Sun, 06 Dec 2026 07:57:37 GMT"
       },
       {
-        "title": "Watch: What we know about attack on Pakistan mine",
-        "url": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&amp;at_campaign=rss",
+        "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+        "url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Sat, 05 Dec 2026 22:59:01 GMT"
+        "time": "Sun, 06 Dec 2026 09:12:23 GMT"
       },
       {
-        "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
-        "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&amp;at_campaign=rss",
+        "title": "Two British men freed after 18 years in Dubai prison",
+        "url": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Sat, 05 Dec 2026 20:56:26 GMT"
+        "time": "Sun, 06 Dec 2026 07:34:17 GMT"
       },
       {
-        "title": "After the Burnham bounce, is this week the government's first wobble?",
-        "url": "https://www.bbc.co.uk/news/articles/ckjwj1ew53x0o?at_medium=RSS&amp;at_campaign=rss",
+        "title": "I let an AI agent organise my life and it became weirdly protective of me",
+        "url": "https://www.bbc.co.uk/news/articles/cxvg21mzypyyo?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Sat, 05 Dec 2026 13:30:12 GMT"
+        "time": "Sun, 06 Dec 2026 00:28:18 GMT"
       }
     ],
     "projects": [
