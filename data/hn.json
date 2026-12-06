@@ -4,8 +4,18 @@
     "label": "hn",
     "source_url": "https://hnrss.org/newest?points=1",
     "take": 2,
-    "built_at": "2026-12-05T18:40:34.838Z"
+    "built_at": "2026-12-06T00:41:25.124Z"
   },
-  "error": "HTTP 502",
-  "items": []
+  "items": [
+    {
+      "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
+      "url": "https://github.com/ActionRetro/nugget-linux",
+      "date": "2026-12-06T00:37:45.000Z"
+    },
+    {
+      "title": "How cooked is your company?",
+      "url": "https://how-cooked-eta.vercel.app",
+      "date": "2026-12-06T00:37:41.000Z"
+    }
+  ]
 }
