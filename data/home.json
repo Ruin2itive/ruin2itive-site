@@ -1,6 +1,6 @@
 {
-  "updated_iso": "2026-12-05T19:10:28.339Z",
-  "updated_local": "12/5/2026, 7:10:28 PM",
+  "updated_iso": "2026-12-06T01:28:16.380Z",
+  "updated_local": "12/6/2026, 1:28:16 AM",
   "sections": {
     "crypto": [
       {
@@ -42,31 +42,37 @@
         "time": "12/5/2026, 5:22:31 PM"
       },
       {
-        "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
-        "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+        "title": "The bitter lesson for agent memory",
+        "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
         "source": "hn",
-        "time": "12/5/2026, 12:51:07 PM"
+        "time": "12/6/2026, 12:06:28 AM"
       },
       {
-        "title": "Mistral Vibe: The coding agent for chonky codebases",
-        "url": "https://mistral.ai/products/vibe/",
+        "title": "OpenBridge, a modern standard for industrial UIs",
+        "url": "https://www.openbridge.no",
         "source": "hn",
-        "time": "12/5/2026, 3:38:36 PM"
+        "time": "12/5/2026, 9:31:51 PM"
       },
       {
-        "title": "Google Play Integrity locks out alternative operating systems",
-        "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+        "title": "Your Attention Costs $100k",
+        "url": "https://tornikeo.com/your-attention-costs-100k/",
         "source": "hn",
-        "time": "12/5/2026, 6:44:19 AM"
+        "time": "12/5/2026, 10:41:53 AM"
       },
       {
-        "title": "Why not rewrite ESLint in Rust?",
-        "url": "https://github.com/eslint/eslint/discussions/21626",
+        "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
+        "url": "https://dreamstation.systems/personal/dkimdebian.html",
         "source": "hn",
-        "time": "12/5/2026, 1:19:55 PM"
+        "time": "12/5/2026, 7:12:56 PM"
       }
     ],
     "world": [
+      {
+        "title": "US military executes Fort Hood attacker by firing squad",
+        "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&amp;at_campaign=rss",
+        "source": "world",
+        "time": "Sat, 05 Dec 2026 21:48:29 GMT"
+      },
       {
         "title": "MI6 chief accuses Russia of sabotage, assassinations and cyber attacks",
         "url": "https://www.bbc.co.uk/news/articles/c63rgz4d957qo?at_medium=RSS&amp;at_campaign=rss",
@@ -74,28 +80,22 @@
         "time": "Sat, 05 Dec 2026 12:57:42 GMT"
       },
       {
-        "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
-        "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&amp;at_campaign=rss",
+        "title": "Watch: What we know about attack on Pakistan mine",
+        "url": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Sat, 05 Dec 2026 10:59:40 GMT"
+        "time": "Sat, 05 Dec 2026 22:59:01 GMT"
       },
       {
-        "title": "Man Utd game goes ahead after fan protest blocked team bus",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cqn0de2xn63wo?at_medium=RSS&amp;at_campaign=rss",
+        "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
+        "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Sat, 05 Dec 2026 16:38:39 GMT"
+        "time": "Sat, 05 Dec 2026 20:56:26 GMT"
       },
       {
-        "title": "Heart surgeon linked to seven patient deaths sacked by NHS",
-        "url": "https://www.bbc.co.uk/news/articles/c6zxvp2z2ndlo?at_medium=RSS&amp;at_campaign=rss",
+        "title": "After the Burnham bounce, is this week the government's first wobble?",
+        "url": "https://www.bbc.co.uk/news/articles/ckjwj1ew53x0o?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Sat, 05 Dec 2026 08:53:14 GMT"
-      },
-      {
-        "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
-        "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&amp;at_campaign=rss",
-        "source": "world",
-        "time": "Sat, 05 Dec 2026 18:08:07 GMT"
+        "time": "Sat, 05 Dec 2026 13:30:12 GMT"
       }
     ],
     "projects": [
