@@ -1,101 +1,95 @@
 {
-  "updated_iso": "2026-12-07T11:18:38.743Z",
-  "updated_local": "12/7/2026, 11:18:38 AM",
+  "updated_iso": "2026-12-07T23:34:19.482Z",
+  "updated_local": "12/7/2026, 11:34:19 PM",
   "sections": {
     "crypto": [
       {
-        "title": "NSA Weighs Security Clearances for AI Cryptography Research: Report",
-        "url": "https://decrypt.co/384661/nsa-weighs-security-clearances-for-ai-cryptography-research-report",
+        "title": "Bitcoin OG Who Called Craig Wright a Fraud Moves $714 Million as Dormant BTC Awakens",
+        "url": "https://decrypt.co/384774/bitcoin-og-craig-wright-fraud-moves-714-million-dormant-btc",
         "source": "crypto",
-        "time": "Mon, 07 Dec 2026 10:40:03 +0000"
+        "time": "Mon, 07 Dec 2026 22:31:03 +0000"
       },
       {
-        "title": "This a16z-Backed Project Says It Can Shield Bitcoin From Quantum Attacks Today—With a Laptop",
-        "url": "https://decrypt.co/384650/a16z-espresso-shield-bitcoin-quantum-attacks",
+        "title": "Your Hisense TV Is Spying on What You Watch—And the Privacy Setting Is a Decoy",
+        "url": "https://decrypt.co/384772/your-hisense-tv-spying-privacy-setting",
         "source": "crypto",
-        "time": "Sun, 06 Dec 2026 16:01:03 +0000"
+        "time": "Mon, 07 Dec 2026 21:36:04 +0000"
       },
       {
-        "title": "Tornado Cash Users Told to &#39;Calmly&#39; Withdraw Funds as Ethereum Foundation Flags BN254 Flaw",
-        "url": "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
+        "title": "Binance Moves $15 Billion in Bitcoin to New Wallets Amid AI, Quantum Security Fears",
+        "url": "https://decrypt.co/384764/binance-moves-15-billion-bitcoin-wallets-ai-quantum-security-fears",
         "source": "crypto",
-        "time": "Sun, 06 Dec 2026 15:18:20 +0000"
+        "time": "Mon, 07 Dec 2026 20:33:41 +0000"
       },
       {
-        "title": "What Is Amazon Ergo? The Open-Weights AI Model Built for Coding",
-        "url": "https://decrypt.co/resources/what-is-amazon-ergo-the-open-weights-ai-model-built-for-coding",
+        "title": "Nestlé Probes Breach as Hackers Demand $80 Million in Bitcoin or Monero",
+        "url": "https://decrypt.co/384761/nestle-probes-breach-hackers-demand-80-million-bitcoin-monero",
         "source": "crypto",
-        "time": "Sun, 06 Dec 2026 14:01:02 +0000"
+        "time": "Mon, 07 Dec 2026 19:33:43 +0000"
       },
       {
-        "title": "AI-Found Cryptography Weaknesses Not an &#39;Immediate Threat,&#39; Say Anthropic and OpenAI",
-        "url": "https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai",
+        "title": "Nvidia Shares Plunge as Secret China Deal Surfaces, Board Sued Over Jensen Huang’s Return",
+        "url": "https://decrypt.co/384753/nvidia-shares-plunge-secret-china-deal-board-sued-jensen-huang",
         "source": "crypto",
-        "time": "Sun, 06 Dec 2026 11:37:58 +0000"
+        "time": "Mon, 07 Dec 2026 19:02:09 +0000"
       }
     ],
     "hacker": [
       {
-        "title": "Hardware design rules you should never break",
-        "url": "https://predictabledesigns.com/hardware-design-rules-never-break/",
+        "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+        "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
         "source": "hn",
-        "time": "12/3/2026, 11:23:49 PM"
+        "time": "12/7/2026, 9:06:26 PM"
       },
       {
-        "title": "Making open-source models reliable research assistants for mathematicians",
-        "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+        "title": "21-Year-Old Linux Kernel Flaw Enables Firewall Bypass via Crafted IPv6 Packets",
+        "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
         "source": "hn",
-        "time": "12/6/2026, 4:04:41 PM"
+        "time": "12/7/2026, 9:20:41 PM"
       },
       {
-        "title": "FreeCAD 26.3 released, moving to three releases a year",
-        "url": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3",
+        "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+        "url": "https://cohere.com/blog/transcribe-2",
         "source": "hn",
-        "time": "12/7/2026, 3:31:52 AM"
+        "time": "12/7/2026, 7:49:54 PM"
       },
       {
-        "title": "Chess Openings",
-        "url": "https://chess-visualization.joshuadam.com/",
+        "title": "They are vibecoding in the field",
+        "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
         "source": "hn",
-        "time": "12/3/2026, 11:34:14 AM"
-      },
-      {
-        "title": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
-        "url": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the",
-        "source": "hn",
-        "time": "12/7/2026, 3:19:31 AM"
+        "time": "12/7/2026, 5:00:54 PM"
       }
     ],
     "world": [
       {
-        "title": "Hospitals given two years to eradicate corridor care",
-        "url": "https://www.bbc.co.uk/news/articles/c6808m5exr8eo?at_medium=RSS&amp;at_campaign=rss",
+        "title": "UK social media ban for under-16s to start on 26 May",
+        "url": "https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Mon, 07 Dec 2026 09:20:26 GMT"
+        "time": "Mon, 07 Dec 2026 22:30:03 GMT"
       },
       {
-        "title": "Eisenkot says he has formed a government to replace Netanyahu as Israeli PM",
-        "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&amp;at_campaign=rss",
+        "title": "Watch: What we know about UK's under-16s social media ban",
+        "url": "https://www.bbc.co.uk/news/videos/cmwy9v0927g7o?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Mon, 07 Dec 2026 09:34:52 GMT"
+        "time": "Mon, 07 Dec 2026 22:27:46 GMT"
       },
       {
-        "title": "Watch: What hurdles remain for Eisenkot to become Israel's next PM?",
-        "url": "https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_medium=RSS&amp;at_campaign=rss",
+        "title": "UK to provide more Storm Shadow missiles to Ukraine as Zelensky meets PM and Prince William",
+        "url": "https://www.bbc.co.uk/news/articles/cwm2m90e470zo?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Sun, 06 Dec 2026 22:51:59 GMT"
+        "time": "Mon, 07 Dec 2026 17:46:32 GMT"
       },
       {
-        "title": "Zelensky warns UK that Russia 'hates you'",
-        "url": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&amp;at_campaign=rss",
+        "title": "Football regulator investigating senior Man City officials",
+        "url": "https://www.bbc.co.uk/sport/football/articles/c6pv9x1yzwlzo?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Mon, 07 Dec 2026 07:41:57 GMT"
+        "time": "Mon, 07 Dec 2026 13:57:30 GMT"
       },
       {
-        "title": "Why reading to kids can boost their life chances",
-        "url": "https://www.bbc.co.uk/news/articles/cq9vwj3ex9d0o?at_medium=RSS&amp;at_campaign=rss",
+        "title": "Nasa publishes first images of the Universe from new space telescope",
+        "url": "https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Mon, 07 Dec 2026 00:08:46 GMT"
+        "time": "Mon, 07 Dec 2026 21:42:06 GMT"
       }
     ],
     "projects": [
