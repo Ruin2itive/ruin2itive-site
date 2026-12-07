@@ -1,8 +1,14 @@
 {
-  "updated_iso": "2026-12-07T09:29:35.470Z",
-  "updated_local": "12/7/2026, 9:29:35 AM",
+  "updated_iso": "2026-12-07T11:18:38.743Z",
+  "updated_local": "12/7/2026, 11:18:38 AM",
   "sections": {
     "crypto": [
+      {
+        "title": "NSA Weighs Security Clearances for AI Cryptography Research: Report",
+        "url": "https://decrypt.co/384661/nsa-weighs-security-clearances-for-ai-cryptography-research-report",
+        "source": "crypto",
+        "time": "Mon, 07 Dec 2026 10:40:03 +0000"
+      },
       {
         "title": "This a16z-Backed Project Says It Can Shield Bitcoin From Quantum Attacks Today—With a Laptop",
         "url": "https://decrypt.co/384650/a16z-espresso-shield-bitcoin-quantum-attacks",
@@ -26,12 +32,6 @@
         "url": "https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai",
         "source": "crypto",
         "time": "Sun, 06 Dec 2026 11:37:58 +0000"
-      },
-      {
-        "title": "Ripple CEO Says 2028 &#39;No Longer Soon Enough&#39; for Quantum-Safe XRP",
-        "url": "https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp",
-        "source": "crypto",
-        "time": "Sat, 05 Dec 2026 17:01:02 +0000"
       }
     ],
     "hacker": [
@@ -48,16 +48,16 @@
         "time": "12/6/2026, 4:04:41 PM"
       },
       {
-        "title": "Anonymous Lean proof of resolution of singularities",
-        "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
-        "source": "hn",
-        "time": "12/7/2026, 1:58:58 AM"
-      },
-      {
         "title": "FreeCAD 26.3 released, moving to three releases a year",
         "url": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3",
         "source": "hn",
         "time": "12/7/2026, 3:31:52 AM"
+      },
+      {
+        "title": "Chess Openings",
+        "url": "https://chess-visualization.joshuadam.com/",
+        "source": "hn",
+        "time": "12/3/2026, 11:34:14 AM"
       },
       {
         "title": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
@@ -68,7 +68,7 @@
     ],
     "world": [
       {
-        "title": "Hospitals given two years to eradicate 'distressing' corridor care",
+        "title": "Hospitals given two years to eradicate corridor care",
         "url": "https://www.bbc.co.uk/news/articles/c6808m5exr8eo?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
         "time": "Mon, 07 Dec 2026 09:20:26 GMT"
@@ -77,7 +77,7 @@
         "title": "Eisenkot says he has formed a government to replace Netanyahu as Israeli PM",
         "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Mon, 07 Dec 2026 08:36:25 GMT"
+        "time": "Mon, 07 Dec 2026 09:34:52 GMT"
       },
       {
         "title": "Watch: What hurdles remain for Eisenkot to become Israel's next PM?",
