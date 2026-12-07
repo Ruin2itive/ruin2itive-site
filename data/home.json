@@ -1,6 +1,6 @@
 {
-  "updated_iso": "2026-12-06T19:08:44.955Z",
-  "updated_local": "12/6/2026, 7:08:44 PM",
+  "updated_iso": "2026-12-07T00:56:08.324Z",
+  "updated_local": "12/7/2026, 12:56:08 AM",
   "sections": {
     "crypto": [
       {
@@ -36,10 +36,16 @@
     ],
     "hacker": [
       {
-        "title": "Making Open-Source Models Reliable Research Assistants for Mathematicians",
+        "title": "Making open-source models reliable research assistants for mathematicians",
         "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
         "source": "hn",
         "time": "12/6/2026, 4:04:41 PM"
+      },
+      {
+        "title": "Open source firmware for MediaTek MT7601U USB WiFi cards",
+        "url": "https://github.com/matu6968/open-mt7601u-fw",
+        "source": "hn",
+        "time": "12/6/2026, 9:33:36 PM"
       },
       {
         "title": "Cracking the cryptogram in a Zürich law firm's window",
@@ -48,25 +54,31 @@
         "time": "12/6/2026, 4:20:37 PM"
       },
       {
-        "title": "How fast can you break an elliptic curve?",
-        "url": "https://ecdlp.live/",
+        "title": "Show HN: German Enigma Machine Walkthrough",
+        "url": "https://raemond.com/enigma/",
         "source": "hn",
-        "time": "12/6/2026, 5:44:04 PM"
+        "time": "12/6/2026, 9:36:50 PM"
       },
       {
-        "title": "I Randomly Started Caring About Coconut Water",
+        "title": "I randomly started caring about coconut water",
         "url": "https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html",
         "source": "hn",
         "time": "12/1/2026, 4:14:11 PM"
-      },
-      {
-        "title": "Mt. Gox still hasn't finished paying creditors, 12 years on",
-        "url": "https://blog.everstrike.io/mt-gox-repayment-timeline/",
-        "source": "hn",
-        "time": "12/6/2026, 2:28:54 PM"
       }
     ],
     "world": [
+      {
+        "title": "Eisenkot says he's ready to form Israeli government",
+        "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&amp;at_campaign=rss",
+        "source": "world",
+        "time": "Sun, 06 Dec 2026 22:43:46 GMT"
+      },
+      {
+        "title": "Watch: What hurdles remain before a new Israeli government forms?",
+        "url": "https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_medium=RSS&amp;at_campaign=rss",
+        "source": "world",
+        "time": "Sun, 06 Dec 2026 22:51:59 GMT"
+      },
       {
         "title": "'No doubt' Man City chairman knew of disguised funding, says new 958-page document",
         "url": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&amp;at_campaign=rss",
@@ -84,18 +96,6 @@
         "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
         "time": "Sun, 06 Dec 2026 14:43:37 GMT"
-      },
-      {
-        "title": "Police probe part of Lucy Letby investigation",
-        "url": "https://www.bbc.co.uk/news/articles/cqm2l8l8edwno?at_medium=RSS&amp;at_campaign=rss",
-        "source": "world",
-        "time": "Sun, 06 Dec 2026 14:06:13 GMT"
-      },
-      {
-        "title": "Two men arrested after girl dies crossing Channel",
-        "url": "https://www.bbc.co.uk/news/articles/cqly42yxz4pro?at_medium=RSS&amp;at_campaign=rss",
-        "source": "world",
-        "time": "Sun, 06 Dec 2026 13:48:30 GMT"
       }
     ],
     "projects": [
