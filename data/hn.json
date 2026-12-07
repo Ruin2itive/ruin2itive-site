@@ -4,18 +4,8 @@
     "label": "hn",
     "source_url": "https://hnrss.org/newest?points=1",
     "take": 2,
-    "built_at": "2026-12-07T05:28:29.507Z"
+    "built_at": "2026-12-07T17:59:21.814Z"
   },
-  "items": [
-    {
-      "title": "Closing the CoE Loop: Post-Pruned Repair and Enhancement of a 50%-Pruned 35B Moe",
-      "url": "https://github.com/JThomas-CoE/College-of-Experts-AI/blob/main/WHITEPAPER_PPRET_December_2026.md",
-      "date": "2026-12-07T05:27:37.000Z"
-    },
-    {
-      "title": "Show HN: Agent-keyring – my AI agent needs my typed approval to touch prod",
-      "url": "https://github.com/Skyxu-001/agent-keyring",
-      "date": "2026-12-07T05:25:09.000Z"
-    }
-  ]
+  "error": "HTTP 502",
+  "items": []
 }
