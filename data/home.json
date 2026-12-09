@@ -1,40 +1,46 @@
 {
-  "updated_iso": "2026-12-08T21:44:04.556Z",
-  "updated_local": "12/8/2026, 9:44:04 PM",
+  "updated_iso": "2026-12-09T00:36:54.208Z",
+  "updated_local": "12/9/2026, 12:36:54 AM",
   "sections": {
     "crypto": [
       {
-        "title": "Visit Decrypt - Crypto News",
-        "url": "https://decrypt.co/",
+        "title": "&#39;Can You Shut Up Already?&#39;: Crypto World Turns on Cloudflare&#39;s &#39;Serial Vagueposter&#39; Over Another Bitcoin Warning",
+        "url": "https://decrypt.co/384853/cloudflare-ceo-bitcoin-quantum-warning-backlash",
         "source": "crypto",
-        "time": ""
+        "time": "Tue, 08 Dec 2026 21:46:03 +0000"
       },
       {
-        "title": "Bitcoin News",
-        "url": "https://decrypt.co/price/bitcoin",
+        "title": "Bitcoin Developers Have a Plan B if AI or Quantum Computers Break Its Future Security",
+        "url": "https://decrypt.co/384846/bitcoin-developers-plan-b-quantum-computers-break-future-security",
         "source": "crypto",
-        "time": ""
+        "time": "Tue, 08 Dec 2026 20:36:02 +0000"
       },
       {
-        "title": "Ethereum News",
-        "url": "https://decrypt.co/price/ethereum",
+        "title": "Google Launches Nano Banana 3, Taking on OpenAI and Photoshop With More Precise Image Editing",
+        "url": "https://decrypt.co/384843/google-launches-nano-banana-3-openai-photoshop",
         "source": "crypto",
-        "time": ""
+        "time": "Tue, 08 Dec 2026 19:46:03 +0000"
       },
       {
-        "title": "NFT News",
-        "url": "https://decrypt.co/learn/what-are-nfts-non-fungible-tokens",
+        "title": "The Fed Will Decide on Interest Rates Tomorrow: Here’s What to Expect",
+        "url": "https://decrypt.co/384837/fed-decide-interest-rates-heres-what-expect",
         "source": "crypto",
-        "time": ""
+        "time": "Tue, 08 Dec 2026 19:16:03 +0000"
       },
       {
-        "title": "DeFi News",
-        "url": "https://decrypt.co/learn/what-is-defi",
+        "title": "Microsoft Wants Governments to Put Legal Limits on AI Development",
+        "url": "https://decrypt.co/384839/microsoft-wants-governments-legal-limits-ai-development",
         "source": "crypto",
-        "time": ""
+        "time": "Tue, 08 Dec 2026 18:36:03 +0000"
       }
     ],
     "hacker": [
+      {
+        "title": "After the Lead Detonation in Iowa",
+        "url": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
+        "source": "hn",
+        "time": "12/8/2026, 8:58:32 PM"
+      },
       {
         "title": "Nano Banana 3",
         "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
@@ -42,10 +48,10 @@
         "time": "12/8/2026, 5:03:55 PM"
       },
       {
-        "title": "After the Lead Detonation in Iowa",
-        "url": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
+        "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+        "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
         "source": "hn",
-        "time": "12/8/2026, 8:58:32 PM"
+        "time": "12/8/2026, 7:57:30 PM"
       },
       {
         "title": "Vega",
@@ -54,16 +60,10 @@
         "time": "12/8/2026, 7:19:10 PM"
       },
       {
-        "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
-        "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+        "title": "GameStop sells Bitcoin stake for over $300M loss",
+        "url": "https://investor.gamestop.com/news-releases/news-details/2026/GameStop-Discloses-Third-Quarter-2026-Results/default.aspx",
         "source": "hn",
-        "time": "12/8/2026, 2:48:53 PM"
-      },
-      {
-        "title": "State of AI, 2026",
-        "url": "https://openrouter.ai/state-of-ai/2026",
-        "source": "hn",
-        "time": "12/8/2026, 5:00:16 PM"
+        "time": "12/9/2026, 12:32:14 AM"
       }
     ],
     "world": [
@@ -86,16 +86,16 @@
         "time": "Tue, 08 Dec 2026 17:39:40 GMT"
       },
       {
-        "title": "Far right takes power in a German state for first time since World War Two",
-        "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&amp;at_campaign=rss",
-        "source": "world",
-        "time": "Tue, 08 Dec 2026 16:56:50 GMT"
-      },
-      {
-        "title": "How AfD's Ulrich Siegmund made history in Germany after election win",
+        "title": "How AfD made history in Germany after election win",
         "url": "https://www.bbc.co.uk/news/videos/ck0jx2g956w4o?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
         "time": "Tue, 08 Dec 2026 16:34:44 GMT"
+      },
+      {
+        "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
+        "url": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&amp;at_campaign=rss",
+        "source": "world",
+        "time": "Tue, 08 Dec 2026 23:21:10 GMT"
       }
     ],
     "projects": [
