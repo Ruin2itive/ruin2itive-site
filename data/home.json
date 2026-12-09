@@ -1,8 +1,20 @@
 {
-  "updated_iso": "2026-12-09T06:24:32.078Z",
-  "updated_local": "12/9/2026, 6:24:32 AM",
+  "updated_iso": "2026-12-09T12:34:30.685Z",
+  "updated_local": "12/9/2026, 12:34:30 PM",
   "sections": {
     "crypto": [
+      {
+        "title": "Binance Hack Pushed Crypto &#39;Up the Agenda,&#39; Says Global Watchdog FATF",
+        "url": "https://decrypt.co/384859/binance-hack-pushed-crypto-up-the-agenda-says-global-watchdog-fatf",
+        "source": "crypto",
+        "time": "Wed, 09 Dec 2026 12:06:00 +0000"
+      },
+      {
+        "title": "GameStop Sells $329M in Bitcoin, Exiting the Treasury It Built for $500M",
+        "url": "https://decrypt.co/384856/gamestop-sells-329m-in-bitcoin-exiting-the-treasury-it-built-for-500m",
+        "source": "crypto",
+        "time": "Wed, 09 Dec 2026 09:49:02 +0000"
+      },
       {
         "title": "&#39;Can You Shut Up Already?&#39;: Crypto World Turns on Cloudflare&#39;s &#39;Serial Vagueposter&#39; Over Another Bitcoin Warning",
         "url": "https://decrypt.co/384853/cloudflare-ceo-bitcoin-quantum-warning-backlash",
@@ -20,18 +32,6 @@
         "url": "https://decrypt.co/384843/google-launches-nano-banana-3-openai-photoshop",
         "source": "crypto",
         "time": "Tue, 08 Dec 2026 19:46:03 +0000"
-      },
-      {
-        "title": "The Fed Will Decide on Interest Rates Tomorrow: Here’s What to Expect",
-        "url": "https://decrypt.co/384837/fed-decide-interest-rates-heres-what-expect",
-        "source": "crypto",
-        "time": "Tue, 08 Dec 2026 19:16:03 +0000"
-      },
-      {
-        "title": "Microsoft Wants Governments to Put Legal Limits on AI Development",
-        "url": "https://decrypt.co/384839/microsoft-wants-governments-legal-limits-ai-development",
-        "source": "crypto",
-        "time": "Tue, 08 Dec 2026 18:36:03 +0000"
       }
     ],
     "hacker": [
@@ -42,60 +42,60 @@
         "time": "12/9/2026, 3:30:24 AM"
       },
       {
+        "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
+        "url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
+        "source": "hn",
+        "time": "12/9/2026, 5:08:06 AM"
+      },
+      {
         "title": "Nano Banana 3",
         "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
         "source": "hn",
         "time": "12/8/2026, 5:03:55 PM"
       },
       {
-        "title": "Windows Subsystem for macOS",
-        "url": "https://github.com/mxhm11cr/WSM",
+        "title": "The 10 Levels of Shader Math",
+        "url": "https://fragcoord.xyz/t/tf1bv2g5",
         "source": "hn",
-        "time": "12/5/2026, 10:28:39 PM"
+        "time": "12/6/2026, 3:20:29 AM"
       },
       {
-        "title": "Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256",
-        "url": "https://twitter.com/paulmillr/status/2129049156719427881",
+        "title": "The Intel 8087 chip: logarithm algorithms",
+        "url": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html",
         "source": "hn",
-        "time": "12/5/2026, 7:26:42 AM"
-      },
-      {
-        "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
-        "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
-        "source": "hn",
-        "time": "12/8/2026, 7:57:30 PM"
+        "time": "12/9/2026, 6:28:47 AM"
       }
     ],
     "world": [
       {
-        "title": "Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine",
-        "url": "https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o?at_medium=RSS&amp;at_campaign=rss",
+        "title": "Iran in public shutdown over flu outbreak and gas shortages",
+        "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Wed, 09 Dec 2026 05:54:58 GMT"
+        "time": "Wed, 09 Dec 2026 07:55:55 GMT"
       },
       {
-        "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
-        "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&amp;at_campaign=rss",
+        "title": "Man charged with spying on UK Foreign Office staff for Iran",
+        "url": "https://www.bbc.co.uk/news/articles/cq5y1e6x3dzxo?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Wed, 09 Dec 2026 05:46:52 GMT"
+        "time": "Wed, 09 Dec 2026 12:21:58 GMT"
       },
       {
-        "title": "Anthropic restricts new AI models over hacking fears as cyber-security warnings grow",
+        "title": "TikTok first company to be fined under Australia's social media ban",
+        "url": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&amp;at_campaign=rss",
+        "source": "world",
+        "time": "Wed, 09 Dec 2026 11:01:36 GMT"
+      },
+      {
+        "title": "Three charged with murder of woman hit by brick on bus",
+        "url": "https://www.bbc.co.uk/news/articles/cw24e2gelnpqo?at_medium=RSS&amp;at_campaign=rss",
+        "source": "world",
+        "time": "Wed, 09 Dec 2026 12:11:36 GMT"
+      },
+      {
+        "title": "Anthropic tries to block Claude AI from being used to crack security systems",
         "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Wed, 09 Dec 2026 01:52:49 GMT"
-      },
-      {
-        "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
-        "url": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&amp;at_campaign=rss",
-        "source": "world",
-        "time": "Tue, 08 Dec 2026 23:21:10 GMT"
-      },
-      {
-        "title": "E.coli levels cast doubt on River Thames super sewer's clean-up claims",
-        "url": "https://www.bbc.co.uk/news/articles/c6rmgpn9yyzjo?at_medium=RSS&amp;at_campaign=rss",
-        "source": "world",
-        "time": "Wed, 09 Dec 2026 01:21:51 GMT"
+        "time": "Wed, 09 Dec 2026 09:49:37 GMT"
       }
     ],
     "projects": [
