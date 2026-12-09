@@ -1,6 +1,6 @@
 {
-  "updated_iso": "2026-12-09T00:36:54.208Z",
-  "updated_local": "12/9/2026, 12:36:54 AM",
+  "updated_iso": "2026-12-09T06:24:32.078Z",
+  "updated_local": "12/9/2026, 6:24:32 AM",
   "sections": {
     "crypto": [
       {
@@ -36,10 +36,10 @@
     ],
     "hacker": [
       {
-        "title": "After the Lead Detonation in Iowa",
-        "url": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
+        "title": "Anneal – Formal verification for Rust programs in Lean 4",
+        "url": "https://github.com/google/anneal",
         "source": "hn",
-        "time": "12/8/2026, 8:58:32 PM"
+        "time": "12/9/2026, 3:30:24 AM"
       },
       {
         "title": "Nano Banana 3",
@@ -48,54 +48,54 @@
         "time": "12/8/2026, 5:03:55 PM"
       },
       {
+        "title": "Windows Subsystem for macOS",
+        "url": "https://github.com/mxhm11cr/WSM",
+        "source": "hn",
+        "time": "12/5/2026, 10:28:39 PM"
+      },
+      {
+        "title": "Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256",
+        "url": "https://twitter.com/paulmillr/status/2129049156719427881",
+        "source": "hn",
+        "time": "12/5/2026, 7:26:42 AM"
+      },
+      {
         "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
         "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
         "source": "hn",
         "time": "12/8/2026, 7:57:30 PM"
-      },
-      {
-        "title": "Vega",
-        "url": "https://www.nianticspatial.com/blog/vega",
-        "source": "hn",
-        "time": "12/8/2026, 7:19:10 PM"
-      },
-      {
-        "title": "GameStop sells Bitcoin stake for over $300M loss",
-        "url": "https://investor.gamestop.com/news-releases/news-details/2026/GameStop-Discloses-Third-Quarter-2026-Results/default.aspx",
-        "source": "hn",
-        "time": "12/9/2026, 12:32:14 AM"
       }
     ],
     "world": [
       {
-        "title": "World on borrowed time with AI safety, Microsoft warns",
-        "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&amp;at_campaign=rss",
+        "title": "Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine",
+        "url": "https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Tue, 08 Dec 2026 17:47:05 GMT"
+        "time": "Wed, 09 Dec 2026 05:54:58 GMT"
       },
       {
-        "title": "I was 14. How could the man accused of raping me argue successfully I consented to sex?",
-        "url": "https://www.bbc.co.uk/news/articles/cmlyex4p7v3lo?at_medium=RSS&amp;at_campaign=rss",
+        "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+        "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Tue, 08 Dec 2026 19:53:16 GMT"
+        "time": "Wed, 09 Dec 2026 05:46:52 GMT"
       },
       {
-        "title": "Thousands involved in online drug rape networks, says National Crime Agency",
-        "url": "https://www.bbc.co.uk/news/articles/cr782q6jv0w0o?at_medium=RSS&amp;at_campaign=rss",
+        "title": "Anthropic restricts new AI models over hacking fears as cyber-security warnings grow",
+        "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Tue, 08 Dec 2026 17:39:40 GMT"
-      },
-      {
-        "title": "How AfD made history in Germany after election win",
-        "url": "https://www.bbc.co.uk/news/videos/ck0jx2g956w4o?at_medium=RSS&amp;at_campaign=rss",
-        "source": "world",
-        "time": "Tue, 08 Dec 2026 16:34:44 GMT"
+        "time": "Wed, 09 Dec 2026 01:52:49 GMT"
       },
       {
         "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
         "url": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
         "time": "Tue, 08 Dec 2026 23:21:10 GMT"
+      },
+      {
+        "title": "E.coli levels cast doubt on River Thames super sewer's clean-up claims",
+        "url": "https://www.bbc.co.uk/news/articles/c6rmgpn9yyzjo?at_medium=RSS&amp;at_campaign=rss",
+        "source": "world",
+        "time": "Wed, 09 Dec 2026 01:21:51 GMT"
       }
     ],
     "projects": [
