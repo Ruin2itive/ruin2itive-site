@@ -1,8 +1,14 @@
 {
-  "updated_iso": "2026-12-10T04:00:44.039Z",
-  "updated_local": "12/10/2026, 4:00:44 AM",
+  "updated_iso": "2026-12-10T11:01:26.224Z",
+  "updated_local": "12/10/2026, 11:01:26 AM",
   "sections": {
     "crypto": [
+      {
+        "title": "Nvidia Cuts Jensen Huang&#39;s Pay to $1, Warns of Possible &#39;Material&#39; Fines Over Taiwan Deliveries",
+        "url": "https://decrypt.co/384927/nvidia-cuts-jensen-huangs-pay-to-1-warns-of-material-fines-over-taiwan-deliveries",
+        "source": "crypto",
+        "time": "Thu, 10 Dec 2026 10:39:26 +0000"
+      },
       {
         "title": "AI Productivity Gains Won’t Prevent More Rate Hikes, Fed Chair Says",
         "url": "https://decrypt.co/384925/ai-productivity-gains-rate-hikes-fed",
@@ -26,15 +32,27 @@
         "url": "https://decrypt.co/384906/coinbase-ripple-and-a16z-among-83-crypto-firms-pledging-post-quantum-roadmaps",
         "source": "crypto",
         "time": "Wed, 09 Dec 2026 19:28:03 +0000"
-      },
-      {
-        "title": "Fed Raises Interest Rates by 25 Basis Points as Bitcoin Again Trades Above $50K",
-        "url": "https://decrypt.co/384918/fed-raises-interest-rates-25-basis-points-bitcoin-price",
-        "source": "crypto",
-        "time": "Wed, 09 Dec 2026 19:10:07 +0000"
       }
     ],
     "hacker": [
+      {
+        "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+        "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+        "source": "hn",
+        "time": "12/10/2026, 10:10:33 AM"
+      },
+      {
+        "title": "Run iOS 27 as an App on Android",
+        "url": "https://github.com/tiann/iDroid",
+        "source": "hn",
+        "time": "12/10/2026, 4:39:10 AM"
+      },
+      {
+        "title": "Apple tests locking iPhone apps over missed device payments",
+        "url": "https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/",
+        "source": "hn",
+        "time": "12/10/2026, 10:00:28 AM"
+      },
       {
         "title": "The internet needs new locks. Don't let NSA pick them",
         "url": "https://soghoian.net/blog/internet-needs-new-locks/",
@@ -42,48 +60,30 @@
         "time": "12/9/2026, 6:16:47 PM"
       },
       {
-        "title": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
-        "url": "https://www.fortiguard.com/psirt/FG-IR-26-290",
+        "title": "Vevo Is Ending Operations, but the Music Videos Will Remain",
+        "url": "https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/",
         "source": "hn",
-        "time": "12/10/2026, 1:10:32 AM"
-      },
-      {
-        "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
-        "url": "https://github.com/facebookresearch/universal-brain",
-        "source": "hn",
-        "time": "12/10/2026, 2:39:35 AM"
-      },
-      {
-        "title": "Olo – A whole desktop for Linux, in the spirit of BeOS",
-        "url": "https://olo-desktop.com/",
-        "source": "hn",
-        "time": "12/9/2026, 9:29:44 PM"
-      },
-      {
-        "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
-        "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
-        "source": "hn",
-        "time": "12/10/2026, 12:10:33 AM"
+        "time": "12/9/2026, 1:34:33 AM"
       }
     ],
     "world": [
       {
-        "title": "Next year 'virtually certain' to be world's hottest on record, says Met Office",
-        "url": "https://www.bbc.co.uk/weather/articles/c95y1ez21rmjo?at_medium=RSS&amp;at_campaign=rss",
-        "source": "world",
-        "time": "Thu, 10 Dec 2026 00:31:09 GMT"
-      },
-      {
-        "title": "Why this super El Niño is raising new questions about our changing climate",
-        "url": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&amp;at_campaign=rss",
-        "source": "world",
-        "time": "Thu, 10 Dec 2026 00:27:23 GMT"
-      },
-      {
-        "title": "Every pregnant woman in England to have named midwife in maternity overhaul",
+        "title": "Every pregnant woman in England to have named midwifery team in maternity overhaul",
         "url": "https://www.bbc.co.uk/news/articles/cmx201vnwxdpo?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Thu, 10 Dec 2026 02:38:14 GMT"
+        "time": "Thu, 10 Dec 2026 10:28:52 GMT"
+      },
+      {
+        "title": "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
+        "url": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo?at_medium=RSS&amp;at_campaign=rss",
+        "source": "world",
+        "time": "Thu, 10 Dec 2026 05:49:20 GMT"
+      },
+      {
+        "title": "Apprentice star made 'millions' selling unproven treatment for illness and disease",
+        "url": "https://www.bbc.co.uk/news/articles/c39m1gwwdlgo?at_medium=RSS&amp;at_campaign=rss",
+        "source": "world",
+        "time": "Thu, 10 Dec 2026 00:54:07 GMT"
       },
       {
         "title": "Inside the BBC funding crisis: Could it still clinch the deal it wants?",
@@ -92,10 +92,10 @@
         "time": "Wed, 09 Dec 2026 21:52:36 GMT"
       },
       {
-        "title": "Andrew Tate charged in UK with sexual activity with a child",
-        "url": "https://www.bbc.co.uk/news/articles/c6jeqpj7zvwjo?at_medium=RSS&amp;at_campaign=rss",
+        "title": "Flu cases in hospital hit record high as NHS warns of tough winter",
+        "url": "https://www.bbc.co.uk/news/articles/ck782yeq4nw5o?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Wed, 09 Dec 2026 17:20:29 GMT"
+        "time": "Thu, 10 Dec 2026 10:02:08 GMT"
       }
     ],
     "projects": [
