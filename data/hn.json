@@ -4,8 +4,18 @@
     "label": "hn",
     "source_url": "https://hnrss.org/newest?points=1",
     "take": 2,
-    "built_at": "2026-12-10T07:15:08.510Z"
+    "built_at": "2026-12-11T00:54:30.567Z"
   },
-  "error": "fetch failed",
-  "items": []
+  "items": [
+    {
+      "title": "NIH director says \"Havana syndrome\" research was manipulated, unethical",
+      "url": "https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/",
+      "date": "2026-12-11T00:53:07.000Z"
+    },
+    {
+      "title": "I run a 9-model LLM council with a judge to write daily",
+      "url": "https://marketdaily.ai/blog/eng-llm-council-judge-en-202608",
+      "date": "2026-12-11T00:52:03.000Z"
+    }
+  ]
 }
