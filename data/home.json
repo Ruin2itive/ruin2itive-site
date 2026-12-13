@@ -1,8 +1,14 @@
 {
-  "updated_iso": "2026-12-13T09:01:14.945Z",
-  "updated_local": "12/13/2026, 9:01:14 AM",
+  "updated_iso": "2026-12-13T20:53:39.072Z",
+  "updated_local": "12/13/2026, 8:53:39 PM",
   "sections": {
     "crypto": [
+      {
+        "title": "What Are Hash-Based Signatures? Crypto&#39;s Back-to-Basics Quantum Fix",
+        "url": "https://decrypt.co/resources/what-are-hash-based-signatures-cryptos-back-to-basics-quantum-fix",
+        "source": "crypto",
+        "time": "Sun, 13 Dec 2026 15:01:03 +0000"
+      },
       {
         "title": "How AI Is Hunting Bugs in Crypto Code and Cryptography",
         "url": "https://decrypt.co/resources/how-ai-is-hunting-bugs-in-crypto-code-and-cryptography",
@@ -26,70 +32,64 @@
         "url": "https://decrypt.co/385003/morning-minute-cryptos-race-to-post-quantum-accelerates",
         "source": "crypto",
         "time": "Fri, 11 Dec 2026 13:33:44 +0000"
-      },
-      {
-        "title": "Zcash Activates Quantum-Resistant Signatures on Testnet as Mainnet Upgrade Nears",
-        "url": "https://decrypt.co/385001/zcash-activates-quantum-resistant-signatures-on-testnet-as-mainnet-upgrade-nears",
-        "source": "crypto",
-        "time": "Fri, 11 Dec 2026 12:37:49 +0000"
       }
     ],
     "hacker": [
       {
-        "title": "Memory safe C and C++, checked at compile time",
-        "url": "https://safe-c-project.github.io/",
+        "title": "AI is writing the equivalent of the public internet every 15 days",
+        "url": "https://www.sid.ai/research/llm-output-vs-human-text",
         "source": "hn",
-        "time": "12/13/2026, 5:21:47 AM"
+        "time": "12/13/2026, 7:06:06 PM"
       },
       {
-        "title": "I found re-used images in Alzheimer's papers",
-        "url": "https://science.caseyhandmer.com/alzheimers/",
+        "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+        "url": "https://gravitylinux.org/blog/m4-release/",
         "source": "hn",
-        "time": "12/12/2026, 9:44:48 PM"
+        "time": "12/13/2026, 7:39:58 PM"
       },
       {
-        "title": "The extended Riemann hypothesis",
-        "url": "https://math.mit.edu/~drew/erh/",
+        "title": "The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth",
+        "url": "https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth",
         "source": "hn",
-        "time": "12/12/2026, 10:48:46 PM"
+        "time": "12/10/2026, 3:54:36 PM"
       },
       {
-        "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
-        "url": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
+        "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+        "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
         "source": "hn",
-        "time": "12/13/2026, 4:34:55 AM"
+        "time": "12/12/2026, 9:18:38 PM"
       }
     ],
     "world": [
+      {
+        "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
+        "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&amp;at_campaign=rss",
+        "source": "world",
+        "time": "Sun, 13 Dec 2026 20:14:46 GMT"
+      },
+      {
+        "title": "Widespread damage seen in town of Baric after factory explosion",
+        "url": "https://www.bbc.co.uk/news/videos/crz9dzpv5d8qo?at_medium=RSS&amp;at_campaign=rss",
+        "source": "world",
+        "time": "Sun, 13 Dec 2026 12:57:57 GMT"
+      },
+      {
+        "title": "Burnham won't walk out if Putin joins G20 via video",
+        "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&amp;at_campaign=rss",
+        "source": "world",
+        "time": "Sun, 13 Dec 2026 20:01:36 GMT"
+      },
+      {
+        "title": "Kane wins BBC Sports Personality of the Year 2026",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cwg7lm9924kyo?at_medium=RSS&amp;at_campaign=rss",
+        "source": "world",
+        "time": "Sun, 13 Dec 2026 19:42:44 GMT"
+      },
       {
         "title": "Buckingham Palace issued warning over Andrew bankers’ North Korea links",
         "url": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
         "time": "Sun, 13 Dec 2026 06:01:25 GMT"
-      },
-      {
-        "title": "Watch: Volunteers give mattresses and food to those displaced by Serbian blast",
-        "url": "https://www.bbc.co.uk/news/videos/cw0k6myvv1ldo?at_medium=RSS&amp;at_campaign=rss",
-        "source": "world",
-        "time": "Sun, 13 Dec 2026 00:02:27 GMT"
-      },
-      {
-        "title": "Burnham says plan will address 'social vandalism' of austerity",
-        "url": "https://www.bbc.co.uk/news/articles/cm5y14z7rdp5o?at_medium=RSS&amp;at_campaign=rss",
-        "source": "world",
-        "time": "Sun, 13 Dec 2026 03:07:27 GMT"
-      },
-      {
-        "title": "A £22 pigeon cap reveals how Britain's museums are changing - and embracing 'vibes'",
-        "url": "https://www.bbc.co.uk/news/articles/cw80820g2ppko?at_medium=RSS&amp;at_campaign=rss",
-        "source": "world",
-        "time": "Sun, 13 Dec 2026 00:03:30 GMT"
-      },
-      {
-        "title": "Michael Palin 'not sure truce is possible' over John Cleese and Eric Idle feud",
-        "url": "https://www.bbc.co.uk/news/articles/cj752gxznryxo?at_medium=RSS&amp;at_campaign=rss",
-        "source": "world",
-        "time": "Sun, 13 Dec 2026 00:28:39 GMT"
       }
     ],
     "projects": [
