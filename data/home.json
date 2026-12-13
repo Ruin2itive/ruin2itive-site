@@ -1,6 +1,6 @@
 {
-  "updated_iso": "2026-12-13T05:00:59.007Z",
-  "updated_local": "12/13/2026, 5:00:59 AM",
+  "updated_iso": "2026-12-13T09:01:14.945Z",
+  "updated_local": "12/13/2026, 9:01:14 AM",
   "sections": {
     "crypto": [
       {
@@ -36,28 +36,22 @@
     ],
     "hacker": [
       {
+        "title": "Memory safe C and C++, checked at compile time",
+        "url": "https://safe-c-project.github.io/",
+        "source": "hn",
+        "time": "12/13/2026, 5:21:47 AM"
+      },
+      {
         "title": "I found re-used images in Alzheimer's papers",
         "url": "https://science.caseyhandmer.com/alzheimers/",
         "source": "hn",
         "time": "12/12/2026, 9:44:48 PM"
       },
       {
-        "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+        "title": "The extended Riemann hypothesis",
         "url": "https://math.mit.edu/~drew/erh/",
         "source": "hn",
         "time": "12/12/2026, 10:48:46 PM"
-      },
-      {
-        "title": "The abc conjecture [pdf]",
-        "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
-        "source": "hn",
-        "time": "12/12/2026, 6:11:14 PM"
-      },
-      {
-        "title": "S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors",
-        "url": "https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/",
-        "source": "hn",
-        "time": "12/13/2026, 1:03:29 AM"
       },
       {
         "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
@@ -68,10 +62,16 @@
     ],
     "world": [
       {
-        "title": "Blast at Serbia explosives factory devastates town, killing 11 and injuring more than 1,700",
-        "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&amp;at_campaign=rss",
+        "title": "Buckingham Palace issued warning over Andrew bankers’ North Korea links",
+        "url": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Sun, 13 Dec 2026 02:09:38 GMT"
+        "time": "Sun, 13 Dec 2026 06:01:25 GMT"
+      },
+      {
+        "title": "Watch: Volunteers give mattresses and food to those displaced by Serbian blast",
+        "url": "https://www.bbc.co.uk/news/videos/cw0k6myvv1ldo?at_medium=RSS&amp;at_campaign=rss",
+        "source": "world",
+        "time": "Sun, 13 Dec 2026 00:02:27 GMT"
       },
       {
         "title": "Burnham says plan will address 'social vandalism' of austerity",
@@ -86,16 +86,10 @@
         "time": "Sun, 13 Dec 2026 00:03:30 GMT"
       },
       {
-        "title": "Lacey Turner forced to withdraw from Strictly after injury",
-        "url": "https://www.bbc.co.uk/news/articles/cm62p9gw82kyo?at_medium=RSS&amp;at_campaign=rss",
+        "title": "Michael Palin 'not sure truce is possible' over John Cleese and Eric Idle feud",
+        "url": "https://www.bbc.co.uk/news/articles/cj752gxznryxo?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Sat, 12 Dec 2026 21:06:55 GMT"
-      },
-      {
-        "title": "Christmas rail travel and last day for post: Your essential guide to the festive period",
-        "url": "https://www.bbc.co.uk/news/articles/c6n839e57d0no?at_medium=RSS&amp;at_campaign=rss",
-        "source": "world",
-        "time": "Sun, 13 Dec 2026 00:10:35 GMT"
+        "time": "Sun, 13 Dec 2026 00:28:39 GMT"
       }
     ],
     "projects": [
