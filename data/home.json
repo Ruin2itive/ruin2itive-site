@@ -1,6 +1,6 @@
 {
-  "updated_iso": "2026-12-14T01:41:29.953Z",
-  "updated_local": "12/14/2026, 1:41:29 AM",
+  "updated_iso": "2026-12-14T09:20:05.989Z",
+  "updated_local": "12/14/2026, 9:20:05 AM",
   "sections": {
     "crypto": [
       {
@@ -36,13 +36,7 @@
     ],
     "hacker": [
       {
-        "title": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
-        "url": "https://nvd.nist.gov/vuln/detail/cve-2026-146431",
-        "source": "hn",
-        "time": "12/14/2026, 12:31:21 AM"
-      },
-      {
-        "title": "Why I Am Leaving Canonical",
+        "title": "I’m leaving Canonical and planning to support open source software in Namibia",
         "url": "https://vurt.org/articles/leaving-canonical/",
         "source": "hn",
         "time": "12/13/2026, 11:31:19 PM"
@@ -54,42 +48,48 @@
         "time": "12/13/2026, 7:39:58 PM"
       },
       {
-        "title": "Ancient DNA shows no sign of modern dog breeds until the Middle Ages",
-        "url": "https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/",
+        "title": "Cryptography for normies – A brief primer on keys, tactics, and threats",
+        "url": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
         "source": "hn",
-        "time": "12/11/2026, 11:08:44 AM"
+        "time": "12/10/2026, 7:32:50 PM"
+      },
+      {
+        "title": "The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth",
+        "url": "https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth",
+        "source": "hn",
+        "time": "12/10/2026, 3:54:36 PM"
       }
     ],
     "world": [
       {
+        "title": "Woman raped by strangers after husband drugged her tells BBC it could happen to anyone",
+        "url": "https://www.bbc.co.uk/news/articles/c3grek95n90xo?at_medium=RSS&amp;at_campaign=rss",
+        "source": "world",
+        "time": "Mon, 14 Dec 2026 06:00:13 GMT"
+      },
+      {
+        "title": "Watch Joanne Young in BBC interview: 'I could have died'",
+        "url": "https://www.bbc.co.uk/news/videos/c6x2ern0j8r9o?at_medium=RSS&amp;at_campaign=rss",
+        "source": "world",
+        "time": "Mon, 14 Dec 2026 06:02:20 GMT"
+      },
+      {
         "title": "Burnham will call out Putin if he joins G20 via video",
         "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Mon, 14 Dec 2026 01:18:38 GMT"
+        "time": "Mon, 14 Dec 2026 09:15:49 GMT"
       },
       {
-        "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
-        "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&amp;at_campaign=rss",
+        "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
+        "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Sun, 13 Dec 2026 20:59:41 GMT"
+        "time": "Mon, 14 Dec 2026 08:45:52 GMT"
       },
       {
-        "title": "What a £100m rocket part gathering dust in Stevenage reveals about Europe's space dilemma",
-        "url": "https://www.bbc.co.uk/news/articles/cwyvd0j1ml0lo?at_medium=RSS&amp;at_campaign=rss",
+        "title": "MPs urge home secretary to 'urgently review' Prince Harry's family security",
+        "url": "https://www.bbc.co.uk/news/articles/cm1j645ed4z0o?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Mon, 14 Dec 2026 01:09:17 GMT"
-      },
-      {
-        "title": "Kane wins BBC Sports Personality of the Year 2026",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cwg7lm9924kyo?at_medium=RSS&amp;at_campaign=rss",
-        "source": "world",
-        "time": "Sun, 13 Dec 2026 19:42:44 GMT"
-      },
-      {
-        "title": "Israel's new foreign minister says suffering of Gazans is 'human tragedy'",
-        "url": "https://www.bbc.co.uk/news/articles/c6p9d3n7981ro?at_medium=RSS&amp;at_campaign=rss",
-        "source": "world",
-        "time": "Sun, 13 Dec 2026 18:45:13 GMT"
+        "time": "Mon, 14 Dec 2026 01:44:41 GMT"
       }
     ],
     "projects": [
