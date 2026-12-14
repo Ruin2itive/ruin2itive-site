@@ -1,6 +1,6 @@
 {
-  "updated_iso": "2026-12-13T20:53:39.072Z",
-  "updated_local": "12/13/2026, 8:53:39 PM",
+  "updated_iso": "2026-12-14T01:41:29.953Z",
+  "updated_local": "12/14/2026, 1:41:29 AM",
   "sections": {
     "crypto": [
       {
@@ -36,10 +36,16 @@
     ],
     "hacker": [
       {
-        "title": "AI is writing the equivalent of the public internet every 15 days",
-        "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+        "title": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
+        "url": "https://nvd.nist.gov/vuln/detail/cve-2026-146431",
         "source": "hn",
-        "time": "12/13/2026, 7:06:06 PM"
+        "time": "12/14/2026, 12:31:21 AM"
+      },
+      {
+        "title": "Why I Am Leaving Canonical",
+        "url": "https://vurt.org/articles/leaving-canonical/",
+        "source": "hn",
+        "time": "12/13/2026, 11:31:19 PM"
       },
       {
         "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
@@ -48,36 +54,30 @@
         "time": "12/13/2026, 7:39:58 PM"
       },
       {
-        "title": "The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth",
-        "url": "https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth",
+        "title": "Ancient DNA shows no sign of modern dog breeds until the Middle Ages",
+        "url": "https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/",
         "source": "hn",
-        "time": "12/10/2026, 3:54:36 PM"
-      },
-      {
-        "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
-        "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
-        "source": "hn",
-        "time": "12/12/2026, 9:18:38 PM"
+        "time": "12/11/2026, 11:08:44 AM"
       }
     ],
     "world": [
       {
+        "title": "Burnham will call out Putin if he joins G20 via video",
+        "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&amp;at_campaign=rss",
+        "source": "world",
+        "time": "Mon, 14 Dec 2026 01:18:38 GMT"
+      },
+      {
         "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
         "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Sun, 13 Dec 2026 20:14:46 GMT"
+        "time": "Sun, 13 Dec 2026 20:59:41 GMT"
       },
       {
-        "title": "Widespread damage seen in town of Baric after factory explosion",
-        "url": "https://www.bbc.co.uk/news/videos/crz9dzpv5d8qo?at_medium=RSS&amp;at_campaign=rss",
+        "title": "What a £100m rocket part gathering dust in Stevenage reveals about Europe's space dilemma",
+        "url": "https://www.bbc.co.uk/news/articles/cwyvd0j1ml0lo?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Sun, 13 Dec 2026 12:57:57 GMT"
-      },
-      {
-        "title": "Burnham won't walk out if Putin joins G20 via video",
-        "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&amp;at_campaign=rss",
-        "source": "world",
-        "time": "Sun, 13 Dec 2026 20:01:36 GMT"
+        "time": "Mon, 14 Dec 2026 01:09:17 GMT"
       },
       {
         "title": "Kane wins BBC Sports Personality of the Year 2026",
@@ -86,10 +86,10 @@
         "time": "Sun, 13 Dec 2026 19:42:44 GMT"
       },
       {
-        "title": "Buckingham Palace issued warning over Andrew bankers’ North Korea links",
-        "url": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&amp;at_campaign=rss",
+        "title": "Israel's new foreign minister says suffering of Gazans is 'human tragedy'",
+        "url": "https://www.bbc.co.uk/news/articles/c6p9d3n7981ro?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Sun, 13 Dec 2026 06:01:25 GMT"
+        "time": "Sun, 13 Dec 2026 18:45:13 GMT"
       }
     ],
     "projects": [
