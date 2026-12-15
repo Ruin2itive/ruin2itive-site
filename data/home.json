@@ -1,8 +1,14 @@
 {
-  "updated_iso": "2026-12-15T15:13:46.112Z",
-  "updated_local": "12/15/2026, 3:13:46 PM",
+  "updated_iso": "2026-12-15T16:08:25.684Z",
+  "updated_local": "12/15/2026, 4:08:25 PM",
   "sections": {
     "crypto": [
+      {
+        "title": "Ledger Traces Bitcoin Taproot Key Flaw to Randomness Bug, Affecting Eight Apps",
+        "url": "https://decrypt.co/385155/ledger-traces-bitcoin-taproot-key-flaw-to-randomness-bug-affecting-eight-apps",
+        "source": "crypto",
+        "time": "Tue, 15 Dec 2026 15:54:09 +0000"
+      },
       {
         "title": "Crypto Hack Losses Hit Record $9.6B in 2026 as Binance Heist Dominates: CertiK",
         "url": "https://decrypt.co/385134/crypto-hack-losses-hit-record-9-6b-in-2026-as-binance-heist-dominates-certik",
@@ -26,12 +32,6 @@
         "url": "https://decrypt.co/385129/cyprus-operation-breaks-up-52m-crypto-investment-scam-with-2600-victims",
         "source": "crypto",
         "time": "Tue, 15 Dec 2026 11:11:07 +0000"
-      },
-      {
-        "title": "Bitcoin Dips to $44K as Strong Dollar and Central Bank Week Weigh on Crypto",
-        "url": "https://decrypt.co/385126/bitcoin-dips-to-44k-as-strong-dollar-and-central-bank-week-weigh-on-crypto",
-        "source": "crypto",
-        "time": "Tue, 15 Dec 2026 10:40:27 +0000"
       }
     ],
     "hacker": [
@@ -40,6 +40,12 @@
         "url": "https://jonathannen.com/principles-of-loop-engineering/",
         "source": "hn",
         "time": "12/15/2026, 11:35:41 AM"
+      },
+      {
+        "title": "Perplexity: The Browser in the Agent API",
+        "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
+        "source": "hn",
+        "time": "12/15/2026, 3:13:59 PM"
       },
       {
         "title": "Polish Diacritics: How To?",
@@ -58,12 +64,6 @@
         "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
         "source": "hn",
         "time": "12/15/2026, 12:41:50 AM"
-      },
-      {
-        "title": "Skydive",
-        "url": "https://openai.com/index/meet-skydive/",
-        "source": "hn",
-        "time": "12/14/2026, 7:02:44 PM"
       }
     ],
     "world": [
@@ -71,7 +71,7 @@
         "title": "Burnham insists UK stance on Russia over Ukraine unchanged after 'strategic defeat' row",
         "url": "https://www.bbc.co.uk/news/articles/c6wy4rxn0141o?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Tue, 15 Dec 2026 14:50:52 GMT"
+        "time": "Tue, 15 Dec 2026 15:29:40 GMT"
       },
       {
         "title": "Millions of drivers face possible payment delays after car finance compensation scheme axed",
@@ -86,10 +86,10 @@
         "time": "Tue, 15 Dec 2026 10:02:22 GMT"
       },
       {
-        "title": "Russia and Ukraine to swap 3,000 prisoners in largest exchange of war",
+        "title": "Russia and Ukraine begin largest prisoner exchange of the war",
         "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Tue, 15 Dec 2026 13:18:32 GMT"
+        "time": "Tue, 15 Dec 2026 15:28:02 GMT"
       },
       {
         "title": "Three people injured after planes clip tails at JFK airport in New York",
