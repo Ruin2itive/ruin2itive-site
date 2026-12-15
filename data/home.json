@@ -1,8 +1,20 @@
 {
-  "updated_iso": "2026-12-15T17:11:25.705Z",
-  "updated_local": "12/15/2026, 5:11:25 PM",
+  "updated_iso": "2026-12-15T18:09:05.911Z",
+  "updated_local": "12/15/2026, 6:09:05 PM",
   "sections": {
     "crypto": [
+      {
+        "title": "ANT, NVDA, BTC, ETH, NEAR: Most Traded Perps on Decrypt",
+        "url": "https://decrypt.co/385175/ant-nvda-btc-eth-near-most-traded-perps-on-decrypt",
+        "source": "crypto",
+        "time": "Tue, 15 Dec 2026 17:29:27 +0000"
+      },
+      {
+        "title": "Bitcoin Is Now Down 64% From Its Peak: What Happens Next?",
+        "url": "https://decrypt.co/385159/bitcoin-price-down-64-percent-from-peak-what-happens-next",
+        "source": "crypto",
+        "time": "Tue, 15 Dec 2026 17:15:36 +0000"
+      },
       {
         "title": "Ledger Traces Bitcoin Taproot Key Flaw to Randomness Bug, Affecting Eight Apps",
         "url": "https://decrypt.co/385155/ledger-traces-bitcoin-taproot-key-flaw-to-randomness-bug-affecting-eight-apps",
@@ -20,18 +32,6 @@
         "url": "https://decrypt.co/385147/morning-minute-will-clavicular-save-bitcoin",
         "source": "crypto",
         "time": "Tue, 15 Dec 2026 13:38:39 +0000"
-      },
-      {
-        "title": "Vitalik Buterin Says Ethereum Should Move to 160-Bit Security as AI Threat Looms",
-        "url": "https://decrypt.co/385131/vitalik-buterin-says-ethereum-should-move-to-160-bit-security-as-ai-threat-looms",
-        "source": "crypto",
-        "time": "Tue, 15 Dec 2026 11:50:46 +0000"
-      },
-      {
-        "title": "Cyprus Operation Breaks Up $52M Crypto Investment Scam With 2,600 Victims",
-        "url": "https://decrypt.co/385129/cyprus-operation-breaks-up-52m-crypto-investment-scam-with-2600-victims",
-        "source": "crypto",
-        "time": "Tue, 15 Dec 2026 11:11:07 +0000"
       }
     ],
     "hacker": [
@@ -42,22 +42,22 @@
         "time": "12/15/2026, 4:03:32 PM"
       },
       {
-        "title": "Amazon is stealing your voice",
-        "url": "https://www.ericdidierbolton.com/amazon-is-stealing-your-voice/",
+        "title": "Fibmalloc, the new fastest general-purpose memory allocator",
+        "url": "https://github.com/rfgplk/fibmalloc",
         "source": "hn",
-        "time": "12/15/2026, 4:28:08 PM"
+        "time": "12/15/2026, 5:26:23 PM"
       },
       {
-        "title": "Principles of Loop Engineering",
-        "url": "https://jonathannen.com/principles-of-loop-engineering/",
+        "title": "ZRuby: A Ruby Implementation in Zig",
+        "url": "https://github.com/tenderlove/zruby",
         "source": "hn",
-        "time": "12/15/2026, 11:35:41 AM"
+        "time": "12/15/2026, 3:31:05 PM"
       },
       {
-        "title": "Perplexity: The Browser in the Agent API",
-        "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
+        "title": "Go Contributions in the LLM Era",
+        "url": "https://go.dev/blog/llm-era",
         "source": "hn",
-        "time": "12/15/2026, 3:13:59 PM"
+        "time": "12/15/2026, 2:53:47 PM"
       }
     ],
     "world": [
@@ -65,7 +65,7 @@
         "title": "No 10 launches inquiry after leak of UK ambassador's Trump memo",
         "url": "https://www.bbc.co.uk/news/articles/cmwy943w1dryo?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Tue, 15 Dec 2026 16:53:00 GMT"
+        "time": "Tue, 15 Dec 2026 17:48:27 GMT"
       },
       {
         "title": "Millions of drivers face possible payment delays after car finance compensation scheme axed",
@@ -74,22 +74,22 @@
         "time": "Tue, 15 Dec 2026 16:46:39 GMT"
       },
       {
-        "title": "'Pretty brutal' social care system needs radical reform, says Baroness Casey",
-        "url": "https://www.bbc.co.uk/news/articles/cqe87xknz10wo?at_medium=RSS&amp;at_campaign=rss",
+        "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
+        "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Tue, 15 Dec 2026 10:02:22 GMT"
+        "time": "Tue, 15 Dec 2026 17:45:32 GMT"
       },
       {
-        "title": "Russia and Ukraine begin largest prisoner exchange of the war",
-        "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&amp;at_campaign=rss",
+        "title": "Watch: At the scene of large-scale Ukraine-Russia prisoner swap",
+        "url": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Tue, 15 Dec 2026 15:28:02 GMT"
+        "time": "Tue, 15 Dec 2026 17:42:03 GMT"
       },
       {
-        "title": "Three people injured after planes clip tails at JFK airport in New York",
-        "url": "https://www.bbc.co.uk/news/articles/cqvg20m52zm1o?at_medium=RSS&amp;at_campaign=rss",
+        "title": "Mother of Henry Nowak's killer to be deported on 9 January",
+        "url": "https://www.bbc.co.uk/news/articles/cm9w9zgzqlreo?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Tue, 15 Dec 2026 12:51:18 GMT"
+        "time": "Tue, 15 Dec 2026 17:34:50 GMT"
       }
     ],
     "projects": [
