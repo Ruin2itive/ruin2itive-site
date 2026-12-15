@@ -1,6 +1,6 @@
 {
-  "updated_iso": "2026-12-15T08:09:58.654Z",
-  "updated_local": "12/15/2026, 8:09:58 AM",
+  "updated_iso": "2026-12-15T09:08:14.256Z",
+  "updated_local": "12/15/2026, 9:08:14 AM",
   "sections": {
     "crypto": [
       {
@@ -42,12 +42,6 @@
         "time": "12/15/2026, 12:41:50 AM"
       },
       {
-        "title": "Open 486",
-        "url": "https://open486.com/",
-        "source": "hn",
-        "time": "12/15/2026, 7:16:05 AM"
-      },
-      {
         "title": "Skydive",
         "url": "https://openai.com/index/meet-skydive/",
         "source": "hn",
@@ -64,6 +58,12 @@
         "url": "https://www.notebookcheck.net/Exclusive-Qualcomm-builds-its-next-flagship-phone-chip-like-a-laptop-processor-and-that-is-concerning.1475714.0.html",
         "source": "hn",
         "time": "12/13/2026, 4:18:08 AM"
+      },
+      {
+        "title": "How to get P-384 certificates from Let's Encrypt",
+        "url": "https://sslboard.com/blog/p384-certificates-lets-encrypt.md/",
+        "source": "hn",
+        "time": "12/11/2026, 3:14:40 PM"
       }
     ],
     "world": [
@@ -80,22 +80,22 @@
         "time": "Tue, 15 Dec 2026 05:50:23 GMT"
       },
       {
+        "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+        "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&amp;at_campaign=rss",
+        "source": "world",
+        "time": "Tue, 15 Dec 2026 08:08:27 GMT"
+      },
+      {
         "title": "'Some of them I do not like', Trump on G20 leaders",
         "url": "https://www.bbc.co.uk/news/videos/crjwjed5jn2vo?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
         "time": "Tue, 15 Dec 2026 07:42:28 GMT"
       },
       {
-        "title": "UK electric vehicle sales target to be cut by government",
-        "url": "https://www.bbc.co.uk/news/articles/ckn90ww23xg9o?at_medium=RSS&amp;at_campaign=rss",
+        "title": "Car finance compensation scheme abandoned after watchdog errors",
+        "url": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Mon, 14 Dec 2026 22:02:39 GMT"
-      },
-      {
-        "title": "'We've lived the same stories,' Gisèle Pelicot tells Joanne Young as they meet for the first time",
-        "url": "https://www.bbc.co.uk/news/articles/cqrkgv6787k1o?at_medium=RSS&amp;at_campaign=rss",
-        "source": "world",
-        "time": "Mon, 14 Dec 2026 18:03:33 GMT"
+        "time": "Tue, 15 Dec 2026 08:29:32 GMT"
       }
     ],
     "projects": [
