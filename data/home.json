@@ -1,8 +1,20 @@
 {
-  "updated_iso": "2026-12-15T11:07:13.241Z",
-  "updated_local": "12/15/2026, 11:07:13 AM",
+  "updated_iso": "2026-12-15T12:10:29.127Z",
+  "updated_local": "12/15/2026, 12:10:29 PM",
   "sections": {
     "crypto": [
+      {
+        "title": "Vitalik Buterin Says Ethereum Should Move to 160-Bit Security as AI Threat Looms",
+        "url": "https://decrypt.co/385131/vitalik-buterin-says-ethereum-should-move-to-160-bit-security-as-ai-threat-looms",
+        "source": "crypto",
+        "time": "Tue, 15 Dec 2026 11:50:46 +0000"
+      },
+      {
+        "title": "Cyprus Operation Breaks Up $52M Crypto Investment Scam With 2,600 Victims",
+        "url": "https://decrypt.co/385129/cyprus-operation-breaks-up-52m-crypto-investment-scam-with-2600-victims",
+        "source": "crypto",
+        "time": "Tue, 15 Dec 2026 11:11:07 +0000"
+      },
       {
         "title": "Bitcoin Dips to $44K as Strong Dollar and Central Bank Week Weigh on Crypto",
         "url": "https://decrypt.co/385126/bitcoin-dips-to-44k-as-strong-dollar-and-central-bank-week-weigh-on-crypto",
@@ -20,21 +32,15 @@
         "url": "https://decrypt.co/385114/stablecoin-issuers-five-weeks-genius-act-deadline-occ-opens-doors",
         "source": "crypto",
         "time": "Mon, 14 Dec 2026 22:09:44 +0000"
-      },
-      {
-        "title": "OpenAI Launches Skydive, Letting ChatGPT Control Your Computer in Real Time",
-        "url": "https://decrypt.co/385095/openai-skydive-chatgpt-control-your-computer-real-time",
-        "source": "crypto",
-        "time": "Mon, 14 Dec 2026 20:36:02 +0000"
-      },
-      {
-        "title": "Bitmine Is One Weekly Buy Away From Ending Its Ethereum Streak",
-        "url": "https://decrypt.co/385093/bitmine-one-weekly-buy-away-from-ending-steak",
-        "source": "crypto",
-        "time": "Mon, 14 Dec 2026 19:36:04 +0000"
       }
     ],
     "hacker": [
+      {
+        "title": "Principles of Loop Engineering",
+        "url": "https://jonathannen.com/principles-of-loop-engineering/",
+        "source": "hn",
+        "time": "12/15/2026, 11:35:41 AM"
+      },
       {
         "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
         "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
@@ -58,12 +64,6 @@
         "url": "https://sslboard.com/blog/p384-certificates-lets-encrypt.md/",
         "source": "hn",
         "time": "12/11/2026, 3:14:40 PM"
-      },
-      {
-        "title": "Qualcomm builds its next flagship phone chip like a laptop processor",
-        "url": "https://www.notebookcheck.net/Exclusive-Qualcomm-builds-its-next-flagship-phone-chip-like-a-laptop-processor-and-that-is-concerning.1475714.0.html",
-        "source": "hn",
-        "time": "12/13/2026, 4:18:08 AM"
       }
     ],
     "world": [
@@ -71,7 +71,7 @@
         "title": "Millions of drivers face possible payment delays after car finance compensation scheme axed",
         "url": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Tue, 15 Dec 2026 10:48:53 GMT"
+        "time": "Tue, 15 Dec 2026 11:52:01 GMT"
       },
       {
         "title": "'Pretty brutal' social care system needs radical reform, says Baroness Casey",
@@ -80,10 +80,10 @@
         "time": "Tue, 15 Dec 2026 10:02:22 GMT"
       },
       {
-        "title": "Chris Mason: Burnham and Johnson in row over UK's position on Ukraine",
-        "url": "https://www.bbc.co.uk/news/articles/cky86z8jyp3zo?at_medium=RSS&amp;at_campaign=rss",
+        "title": "UK stance on Ukraine unchanged, Burnham says after Johnson criticism",
+        "url": "https://www.bbc.co.uk/news/articles/c6wy4rxn0141o?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Tue, 15 Dec 2026 05:50:23 GMT"
+        "time": "Tue, 15 Dec 2026 11:43:25 GMT"
       },
       {
         "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
@@ -92,7 +92,7 @@
         "time": "Tue, 15 Dec 2026 10:24:52 GMT"
       },
       {
-        "title": "'Some of them I do not like', Trump on G20 leaders",
+        "title": "'Some of them I do not like': Trump on G20 leaders",
         "url": "https://www.bbc.co.uk/news/videos/crjwjed5jn2vo?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
         "time": "Tue, 15 Dec 2026 07:42:28 GMT"
