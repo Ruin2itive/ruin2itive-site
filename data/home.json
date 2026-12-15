@@ -1,8 +1,14 @@
 {
-  "updated_iso": "2026-12-15T19:10:16.155Z",
-  "updated_local": "12/15/2026, 7:10:16 PM",
+  "updated_iso": "2026-12-15T20:07:09.132Z",
+  "updated_local": "12/15/2026, 8:07:09 PM",
   "sections": {
     "crypto": [
+      {
+        "title": "Anthropic Stock Jumps as Claude Maker Secures $1.9 Billion Australian Data Center Deal",
+        "url": "https://decrypt.co/385193/anthropic-stock-jumps-claude-maker-australian-data-center-deal",
+        "source": "crypto",
+        "time": "Tue, 15 Dec 2026 19:16:03 +0000"
+      },
       {
         "title": "The SEC Just Cleared the Way for WisdomTree to Put ETF Shares Directly Onchain",
         "url": "https://decrypt.co/385204/sec-clears-wisdomtree-etf-shares-onchain",
@@ -26,12 +32,6 @@
         "url": "https://decrypt.co/385159/bitcoin-price-down-64-percent-from-peak-what-happens-next",
         "source": "crypto",
         "time": "Tue, 15 Dec 2026 17:15:36 +0000"
-      },
-      {
-        "title": "Ledger Traces Bitcoin Taproot Key Flaw to Randomness Bug, Affecting Eight Apps",
-        "url": "https://decrypt.co/385155/ledger-traces-bitcoin-taproot-key-flaw-to-randomness-bug-affecting-eight-apps",
-        "source": "crypto",
-        "time": "Tue, 15 Dec 2026 15:54:09 +0000"
       }
     ],
     "hacker": [
@@ -40,6 +40,12 @@
         "url": "https://github.com/lostfnm/hotd0g",
         "source": "hn",
         "time": "12/15/2026, 4:03:32 PM"
+      },
+      {
+        "title": "OpenPilot 1.0",
+        "url": "https://blog.comma.ai/openpilot1.0/",
+        "source": "hn",
+        "time": "12/15/2026, 7:14:36 PM"
       },
       {
         "title": "Fibmalloc, the new fastest general-purpose memory allocator",
@@ -52,12 +58,6 @@
         "url": "https://jo3-l.dev/posts/chonky-sdk/",
         "source": "hn",
         "time": "12/15/2026, 4:19:24 PM"
-      },
-      {
-        "title": "Go Contributions in the LLM Era",
-        "url": "https://go.dev/blog/llm-era",
-        "source": "hn",
-        "time": "12/15/2026, 2:53:47 PM"
       }
     ],
     "world": [
@@ -86,10 +86,10 @@
         "time": "Tue, 15 Dec 2026 17:42:03 GMT"
       },
       {
-        "title": "Millions of drivers face possible payment delays after car finance compensation scheme axed",
-        "url": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&amp;at_campaign=rss",
+        "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
+        "url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Tue, 15 Dec 2026 16:46:39 GMT"
+        "time": "Tue, 15 Dec 2026 18:02:43 GMT"
       }
     ],
     "projects": [
