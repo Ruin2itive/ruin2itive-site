@@ -4,8 +4,18 @@
     "label": "hn",
     "source_url": "https://hnrss.org/newest?points=1",
     "take": 2,
-    "built_at": "2026-12-15T05:04:21.503Z"
+    "built_at": "2026-12-15T06:07:17.017Z"
   },
-  "error": "HTTP 502",
-  "items": []
+  "items": [
+    {
+      "title": "What models do when humanity disappears",
+      "url": "https://octopus-os.si/experiments/silent-earth/",
+      "date": "2026-12-15T06:02:32.000Z"
+    },
+    {
+      "title": "Clef 2: our most accurate decision model, now on Workers AI",
+      "url": "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/",
+      "date": "2026-12-15T06:02:15.000Z"
+    }
+  ]
 }
