@@ -1,6 +1,6 @@
 {
-  "updated_iso": "2026-12-15T09:08:14.256Z",
-  "updated_local": "12/15/2026, 9:08:14 AM",
+  "updated_iso": "2026-12-15T10:07:31.396Z",
+  "updated_local": "12/15/2026, 10:07:31 AM",
   "sections": {
     "crypto": [
       {
@@ -42,6 +42,12 @@
         "time": "12/15/2026, 12:41:50 AM"
       },
       {
+        "title": "Beal's Conjecture Solved [pdf]",
+        "url": "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
+        "source": "hn",
+        "time": "12/15/2026, 8:37:12 AM"
+      },
+      {
         "title": "Skydive",
         "url": "https://openai.com/index/meet-skydive/",
         "source": "hn",
@@ -54,12 +60,6 @@
         "time": "12/14/2026, 12:40:17 PM"
       },
       {
-        "title": "Qualcomm builds its next flagship phone chip like a laptop processor",
-        "url": "https://www.notebookcheck.net/Exclusive-Qualcomm-builds-its-next-flagship-phone-chip-like-a-laptop-processor-and-that-is-concerning.1475714.0.html",
-        "source": "hn",
-        "time": "12/13/2026, 4:18:08 AM"
-      },
-      {
         "title": "How to get P-384 certificates from Let's Encrypt",
         "url": "https://sslboard.com/blog/p384-certificates-lets-encrypt.md/",
         "source": "hn",
@@ -68,10 +68,16 @@
     ],
     "world": [
       {
-        "title": "Stories of social care failings enough to make blood boil, says government review",
+        "title": "Car finance compensation delay fears after key scheme is abandoned",
+        "url": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&amp;at_campaign=rss",
+        "source": "world",
+        "time": "Tue, 15 Dec 2026 09:37:23 GMT"
+      },
+      {
+        "title": "'Pretty brutal' social care system needs radical reform, says Baroness Casey",
         "url": "https://www.bbc.co.uk/news/articles/cqe87xknz10wo?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Tue, 15 Dec 2026 07:03:36 GMT"
+        "time": "Tue, 15 Dec 2026 10:02:22 GMT"
       },
       {
         "title": "Chris Mason: Burnham and Johnson in row over UK's position on Ukraine",
@@ -90,12 +96,6 @@
         "url": "https://www.bbc.co.uk/news/videos/crjwjed5jn2vo?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
         "time": "Tue, 15 Dec 2026 07:42:28 GMT"
-      },
-      {
-        "title": "Car finance compensation scheme abandoned after watchdog errors",
-        "url": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&amp;at_campaign=rss",
-        "source": "world",
-        "time": "Tue, 15 Dec 2026 08:29:32 GMT"
       }
     ],
     "projects": [
