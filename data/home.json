@@ -1,8 +1,20 @@
 {
-  "updated_iso": "2026-12-15T18:16:52.565Z",
-  "updated_local": "12/15/2026, 6:16:52 PM",
+  "updated_iso": "2026-12-15T19:05:42.624Z",
+  "updated_local": "12/15/2026, 7:05:42 PM",
   "sections": {
     "crypto": [
+      {
+        "title": "The SEC Just Cleared the Way for WisdomTree to Put ETF Shares Directly Onchain",
+        "url": "https://decrypt.co/385204/sec-clears-wisdomtree-etf-shares-onchain",
+        "source": "crypto",
+        "time": "Tue, 15 Dec 2026 18:46:03 +0000"
+      },
+      {
+        "title": "Saylor&#39;s Strategy Admits It Overissued STRC to Fuel Its Bitcoin Buying",
+        "url": "https://decrypt.co/385190/saylos-strategy-admits-overissued-strc-fuel-bitcoin-buying",
+        "source": "crypto",
+        "time": "Tue, 15 Dec 2026 18:16:03 +0000"
+      },
       {
         "title": "ANT, NVDA, BTC, ETH, NEAR: Most Traded Perps on Decrypt",
         "url": "https://decrypt.co/385175/ant-nvda-btc-eth-near-most-traded-perps-on-decrypt",
@@ -20,18 +32,6 @@
         "url": "https://decrypt.co/385155/ledger-traces-bitcoin-taproot-key-flaw-to-randomness-bug-affecting-eight-apps",
         "source": "crypto",
         "time": "Tue, 15 Dec 2026 15:54:09 +0000"
-      },
-      {
-        "title": "Crypto Hack Losses Hit Record $9.6B in 2026 as Binance Heist Dominates: CertiK",
-        "url": "https://decrypt.co/385134/crypto-hack-losses-hit-record-9-6b-in-2026-as-binance-heist-dominates-certik",
-        "source": "crypto",
-        "time": "Tue, 15 Dec 2026 14:01:02 +0000"
-      },
-      {
-        "title": "Morning Minute: Will Clavicular Save Bitcoin?",
-        "url": "https://decrypt.co/385147/morning-minute-will-clavicular-save-bitcoin",
-        "source": "crypto",
-        "time": "Tue, 15 Dec 2026 13:38:39 +0000"
       }
     ],
     "hacker": [
@@ -48,10 +48,10 @@
         "time": "12/15/2026, 5:26:23 PM"
       },
       {
-        "title": "ZRuby: A Ruby Implementation in Zig",
-        "url": "https://github.com/tenderlove/zruby",
+        "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+        "url": "https://jo3-l.dev/posts/chonky-sdk/",
         "source": "hn",
-        "time": "12/15/2026, 3:31:05 PM"
+        "time": "12/15/2026, 4:19:24 PM"
       },
       {
         "title": "Go Contributions in the LLM Era",
@@ -65,7 +65,7 @@
         "title": "No 10 launches inquiry after leak of UK ambassador's Trump memo",
         "url": "https://www.bbc.co.uk/news/articles/cmwy943w1dryo?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Tue, 15 Dec 2026 17:48:27 GMT"
+        "time": "Tue, 15 Dec 2026 18:31:57 GMT"
       },
       {
         "title": "Mother of Henry Nowak's killer to be deported on 9 January",
@@ -77,10 +77,10 @@
         "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
         "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Tue, 15 Dec 2026 18:12:59 GMT"
+        "time": "Tue, 15 Dec 2026 18:22:58 GMT"
       },
       {
-        "title": "Watch: At the scene of large-scale Ukraine-Russia prisoner swap",
+        "title": "Watch: Crowds cross border in major Ukraine-Russia prisoner swap",
         "url": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
         "time": "Tue, 15 Dec 2026 17:42:03 GMT"
