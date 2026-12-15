@@ -4,18 +4,8 @@
     "label": "hn",
     "source_url": "https://hnrss.org/newest?points=1",
     "take": 2,
-    "built_at": "2026-12-15T19:03:19.386Z"
+    "built_at": "2026-12-15T20:03:57.489Z"
   },
-  "items": [
-    {
-      "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
-      "url": "https://arxiv.org/abs/2612.22951",
-      "date": "2026-12-15T19:02:50.000Z"
-    },
-    {
-      "title": "Does anyone else find Claude Duet to be ridiculously expensive?",
-      "url": "https://leanmedia.org/does-anyone-else-find-claude-duet-to-be-ridiculously-expensive/",
-      "date": "2026-12-15T19:02:16.000Z"
-    }
-  ]
+  "error": "This operation was aborted",
+  "items": []
 }
