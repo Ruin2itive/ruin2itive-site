@@ -1,8 +1,20 @@
 {
-  "updated_iso": "2026-12-16T19:08:08.182Z",
-  "updated_local": "12/16/2026, 7:08:08 PM",
+  "updated_iso": "2026-12-16T20:05:06.684Z",
+  "updated_local": "12/16/2026, 8:05:06 PM",
   "sections": {
     "crypto": [
+      {
+        "title": "Anthropic Refuses to Share Full AI Safety Report With UK Lawmakers, Even in Confidence",
+        "url": "https://decrypt.co/385254/anthropic-refuses-share-full-ai-safety-report-uk-lawmakers",
+        "source": "crypto",
+        "time": "Wed, 16 Dec 2026 19:46:03 +0000"
+      },
+      {
+        "title": "Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
+        "url": "https://decrypt.co/385253/cathie-wood-buys-dip-again-ark-16m-coinbase-circle",
+        "source": "crypto",
+        "time": "Wed, 16 Dec 2026 19:17:12 +0000"
+      },
       {
         "title": "US Justice Department Hit by AI-Powered Hackers Exploiting Microsoft Flaw",
         "url": "https://decrypt.co/385250/justice-department-ai-powered-hack-microsoft-flaw",
@@ -20,21 +32,15 @@
         "url": "https://decrypt.co/385229/bitcoin-price-sliding-extreme-fear-crypto-market",
         "source": "crypto",
         "time": "Wed, 16 Dec 2026 16:18:09 +0000"
-      },
-      {
-        "title": "From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
-        "url": "https://decrypt.co/385223/coinbase-blackrock-etfs-base-lineup",
-        "source": "crypto",
-        "time": "Wed, 16 Dec 2026 13:01:02 +0000"
-      },
-      {
-        "title": "xQc’s Rage Coding Session Shows Why AI Prompt Engineering Is Officially Dead",
-        "url": "https://decrypt.co/385215/xqc-rage-coding-ai-prompt-engineering-officially-dead",
-        "source": "crypto",
-        "time": "Tue, 15 Dec 2026 22:32:00 +0000"
       }
     ],
     "hacker": [
+      {
+        "title": "The End of Anna's Archive",
+        "url": "https://annas-archive.gl/",
+        "source": "hn",
+        "time": "12/16/2026, 6:58:40 PM"
+      },
       {
         "title": "Gemini Titanium",
         "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
@@ -42,31 +48,31 @@
         "time": "12/16/2026, 4:03:28 PM"
       },
       {
-        "title": "Allstate has been attacked almost continuously by AI tools",
-        "url": "https://www.allstate.com/serviceupdate",
+        "title": "Missouri governor declares state of emergency over escalating cyber threats",
+        "url": "https://governor.mo.gov/press-releases/archive/governor-kehoe-signs-executive-order-declaring-state-emergency-further",
         "source": "hn",
-        "time": "12/16/2026, 4:22:03 PM"
+        "time": "12/16/2026, 7:22:42 PM"
+      },
+      {
+        "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+        "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+        "source": "hn",
+        "time": "12/16/2026, 6:45:47 PM"
       },
       {
         "title": "Micron and Apple expand partnership with American-made memory",
         "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
         "source": "hn",
         "time": "12/16/2026, 2:29:14 PM"
-      },
-      {
-        "title": "Opensky – Open-source alternative to OpenAI Skydive",
-        "url": "https://github.com/saadkamal/opensky",
-        "source": "hn",
-        "time": "12/16/2026, 3:19:06 PM"
-      },
-      {
-        "title": "AI undermines decades of research on effective problem solving",
-        "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
-        "source": "hn",
-        "time": "12/16/2026, 4:23:17 PM"
       }
     ],
     "world": [
+      {
+        "title": "New BBC licence fee plan for every household set out by culture secretary",
+        "url": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&amp;at_campaign=rss",
+        "source": "world",
+        "time": "Wed, 16 Dec 2026 20:02:05 GMT"
+      },
       {
         "title": "What does the new BBC funding plan mean for you?",
         "url": "https://www.bbc.co.uk/news/videos/cq33gxxmyev2o?at_medium=RSS&amp;at_campaign=rss",
@@ -80,22 +86,16 @@
         "time": "Wed, 16 Dec 2026 18:44:57 GMT"
       },
       {
-        "title": "Two UN peacekeepers killed by Israeli artillery in southern Syria, Guterres says",
+        "title": "Three UN peacekeepers killed by Israeli artillery in southern Syria, Nepal says",
         "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Wed, 16 Dec 2026 18:08:21 GMT"
+        "time": "Wed, 16 Dec 2026 19:24:43 GMT"
       },
       {
         "title": "Tommy Robinson given suspended jail sentence for harassing journalists",
         "url": "https://www.bbc.co.uk/news/articles/cj62pyx5w6qgo?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
         "time": "Wed, 16 Dec 2026 16:56:12 GMT"
-      },
-      {
-        "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
-        "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&amp;at_campaign=rss",
-        "source": "world",
-        "time": "Wed, 16 Dec 2026 09:11:30 GMT"
       }
     ],
     "projects": [
