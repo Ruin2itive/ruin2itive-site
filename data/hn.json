@@ -4,8 +4,18 @@
     "label": "hn",
     "source_url": "https://hnrss.org/newest?points=1",
     "take": 2,
-    "built_at": "2026-12-16T03:03:47.085Z"
+    "built_at": "2026-12-16T04:03:45.738Z"
   },
-  "error": "HTTP 502",
-  "items": []
+  "items": [
+    {
+      "title": "Farewell Christopher Curry, Who Planted the Acorn",
+      "url": "https://hackaday.com/2026/12/15/farewell-christopher-curry-who-planted-the-acorn/",
+      "date": "2026-12-16T04:01:39.000Z"
+    },
+    {
+      "title": "Republican US senator facing criticism after displaying bomb as Christmas tree",
+      "url": "https://www.theguardian.com/us-news/2026/dec/11/james-lankford-oklahoma-christmas-tree-bomb",
+      "date": "2026-12-16T04:01:22.000Z"
+    }
+  ]
 }
