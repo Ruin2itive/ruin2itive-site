@@ -4,18 +4,8 @@
     "label": "hn",
     "source_url": "https://hnrss.org/newest?points=1",
     "take": 2,
-    "built_at": "2026-12-16T02:04:13.040Z"
+    "built_at": "2026-12-16T03:03:47.085Z"
   },
-  "items": [
-    {
-      "title": "Isabel J. Kim, \"You, Me, Her, You, Her, I\" (2022)",
-      "url": "https://strangehorizons.com/wordpress/fiction/you-me-her-you-her-i/",
-      "date": "2026-12-16T02:02:59.000Z"
-    },
-    {
-      "title": "All in on DLang [video]",
-      "url": "https://www.youtube.com/watch?v=gsA82bN92-U",
-      "date": "2026-12-16T02:02:46.000Z"
-    }
-  ]
+  "error": "HTTP 502",
+  "items": []
 }
