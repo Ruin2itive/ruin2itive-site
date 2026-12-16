@@ -1,8 +1,14 @@
 {
-  "updated_iso": "2026-12-16T16:10:12.747Z",
-  "updated_local": "12/16/2026, 4:10:12 PM",
+  "updated_iso": "2026-12-16T17:04:59.943Z",
+  "updated_local": "12/16/2026, 5:04:59 PM",
   "sections": {
     "crypto": [
+      {
+        "title": "Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
+        "url": "https://decrypt.co/385229/bitcoin-price-sliding-extreme-fear-crypto-market",
+        "source": "crypto",
+        "time": "Wed, 16 Dec 2026 16:18:09 +0000"
+      },
       {
         "title": "From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
         "url": "https://decrypt.co/385223/coinbase-blackrock-etfs-base-lineup",
@@ -26,15 +32,15 @@
         "url": "https://decrypt.co/385210/nvidia-halts-shipments-china-ai-chips",
         "source": "crypto",
         "time": "Tue, 15 Dec 2026 20:26:28 +0000"
-      },
-      {
-        "title": "Anthropic Stock Jumps as Claude Maker Secures $1.9 Billion Australian Data Center Deal",
-        "url": "https://decrypt.co/385193/anthropic-stock-jumps-claude-maker-australian-data-center-deal",
-        "source": "crypto",
-        "time": "Tue, 15 Dec 2026 19:16:03 +0000"
       }
     ],
     "hacker": [
+      {
+        "title": "Gemini Titanium",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+        "source": "hn",
+        "time": "12/16/2026, 4:03:28 PM"
+      },
       {
         "title": "Micron and Apple expand partnership with American-made memory",
         "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
@@ -42,7 +48,13 @@
         "time": "12/16/2026, 2:29:14 PM"
       },
       {
-        "title": "Opensky – The best open-source alternative to OpenAI Skydive",
+        "title": "Allstate has been attacked almost continuously by AI tools",
+        "url": "https://www.allstate.com/serviceupdate",
+        "source": "hn",
+        "time": "12/16/2026, 4:22:03 PM"
+      },
+      {
+        "title": "Opensky – Open-source alternative to OpenAI Skydive",
         "url": "https://github.com/saadkamal/opensky",
         "source": "hn",
         "time": "12/16/2026, 3:19:06 PM"
@@ -52,18 +64,6 @@
         "url": "https://arxiv.org/abs/2612.23815",
         "source": "hn",
         "time": "12/16/2026, 2:01:47 PM"
-      },
-      {
-        "title": "Ubiquiti Introduces UniFi Remote and Hardware KVM",
-        "url": "https://blog.ui.com/article/introducing-unifi-remote",
-        "source": "hn",
-        "time": "12/16/2026, 12:02:30 PM"
-      },
-      {
-        "title": "Gemini Titanium",
-        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-        "source": "hn",
-        "time": "12/16/2026, 4:03:28 PM"
       }
     ],
     "world": [
@@ -74,28 +74,28 @@
         "time": "Wed, 16 Dec 2026 15:19:45 GMT"
       },
       {
-        "title": "West Ham co-owner David Sullivan faces new sexual misconduct claims from 12 women",
-        "url": "https://www.bbc.co.uk/news/articles/cqdjvv8zgrzdo?at_medium=RSS&amp;at_campaign=rss",
-        "source": "world",
-        "time": "Tue, 15 Dec 2026 22:00:03 GMT"
-      },
-      {
         "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
         "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
         "time": "Wed, 16 Dec 2026 09:11:30 GMT"
       },
       {
+        "title": "Man who plotted terror attacks jailed for 20 years",
+        "url": "https://www.bbc.co.uk/news/articles/cmzx9l2w4920o?at_medium=RSS&amp;at_campaign=rss",
+        "source": "world",
+        "time": "Wed, 16 Dec 2026 16:58:39 GMT"
+      },
+      {
         "title": "Tommy Robinson given suspended jail sentence for harassing journalists",
         "url": "https://www.bbc.co.uk/news/articles/cj62pyx5w6qgo?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Wed, 16 Dec 2026 13:24:44 GMT"
+        "time": "Wed, 16 Dec 2026 16:56:12 GMT"
       },
       {
-        "title": "Burnham warns AI-led cyber attacks could target bank accounts",
-        "url": "https://www.bbc.co.uk/news/articles/cwjd7mpxl0dvo?at_medium=RSS&amp;at_campaign=rss",
+        "title": "Two UN peacekeepers killed by Israeli artillery fire in southern Syria, Guterres says",
+        "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Wed, 16 Dec 2026 10:58:13 GMT"
+        "time": "Wed, 16 Dec 2026 16:46:13 GMT"
       }
     ],
     "projects": [
