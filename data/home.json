@@ -1,6 +1,6 @@
 {
-  "updated_iso": "2026-12-16T11:11:00.721Z",
-  "updated_local": "12/16/2026, 11:11:00 AM",
+  "updated_iso": "2026-12-16T12:08:19.765Z",
+  "updated_local": "12/16/2026, 12:08:19 PM",
   "sections": {
     "crypto": [
       {
@@ -36,6 +36,18 @@
     ],
     "hacker": [
       {
+        "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+        "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+        "source": "hn",
+        "time": "12/16/2026, 11:02:32 AM"
+      },
+      {
+        "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
+        "url": "https://cloud-lab-lovis.vercel.app",
+        "source": "hn",
+        "time": "12/16/2026, 10:14:21 AM"
+      },
+      {
         "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
         "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
         "source": "hn",
@@ -48,22 +60,10 @@
         "time": "12/15/2026, 4:03:32 PM"
       },
       {
-        "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
-        "url": "https://cloud-lab-lovis.vercel.app",
+        "title": "Pwned Rewind: Your Data Breach History in Review",
+        "url": "https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/",
         "source": "hn",
-        "time": "12/16/2026, 10:14:21 AM"
-      },
-      {
-        "title": "AI attack tools are making margin calls on tech debt",
-        "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-        "source": "hn",
-        "time": "12/16/2026, 3:26:39 AM"
-      },
-      {
-        "title": "OpenPilot 1.0",
-        "url": "https://blog.comma.ai/openpilot1.0/",
-        "source": "hn",
-        "time": "12/15/2026, 7:14:36 PM"
+        "time": "12/16/2026, 10:19:51 AM"
       }
     ],
     "world": [
@@ -80,22 +80,22 @@
         "time": "Tue, 15 Dec 2026 22:00:03 GMT"
       },
       {
-        "title": "UK inflation rate remains at 3.6%",
+        "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
         "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
         "time": "Wed, 16 Dec 2026 09:11:30 GMT"
       },
       {
-        "title": "No 10 launches inquiry after leak of UK ambassador's Trump memo",
-        "url": "https://www.bbc.co.uk/news/articles/cmwy943w1dryo?at_medium=RSS&amp;at_campaign=rss",
+        "title": "Burnham warns AI-led cyber attacks could target bank accounts",
+        "url": "https://www.bbc.co.uk/news/articles/cwjd7mpxl0dvo?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Tue, 15 Dec 2026 22:17:57 GMT"
+        "time": "Wed, 16 Dec 2026 10:58:13 GMT"
       },
       {
-        "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-        "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&amp;at_campaign=rss",
+        "title": "Harry and Meghan share Christmas card with Archie and Lilibet at their home",
+        "url": "https://www.bbc.co.uk/news/articles/cmzx9l1l6191o?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Wed, 16 Dec 2026 10:02:36 GMT"
+        "time": "Tue, 15 Dec 2026 22:01:19 GMT"
       }
     ],
     "projects": [
