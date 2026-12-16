@@ -4,18 +4,8 @@
     "label": "hn",
     "source_url": "https://hnrss.org/newest?points=1",
     "take": 2,
-    "built_at": "2026-12-16T07:03:41.762Z"
+    "built_at": "2026-12-16T08:04:41.843Z"
   },
-  "items": [
-    {
-      "title": "Tell HN: It's \"IBM's HCP Terraform Breach\", Not \"HashiCorp's\"",
-      "url": "https://news.ycombinator.com/item?id=50915919",
-      "date": "2026-12-16T07:02:26.000Z"
-    },
-    {
-      "title": "Bluetooth 7.0 can do Video",
-      "url": "https://www.theverge.com/tech/1056913/bluetooth-high-data-throughput-hdt-argenox-video-streaming",
-      "date": "2026-12-16T07:01:15.000Z"
-    }
-  ]
+  "error": "HTTP 502",
+  "items": []
 }
