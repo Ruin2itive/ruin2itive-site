@@ -4,18 +4,8 @@
     "label": "hn",
     "source_url": "https://hnrss.org/newest?points=1",
     "take": 2,
-    "built_at": "2026-12-15T22:03:22.800Z"
+    "built_at": "2026-12-16T00:09:06.771Z"
   },
-  "items": [
-    {
-      "title": "The Resurgence of \"Love Thy Neighbor\" Politics",
-      "url": "https://www.newyorker.com/news/the-lede/the-resurgence-of-love-thy-neighbor-politics",
-      "date": "2026-12-15T22:01:20.000Z"
-    },
-    {
-      "title": "Don't let infrastructure slow down your agent build",
-      "url": "https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build",
-      "date": "2026-12-15T22:00:44.000Z"
-    }
-  ]
+  "error": "This operation was aborted",
+  "items": []
 }
