@@ -4,8 +4,18 @@
     "label": "hn",
     "source_url": "https://hnrss.org/newest?points=1",
     "take": 2,
-    "built_at": "2026-12-16T10:03:13.000Z"
+    "built_at": "2026-12-16T11:03:00.506Z"
   },
-  "error": "fetch failed",
-  "items": []
+  "items": [
+    {
+      "title": "Kling 4.5 Preview",
+      "url": "https://kling.ai/release-note/release-history",
+      "date": "2026-12-16T10:59:20.000Z"
+    },
+    {
+      "title": "Making Firecracker Deterministic",
+      "url": "https://trigger.dev/blog/deterministic-firecracker-vms",
+      "date": "2026-12-16T10:58:08.000Z"
+    }
+  ]
 }
