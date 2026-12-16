@@ -4,18 +4,8 @@
     "label": "hn",
     "source_url": "https://hnrss.org/newest?points=1",
     "take": 2,
-    "built_at": "2026-12-16T09:03:58.834Z"
+    "built_at": "2026-12-16T10:03:13.000Z"
   },
-  "items": [
-    {
-      "title": "What it takes to generate a Chinese font",
-      "url": "https://www.mixfont.com/blog/what-it-takes-to-generate-a-chinese-font",
-      "date": "2026-12-16T08:58:29.000Z"
-    },
-    {
-      "title": "BBC to be funded by £150 fee for all households",
-      "url": "https://www.theguardian.com/media/2026/dec/16/bbc-licence-fee-all-households-universal-levy-cut-150-burnham",
-      "date": "2026-12-16T08:57:53.000Z"
-    }
-  ]
+  "error": "fetch failed",
+  "items": []
 }
