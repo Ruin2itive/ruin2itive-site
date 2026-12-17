@@ -4,18 +4,8 @@
     "label": "hn",
     "source_url": "https://hnrss.org/newest?points=1",
     "take": 2,
-    "built_at": "2026-12-17T11:02:30.224Z"
+    "built_at": "2026-12-17T12:03:54.498Z"
   },
-  "items": [
-    {
-      "title": "Smartphone makers reuse RAM from scrapped devices for 50M 2027 phones",
-      "url": "https://www.tomshardware.com/pc-components/dram/smartphone-makers-are-melting-used-ram-off-discarded-devices-to-build-over-50-million-new-phones-in-2027-reballed-memory-surges-150-percent-to-cover-4-9-percent-of-global-shipments",
-      "date": "2026-12-17T11:00:10.000Z"
-    },
-    {
-      "title": "OXIL: Hybrid Rust/Metal LLM engine (3.3s 500K cold start, 162 tok/s M1 Max)",
-      "url": "https://github.com/zach0028/oxil/blob/main/docs/DIRECT_METAL_ENGINE.md",
-      "date": "2026-12-17T10:59:34.000Z"
-    }
-  ]
+  "error": "HTTP 502",
+  "items": []
 }
