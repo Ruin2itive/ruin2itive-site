@@ -4,8 +4,18 @@
     "label": "hn",
     "source_url": "https://hnrss.org/newest?points=1",
     "take": 2,
-    "built_at": "2026-12-17T09:03:20.352Z"
+    "built_at": "2026-12-17T10:02:43.210Z"
   },
-  "error": "fetch failed",
-  "items": []
+  "items": [
+    {
+      "title": "Show HN: An open registry of cryptography in 105,000 open-source packages",
+      "url": "https://opencbom.com/",
+      "date": "2026-12-17T10:01:28.000Z"
+    },
+    {
+      "title": "Claude reverse engineered my 15yo car head unit and built a custom home screen",
+      "url": "https://www.reddit.com/r/ClaudeCode/comments/1ymeogt/claude_reverse_engineered_my_15yo_car_head_unit/",
+      "date": "2026-12-17T09:59:32.000Z"
+    }
+  ]
 }
