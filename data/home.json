@@ -1,6 +1,6 @@
 {
-  "updated_iso": "2026-12-17T14:10:16.804Z",
-  "updated_local": "12/17/2026, 2:10:16 PM",
+  "updated_iso": "2026-12-17T15:05:20.608Z",
+  "updated_local": "12/17/2026, 3:05:20 PM",
   "sections": {
     "crypto": [
       {
@@ -36,22 +36,22 @@
     ],
     "hacker": [
       {
-        "title": "Thailand to charge $13 entry fee",
-        "url": "https://www.thestandard.com.hk/world/article/351499/Thailand-approves-flat-110-entry-fee-for-foreign-tourists",
+        "title": "Bill C-22's passage is a generational mistake",
+        "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
         "source": "hn",
-        "time": "12/17/2026, 1:44:38 PM"
+        "time": "12/17/2026, 2:24:52 PM"
+      },
+      {
+        "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
+        "url": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
+        "source": "hn",
+        "time": "12/17/2026, 2:22:02 PM"
       },
       {
         "title": "The end of Anna's Archive",
         "url": "https://annas-archive.gl/",
         "source": "hn",
         "time": "12/16/2026, 6:58:40 PM"
-      },
-      {
-        "title": "Own Your Phone",
-        "url": "https://www.ownyourphone.org/",
-        "source": "hn",
-        "time": "12/16/2026, 7:58:25 PM"
       }
     ],
     "world": [
@@ -65,7 +65,7 @@
         "title": "What's in the prime minister's 10-year plan?",
         "url": "https://www.bbc.co.uk/news/articles/cry866qv85q1o?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Thu, 17 Dec 2026 13:49:10 GMT"
+        "time": "Thu, 17 Dec 2026 14:24:29 GMT"
       },
       {
         "title": "BBC presses PM following plan announcement",
@@ -74,16 +74,16 @@
         "time": "Thu, 17 Dec 2026 13:16:22 GMT"
       },
       {
+        "title": "Interest rates held at 4% in knife-edge vote but February rise possible",
+        "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&amp;at_campaign=rss",
+        "source": "world",
+        "time": "Thu, 17 Dec 2026 14:19:13 GMT"
+      },
+      {
         "title": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
         "url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
         "time": "Thu, 17 Dec 2026 14:04:59 GMT"
-      },
-      {
-        "title": "Congress to vote on overriding Trump after he vetoes new Epstein bill",
-        "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&amp;at_campaign=rss",
-        "source": "world",
-        "time": "Thu, 17 Dec 2026 14:05:07 GMT"
       }
     ],
     "projects": [
