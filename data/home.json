@@ -1,6 +1,6 @@
 {
-  "updated_iso": "2026-12-17T01:12:09.586Z",
-  "updated_local": "12/17/2026, 1:12:09 AM",
+  "updated_iso": "2026-12-17T02:08:53.516Z",
+  "updated_local": "12/17/2026, 2:08:53 AM",
   "sections": {
     "crypto": [
       {
@@ -42,10 +42,16 @@
         "time": "12/16/2026, 6:58:40 PM"
       },
       {
-        "title": "Own Your Phone Initiative",
+        "title": "Own Your Phone",
         "url": "https://www.ownyourphone.org/",
         "source": "hn",
         "time": "12/16/2026, 7:58:25 PM"
+      },
+      {
+        "title": "Linux privilege escalation on every kernel from v4.20",
+        "url": "https://seclists.org/oss-sec/2026/q4/1214",
+        "source": "hn",
+        "time": "12/17/2026, 12:04:32 AM"
       },
       {
         "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
