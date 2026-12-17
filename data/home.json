@@ -1,8 +1,14 @@
 {
-  "updated_iso": "2026-12-17T17:09:03.072Z",
-  "updated_local": "12/17/2026, 5:09:03 PM",
+  "updated_iso": "2026-12-17T18:05:45.401Z",
+  "updated_local": "12/17/2026, 6:05:45 PM",
   "sections": {
     "crypto": [
+      {
+        "title": "Kraken&#39;s Parent Unveils New Way to Buy Into Private Companies Before They IPO",
+        "url": "https://decrypt.co/385301/kraken-parent-xpo-buy-into-private-companies-before-ipo",
+        "source": "crypto",
+        "time": "Thu, 17 Dec 2026 17:06:05 +0000"
+      },
       {
         "title": "Ethereum Foundation Found a &#39;Much More Devastating Attack&#39; on Bitcoin&#39;s Cryptography",
         "url": "https://decrypt.co/385298/ethereum-foundation-much-more-devastating-attack-cryptography-bitcoin",
@@ -26,12 +32,6 @@
         "url": "https://decrypt.co/385258/chinese-researcher-uses-openai-attack-bitcoin-cryptography",
         "source": "crypto",
         "time": "Wed, 16 Dec 2026 20:36:03 +0000"
-      },
-      {
-        "title": "Anthropic Refuses to Share Full AI Safety Report With UK Lawmakers, Even in Confidence",
-        "url": "https://decrypt.co/385254/anthropic-refuses-share-full-ai-safety-report-uk-lawmakers",
-        "source": "crypto",
-        "time": "Wed, 16 Dec 2026 19:46:03 +0000"
       }
     ],
     "hacker": [
@@ -54,16 +54,16 @@
         "time": "12/17/2026, 4:05:10 PM"
       },
       {
+        "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
+        "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
+        "source": "hn",
+        "time": "12/17/2026, 4:45:43 PM"
+      },
+      {
         "title": "Spotify Shocked to Learn Someone Else Distributing Music Without Paying Artists",
         "url": "https://bloatberg.com/2026/12/17/spotify-shocked-to-learn-someone-else-distributing-music-without-paying-artists",
         "source": "hn",
         "time": "12/17/2026, 3:52:14 PM"
-      },
-      {
-        "title": "Tasklet (YC P26) Is Hiring for Customer Success in SF",
-        "url": "https://tasklet.ai/careers/customer-success-engineer",
-        "source": "hn",
-        "time": "12/17/2026, 5:00:14 PM"
       }
     ],
     "world": [
@@ -74,10 +74,10 @@
         "time": "Thu, 17 Dec 2026 14:49:02 GMT"
       },
       {
-        "title": "Analysis: Burnham's plan felt like the launch of a personal manifesto",
-        "url": "https://www.bbc.co.uk/news/articles/cmx200le009lo?at_medium=RSS&amp;at_campaign=rss",
+        "title": "Housing, health and welfare: BBC reporters on what PM's plan means for you",
+        "url": "https://www.bbc.co.uk/news/articles/cmp866zy9ydjo?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Thu, 17 Dec 2026 13:23:16 GMT"
+        "time": "Thu, 17 Dec 2026 17:26:57 GMT"
       },
       {
         "title": "What's in the prime minister's 10-year plan?",
@@ -89,13 +89,13 @@
         "title": "Does Andy Burnham's 10-year plan add up?",
         "url": "https://www.bbc.co.uk/news/articles/cwvg22nvemm7o?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Thu, 17 Dec 2026 16:11:21 GMT"
+        "time": "Thu, 17 Dec 2026 17:14:37 GMT"
       },
       {
         "title": "What is the House of Lords and how is Andy Burnham proposing to change it?",
         "url": "https://www.bbc.co.uk/news/articles/cw33gg677lxno?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Thu, 17 Dec 2026 16:06:43 GMT"
+        "time": "Thu, 17 Dec 2026 17:48:25 GMT"
       }
     ],
     "projects": [
