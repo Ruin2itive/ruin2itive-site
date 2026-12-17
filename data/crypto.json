@@ -4,18 +4,18 @@
     "label": "decrypt",
     "source_url": "https://decrypt.co/feed",
     "take": 2,
-    "built_at": "2026-12-17T15:02:35.232Z"
+    "built_at": "2026-12-17T16:02:50.456Z"
   },
   "items": [
+    {
+      "title": "Morning Minute: AI Takes Aim at Bitcoin’s Cryptography",
+      "url": "https://decrypt.co/385273/morning-minute-ai-bitcoin-cryptography",
+      "date": "2026-12-17T15:27:34.000Z"
+    },
     {
       "title": "From Reading Lips to Guessing PINs: GPT-6.3 Astra Is Getting Creepy",
       "url": "https://decrypt.co/385260/reading-lips-guessing-pins-gpt-6-3-astra-getting-creepy",
       "date": "2026-12-16T22:15:02.000Z"
-    },
-    {
-      "title": "Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
-      "url": "https://decrypt.co/385258/chinese-researcher-uses-openai-attack-bitcoin-cryptography",
-      "date": "2026-12-16T20:36:03.000Z"
     }
   ]
 }
