@@ -4,18 +4,8 @@
     "label": "hn",
     "source_url": "https://hnrss.org/newest?points=1",
     "take": 2,
-    "built_at": "2026-12-17T13:02:47.076Z"
+    "built_at": "2026-12-17T14:02:41.653Z"
   },
-  "items": [
-    {
-      "title": "Australian influencer Lily Jay has left a trail of deception across the world",
-      "url": "https://www.abc.net.au/news/2026-12-16/influencer-lilyjays-trail-of-deception-crosses-globe/107446596",
-      "date": "2026-12-17T13:01:36.000Z"
-    },
-    {
-      "title": "I will help you adopt bidets, please comply",
-      "url": "https://blog.iggy.land/bidet",
-      "date": "2026-12-17T13:00:17.000Z"
-    }
-  ]
+  "error": "HTTP 502",
+  "items": []
 }
