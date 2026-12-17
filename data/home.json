@@ -1,6 +1,6 @@
 {
-  "updated_iso": "2026-12-17T19:04:35.551Z",
-  "updated_local": "12/17/2026, 7:04:35 PM",
+  "updated_iso": "2026-12-17T20:05:32.076Z",
+  "updated_local": "12/17/2026, 8:05:32 PM",
   "sections": {
     "crypto": [
       {
@@ -42,7 +42,13 @@
         "time": "12/17/2026, 6:33:57 PM"
       },
       {
-        "title": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
+        "title": "Bill C-22's passage is a generational mistake",
+        "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+        "source": "hn",
+        "time": "12/17/2026, 2:24:52 PM"
+      },
+      {
+        "title": "Goodbye Electron: Native desktop and web on Rune",
         "url": "https://opencode.ai/changelog/v2.6.0",
         "source": "hn",
         "time": "12/17/2026, 3:01:06 PM"
@@ -54,16 +60,10 @@
         "time": "12/17/2026, 5:05:34 PM"
       },
       {
-        "title": "Technical analysis of the November 2026 security incident",
-        "url": "https://1password.com/blog/security-incident-technical-analysis-nov-2026",
+        "title": "1Password autofill leaked name, email and partial card numbers",
+        "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
         "source": "hn",
-        "time": "12/17/2026, 5:40:40 PM"
-      },
-      {
-        "title": "Bill C-22's passage is a generational mistake",
-        "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
-        "source": "hn",
-        "time": "12/17/2026, 2:24:52 PM"
+        "time": "12/17/2026, 5:43:42 PM"
       }
     ],
     "world": [
@@ -74,16 +74,16 @@
         "time": "Thu, 17 Dec 2026 18:48:11 GMT"
       },
       {
-        "title": "Housing, health and welfare: BBC reporters on what PM's plan means for you",
-        "url": "https://www.bbc.co.uk/news/articles/cmp866zy9ydjo?at_medium=RSS&amp;at_campaign=rss",
-        "source": "world",
-        "time": "Thu, 17 Dec 2026 17:26:57 GMT"
-      },
-      {
         "title": "What's in the prime minister's 10-year plan?",
         "url": "https://www.bbc.co.uk/news/articles/cry866qv85q1o?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
         "time": "Thu, 17 Dec 2026 14:24:29 GMT"
+      },
+      {
+        "title": "Housing, health and welfare: BBC reporters on what PM's plan means for you",
+        "url": "https://www.bbc.co.uk/news/articles/cmp866zy9ydjo?at_medium=RSS&amp;at_campaign=rss",
+        "source": "world",
+        "time": "Thu, 17 Dec 2026 17:26:57 GMT"
       },
       {
         "title": "Does Andy Burnham's 10-year plan add up?",
