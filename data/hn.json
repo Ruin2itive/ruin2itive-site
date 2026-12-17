@@ -4,18 +4,18 @@
     "label": "hn",
     "source_url": "https://hnrss.org/newest?points=1",
     "take": 2,
-    "built_at": "2026-12-17T10:02:43.210Z"
+    "built_at": "2026-12-17T11:02:30.224Z"
   },
   "items": [
     {
-      "title": "Show HN: An open registry of cryptography in 105,000 open-source packages",
-      "url": "https://opencbom.com/",
-      "date": "2026-12-17T10:01:28.000Z"
+      "title": "Smartphone makers reuse RAM from scrapped devices for 50M 2027 phones",
+      "url": "https://www.tomshardware.com/pc-components/dram/smartphone-makers-are-melting-used-ram-off-discarded-devices-to-build-over-50-million-new-phones-in-2027-reballed-memory-surges-150-percent-to-cover-4-9-percent-of-global-shipments",
+      "date": "2026-12-17T11:00:10.000Z"
     },
     {
-      "title": "Claude reverse engineered my 15yo car head unit and built a custom home screen",
-      "url": "https://www.reddit.com/r/ClaudeCode/comments/1ymeogt/claude_reverse_engineered_my_15yo_car_head_unit/",
-      "date": "2026-12-17T09:59:32.000Z"
+      "title": "OXIL: Hybrid Rust/Metal LLM engine (3.3s 500K cold start, 162 tok/s M1 Max)",
+      "url": "https://github.com/zach0028/oxil/blob/main/docs/DIRECT_METAL_ENGINE.md",
+      "date": "2026-12-17T10:59:34.000Z"
     }
   ]
 }
