@@ -4,8 +4,18 @@
     "label": "hn",
     "source_url": "https://hnrss.org/newest?points=1",
     "take": 2,
-    "built_at": "2026-12-17T02:04:02.400Z"
+    "built_at": "2026-12-17T03:03:50.744Z"
   },
-  "error": "HTTP 502",
-  "items": []
+  "items": [
+    {
+      "title": "Microsoft is removing BIOS support from Windows 11 for \"security\" reasons",
+      "url": "https://www.techspot.com/news/114970-microsoft-removing-bios-support-windows-11-security-reasons.html",
+      "date": "2026-12-17T03:02:12.000Z"
+    },
+    {
+      "title": "Yirla, a paid-media analyst MCP server, is in Claude's connector directory",
+      "url": "https://www.yirla.com/claude/",
+      "date": "2026-12-17T03:01:11.000Z"
+    }
+  ]
 }
