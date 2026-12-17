@@ -1,8 +1,14 @@
 {
-  "updated_iso": "2026-12-17T16:11:37.933Z",
-  "updated_local": "12/17/2026, 4:11:37 PM",
+  "updated_iso": "2026-12-17T17:04:53.177Z",
+  "updated_local": "12/17/2026, 5:04:53 PM",
   "sections": {
     "crypto": [
+      {
+        "title": "Ethereum Foundation Found a &#39;Much More Devastating Attack&#39; on Bitcoin&#39;s Cryptography",
+        "url": "https://decrypt.co/385298/ethereum-foundation-much-more-devastating-attack-cryptography-bitcoin",
+        "source": "crypto",
+        "time": "Thu, 17 Dec 2026 16:26:58 +0000"
+      },
       {
         "title": "Morning Minute: AI Takes Aim at Bitcoin’s Cryptography",
         "url": "https://decrypt.co/385273/morning-minute-ai-bitcoin-cryptography",
@@ -26,12 +32,6 @@
         "url": "https://decrypt.co/385254/anthropic-refuses-share-full-ai-safety-report-uk-lawmakers",
         "source": "crypto",
         "time": "Wed, 16 Dec 2026 19:46:03 +0000"
-      },
-      {
-        "title": "Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
-        "url": "https://decrypt.co/385253/cathie-wood-buys-dip-again-ark-16m-coinbase-circle",
-        "source": "crypto",
-        "time": "Wed, 16 Dec 2026 19:17:12 +0000"
       }
     ],
     "hacker": [
@@ -46,6 +46,12 @@
         "url": "https://opencode.ai/changelog/v2.6.0",
         "source": "hn",
         "time": "12/17/2026, 3:01:06 PM"
+      },
+      {
+        "title": "Mistral 5 Flash and Nano",
+        "url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
+        "source": "hn",
+        "time": "12/17/2026, 4:05:10 PM"
       },
       {
         "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
@@ -74,16 +80,16 @@
         "time": "Thu, 17 Dec 2026 14:24:29 GMT"
       },
       {
-        "title": "Watch: BBC presses PM following plan announcement",
-        "url": "https://www.bbc.co.uk/news/videos/cm20vv157qxeo?at_medium=RSS&amp;at_campaign=rss",
+        "title": "Does Andy Burnham's 10-year plan add up?",
+        "url": "https://www.bbc.co.uk/news/articles/cwvg22nvemm7o?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Thu, 17 Dec 2026 13:16:22 GMT"
+        "time": "Thu, 17 Dec 2026 16:11:21 GMT"
       },
       {
-        "title": "Interest rates held at 4% in knife-edge vote but February rise possible",
-        "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&amp;at_campaign=rss",
+        "title": "What is the House of Lords and how is Andy Burnham proposing to change it?",
+        "url": "https://www.bbc.co.uk/news/articles/cw33gg677lxno?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Thu, 17 Dec 2026 15:34:08 GMT"
+        "time": "Thu, 17 Dec 2026 16:06:43 GMT"
       }
     ],
     "projects": [
