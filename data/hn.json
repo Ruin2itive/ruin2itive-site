@@ -4,18 +4,8 @@
     "label": "hn",
     "source_url": "https://hnrss.org/newest?points=1",
     "take": 2,
-    "built_at": "2026-12-17T17:02:45.926Z"
+    "built_at": "2026-12-17T18:02:46.530Z"
   },
-  "items": [
-    {
-      "title": "The Shrinking Half-Life of an Inference Advantage",
-      "url": "https://edwingao.com/posts/shrinking-half-life-of-an-inference-advantage",
-      "date": "2026-12-17T17:02:18.000Z"
-    },
-    {
-      "title": "The first System One model for {Struct}ured Extraction",
-      "url": "https://landmark.landbase.com/",
-      "date": "2026-12-17T17:00:43.000Z"
-    }
-  ]
+  "error": "This operation was aborted",
+  "items": []
 }
