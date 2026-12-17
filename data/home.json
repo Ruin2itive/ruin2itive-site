@@ -1,8 +1,14 @@
 {
-  "updated_iso": "2026-12-17T21:09:18.778Z",
-  "updated_local": "12/17/2026, 9:09:18 PM",
+  "updated_iso": "2026-12-17T22:05:01.256Z",
+  "updated_local": "12/17/2026, 10:05:01 PM",
   "sections": {
     "crypto": [
+      {
+        "title": "Senate Panel Threatens to Compel Nvidia’s Board Chair to Testify Over AI Chip Exports to China",
+        "url": "https://decrypt.co/385333/senate-panel-threatens-nvidia-board-testify-ai-chip-exports-china",
+        "source": "crypto",
+        "time": "Thu, 17 Dec 2026 21:35:52 +0000"
+      },
       {
         "title": "Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
         "url": "https://decrypt.co/385319/brazil-mercado-bitcoin-reopens-crypto-withdrawals-six-weeks-after-hack",
@@ -26,12 +32,6 @@
         "url": "https://decrypt.co/385301/kraken-parent-xpo-buy-into-private-companies-before-ipo",
         "source": "crypto",
         "time": "Thu, 17 Dec 2026 17:06:05 +0000"
-      },
-      {
-        "title": "Ethereum Foundation Found a &#39;Much More Devastating Attack&#39; on Bitcoin&#39;s Cryptography",
-        "url": "https://decrypt.co/385298/ethereum-foundation-much-more-devastating-attack-cryptography-bitcoin",
-        "source": "crypto",
-        "time": "Thu, 17 Dec 2026 16:26:58 +0000"
       }
     ],
     "hacker": [
@@ -42,16 +42,16 @@
         "time": "12/17/2026, 6:33:57 PM"
       },
       {
+        "title": "9.6 CVE in RedHat's Keycloak actively being exploited",
+        "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+        "source": "hn",
+        "time": "12/17/2026, 8:44:55 PM"
+      },
+      {
         "title": "Bill C-22's passage is a generational mistake",
         "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
         "source": "hn",
         "time": "12/17/2026, 2:24:52 PM"
-      },
-      {
-        "title": "Goodbye Electron: Native desktop and web on Rune",
-        "url": "https://opencode.ai/changelog/v2.6.0",
-        "source": "hn",
-        "time": "12/17/2026, 3:01:06 PM"
       },
       {
         "title": "Google Search now forcing login after 30 results",
@@ -60,10 +60,10 @@
         "time": "12/17/2026, 12:17:40 AM"
       },
       {
-        "title": "Claude Conjectures",
-        "url": "https://www.anthropic.com/conjectures",
+        "title": "AI companies said the quiet part out loud",
+        "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
         "source": "hn",
-        "time": "12/17/2026, 5:05:34 PM"
+        "time": "12/17/2026, 9:33:07 PM"
       }
     ],
     "world": [
@@ -80,6 +80,12 @@
         "time": "Thu, 17 Dec 2026 14:24:29 GMT"
       },
       {
+        "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+        "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&amp;at_campaign=rss",
+        "source": "world",
+        "time": "Thu, 17 Dec 2026 21:51:52 GMT"
+      },
+      {
         "title": "Analysis: Trump faces fresh Republican fury as Epstein backlash erupts again",
         "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
@@ -90,12 +96,6 @@
         "url": "https://www.bbc.co.uk/news/articles/cqz0kvd457r4o?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
         "time": "Thu, 17 Dec 2026 18:28:09 GMT"
-      },
-      {
-        "title": "Medical experts submit new report to challenge Letby appeal evidence",
-        "url": "https://www.bbc.co.uk/news/articles/cwkgrr3y0zreo?at_medium=RSS&amp;at_campaign=rss",
-        "source": "world",
-        "time": "Thu, 17 Dec 2026 15:52:53 GMT"
       }
     ],
     "projects": [
