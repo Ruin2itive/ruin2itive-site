@@ -4,18 +4,8 @@
     "label": "hn",
     "source_url": "https://hnrss.org/newest?points=1",
     "take": 2,
-    "built_at": "2026-12-18T16:02:59.824Z"
+    "built_at": "2026-12-18T17:02:59.273Z"
   },
-  "items": [
-    {
-      "title": "Ask HN: Native rewrites or faster interpreted languages?",
-      "url": "https://news.ycombinator.com/item?id=50953161",
-      "date": "2026-12-18T16:01:00.000Z"
-    },
-    {
-      "title": "Exporting and Importing a MediaWiki Backup XML for the First Time",
-      "url": "https://rtnf.substack.com/p/exporting-and-importing-a-mediawiki",
-      "date": "2026-12-18T16:00:37.000Z"
-    }
-  ]
+  "error": "This operation was aborted",
+  "items": []
 }
