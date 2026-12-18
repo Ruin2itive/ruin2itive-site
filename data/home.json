@@ -1,8 +1,20 @@
 {
-  "updated_iso": "2026-12-18T13:10:05.573Z",
-  "updated_local": "12/18/2026, 1:10:05 PM",
+  "updated_iso": "2026-12-18T14:05:23.568Z",
+  "updated_local": "12/18/2026, 2:05:23 PM",
   "sections": {
     "crypto": [
+      {
+        "title": "North Korean Hackers Posed as Crypto Firm &#39;CITA Lab&#39; to Target DevOps Staff: FBI",
+        "url": "https://decrypt.co/385371/north-korean-hackers-posed-as-crypto-firm-cita-lab-to-target-devops-staff-fbi",
+        "source": "crypto",
+        "time": "Fri, 18 Dec 2026 13:18:36 +0000"
+      },
+      {
+        "title": "Morning Minute: Anthropic Offers $100M to Test Claude’s Biology Ideas",
+        "url": "https://decrypt.co/385368/morning-minute-anthropic-offers-100m-to-test-claudes-biology-ideas",
+        "source": "crypto",
+        "time": "Fri, 18 Dec 2026 13:07:43 +0000"
+      },
       {
         "title": "Why Bitcoin&#39;s $40K Zone Is &#39;A Level to Watch Rather Than a Line to Defend&#39;",
         "url": "https://decrypt.co/385365/why-bitcoins-40k-zone-is-a-level-to-watch-rather-than-a-line-to-defend",
@@ -20,18 +32,6 @@
         "url": "https://decrypt.co/385359/lutnick-expects-indictment-very-soon-for-alice-huang-woman-at-center-of-nvidia-scandal",
         "source": "crypto",
         "time": "Fri, 18 Dec 2026 10:31:02 +0000"
-      },
-      {
-        "title": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor",
-        "url": "https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach",
-        "source": "crypto",
-        "time": "Thu, 17 Dec 2026 22:59:41 +0000"
-      },
-      {
-        "title": "Jack Dorsey&#39;s Block to Pay Nearly $1 Billion Over Cash App&#39;s Money-Laundering Failures",
-        "url": "https://decrypt.co/385348/jack-dorsey-block-pay-nearly-1-billion-cash-app-money-laundering-failures",
-        "source": "crypto",
-        "time": "Thu, 17 Dec 2026 22:41:13 +0000"
       }
     ],
     "hacker": [
@@ -48,6 +48,12 @@
         "time": "12/18/2026, 11:30:32 AM"
       },
       {
+        "title": "Long Live Anna's Archive",
+        "url": "https://murugappan.com/long-live-annas-archive/",
+        "source": "hn",
+        "time": "12/18/2026, 1:33:32 PM"
+      },
+      {
         "title": "Lies, Damned Lies, and AI Benchmarks",
         "url": "https://hamel.dev/blog/posts/benchmarks/",
         "source": "hn",
@@ -58,20 +64,14 @@
         "url": "https://meet.hn",
         "source": "hn",
         "time": "12/18/2026, 4:55:30 AM"
-      },
-      {
-        "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
-        "url": "https://github.com/jonathanmuller/NoModem",
-        "source": "hn",
-        "time": "12/18/2026, 5:40:48 AM"
       }
     ],
     "world": [
       {
-        "title": "Palace statement was 'reasonable', Burnham says",
-        "url": "https://www.bbc.co.uk/news/videos/cx9877qvz432o?at_medium=RSS&amp;at_campaign=rss",
+        "title": "Why has the King got involved in Burnham's Lords plan?",
+        "url": "https://www.bbc.co.uk/news/videos/cjlyddyg22rxo?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Fri, 18 Dec 2026 08:37:28 GMT"
+        "time": "Fri, 18 Dec 2026 13:00:09 GMT"
       },
       {
         "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
@@ -86,16 +86,16 @@
         "time": "Fri, 18 Dec 2026 02:38:57 GMT"
       },
       {
-        "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
-        "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&amp;at_campaign=rss",
-        "source": "world",
-        "time": "Fri, 18 Dec 2026 10:55:10 GMT"
-      },
-      {
         "title": "Justin Timberlake tells documentary he was abused as a toddler",
         "url": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
         "time": "Fri, 18 Dec 2026 12:49:23 GMT"
+      },
+      {
+        "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+        "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&amp;at_campaign=rss",
+        "source": "world",
+        "time": "Fri, 18 Dec 2026 13:12:29 GMT"
       }
     ],
     "projects": [
