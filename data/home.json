@@ -1,8 +1,14 @@
 {
-  "updated_iso": "2026-12-18T21:08:56.275Z",
-  "updated_local": "12/18/2026, 9:08:56 PM",
+  "updated_iso": "2026-12-18T22:05:00.514Z",
+  "updated_local": "12/18/2026, 10:05:00 PM",
   "sections": {
     "crypto": [
+      {
+        "title": "Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It",
+        "url": "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea",
+        "source": "crypto",
+        "time": "Fri, 18 Dec 2026 21:36:02 +0000"
+      },
       {
         "title": "13 Years Ago, a Bitcoin Meme Was Born: Who Is Still HODLing?",
         "url": "https://decrypt.co/385392/13-years-ago-bitcoin-meme-born-who-still-hodling",
@@ -26,12 +32,6 @@
         "url": "https://decrypt.co/385371/north-korean-hackers-posed-as-crypto-firm-cita-lab-to-target-devops-staff-fbi",
         "source": "crypto",
         "time": "Fri, 18 Dec 2026 13:18:36 +0000"
-      },
-      {
-        "title": "Morning Minute: Anthropic Offers $100M to Test Claude’s Biology Ideas",
-        "url": "https://decrypt.co/385368/morning-minute-anthropic-offers-100m-to-test-claudes-biology-ideas",
-        "source": "crypto",
-        "time": "Fri, 18 Dec 2026 13:07:43 +0000"
       }
     ],
     "hacker": [
@@ -40,6 +40,12 @@
         "url": "https://project-elyx.github.io/ATor/",
         "source": "hn",
         "time": "12/18/2026, 6:06:01 PM"
+      },
+      {
+        "title": "Redis Confirms GitHub Breach: Hijacked Accounts Hit Signing Key",
+        "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+        "source": "hn",
+        "time": "12/18/2026, 8:56:56 PM"
       },
       {
         "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)",
@@ -54,16 +60,10 @@
         "time": "12/18/2026, 6:04:36 PM"
       },
       {
-        "title": "GPT‑Live‑1.2 with full-duplex video",
-        "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+        "title": "New versions of CockroachDB are going to be closed source",
+        "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
         "source": "hn",
-        "time": "12/18/2026, 4:04:39 PM"
-      },
-      {
-        "title": "Gemini Helium",
-        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-        "source": "hn",
-        "time": "12/18/2026, 4:33:12 PM"
+        "time": "12/18/2026, 8:50:26 PM"
       }
     ],
     "world": [
@@ -89,7 +89,7 @@
         "title": "Woman suffers life-threatening injuries as three hurt on Glasgow Carnival ride",
         "url": "https://www.bbc.co.uk/news/articles/cw3dgde9kxrxo?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Fri, 18 Dec 2026 20:00:37 GMT"
+        "time": "Fri, 18 Dec 2026 21:12:38 GMT"
       },
       {
         "title": "Government publishes data on foreign national convictions after legal challenge",
