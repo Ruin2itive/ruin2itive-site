@@ -1,8 +1,14 @@
 {
-  "updated_iso": "2026-12-18T10:10:18.440Z",
-  "updated_local": "12/18/2026, 10:10:18 AM",
+  "updated_iso": "2026-12-18T11:05:10.147Z",
+  "updated_local": "12/18/2026, 11:05:10 AM",
   "sections": {
     "crypto": [
+      {
+        "title": "Lutnick Expects Indictment &#39;Very Soon&#39; for Alice Huang, Woman at Center of Nvidia Scandal",
+        "url": "https://decrypt.co/385359/lutnick-expects-indictment-very-soon-for-alice-huang-woman-at-center-of-nvidia-scandal",
+        "source": "crypto",
+        "time": "Fri, 18 Dec 2026 10:31:02 +0000"
+      },
       {
         "title": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor",
         "url": "https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach",
@@ -26,12 +32,6 @@
         "url": "https://decrypt.co/385319/brazil-mercado-bitcoin-reopens-crypto-withdrawals-six-weeks-after-hack",
         "source": "crypto",
         "time": "Thu, 17 Dec 2026 20:05:41 +0000"
-      },
-      {
-        "title": "The SEC Just Blessed DeFi Lending—Without Writing a Rule",
-        "url": "https://decrypt.co/385310/sec-just-blessed-defi-lending-without-writing-rule",
-        "source": "crypto",
-        "time": "Thu, 17 Dec 2026 18:46:03 +0000"
       }
     ],
     "hacker": [
@@ -48,16 +48,16 @@
         "time": "12/18/2026, 5:40:48 AM"
       },
       {
-        "title": "Mistral 5 Nano and Flash",
-        "url": "https://mistral.ai/news/mistral-5/",
-        "source": "hn",
-        "time": "12/17/2026, 6:33:57 PM"
-      },
-      {
         "title": "Lies, Damned Lies, and AI Benchmarks",
         "url": "https://hamel.dev/blog/posts/benchmarks/",
         "source": "hn",
         "time": "12/18/2026, 8:44:07 AM"
+      },
+      {
+        "title": "Mistral 5 Nano and Flash",
+        "url": "https://mistral.ai/news/mistral-5/",
+        "source": "hn",
+        "time": "12/17/2026, 6:33:57 PM"
       },
       {
         "title": "Bill C-22's passage is a generational mistake",
@@ -77,25 +77,25 @@
         "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
         "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Fri, 18 Dec 2026 09:47:36 GMT"
+        "time": "Fri, 18 Dec 2026 10:44:25 GMT"
       },
       {
-        "title": "Analysis: Trump faces onslaught from Congress in preview of what's to come",
+        "title": "Analysis: Republican loyalty to Trump in Congress suddenly comes crashing down",
         "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
         "time": "Fri, 18 Dec 2026 02:38:57 GMT"
       },
       {
-        "title": "How one AI tool is supercharging hacking",
-        "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&amp;at_campaign=rss",
-        "source": "world",
-        "time": "Fri, 18 Dec 2026 00:32:48 GMT"
-      },
-      {
         "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
         "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Fri, 18 Dec 2026 09:30:56 GMT"
+        "time": "Fri, 18 Dec 2026 10:55:10 GMT"
+      },
+      {
+        "title": "Why some cyclists run red lights - and what could stop them",
+        "url": "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&amp;at_campaign=rss",
+        "source": "world",
+        "time": "Fri, 18 Dec 2026 00:01:55 GMT"
       }
     ],
     "projects": [
