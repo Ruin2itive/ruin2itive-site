@@ -1,6 +1,6 @@
 {
-  "updated_iso": "2026-12-18T22:08:09.291Z",
-  "updated_local": "12/18/2026, 10:08:09 PM",
+  "updated_iso": "2026-12-18T23:04:14.087Z",
+  "updated_local": "12/18/2026, 11:04:14 PM",
   "sections": {
     "crypto": [
       {
@@ -42,31 +42,37 @@
         "time": "12/18/2026, 6:06:01 PM"
       },
       {
-        "title": "Redis Confirms GitHub Breach: Hijacked Accounts Hit Signing Key",
+        "title": "Muse Glimmer 30B",
+        "url": "https://dev.meta.ai/models/muse-glimmer",
+        "source": "hn",
+        "time": "12/18/2026, 9:24:54 PM"
+      },
+      {
+        "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
         "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
         "source": "hn",
         "time": "12/18/2026, 8:56:56 PM"
       },
       {
-        "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)",
+        "title": "New versions of CockroachDB are going to be closed source",
+        "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
+        "source": "hn",
+        "time": "12/18/2026, 8:50:26 PM"
+      },
+      {
+        "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
         "url": "https://github.com/V3sr/chonk.cpp",
         "source": "hn",
         "time": "12/18/2026, 7:57:18 PM"
-      },
-      {
-        "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
-        "url": "https://github.com/emberian/swarmholler",
-        "source": "hn",
-        "time": "12/18/2026, 6:04:36 PM"
-      },
-      {
-        "title": "Muse Glimmer 30B",
-        "url": "https://dev.meta.ai/models/muse-glimmer",
-        "source": "hn",
-        "time": "12/18/2026, 9:24:54 PM"
       }
     ],
     "world": [
+      {
+        "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+        "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&amp;at_campaign=rss",
+        "source": "world",
+        "time": "Fri, 18 Dec 2026 22:41:40 GMT"
+      },
       {
         "title": "Britain can't be a 'museum state', says Burnham on Lords plans",
         "url": "https://www.bbc.co.uk/news/articles/c9rkggkp74lpo?at_medium=RSS&amp;at_campaign=rss",
@@ -90,12 +96,6 @@
         "url": "https://www.bbc.co.uk/news/articles/cw3dgde9kxrxo?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
         "time": "Fri, 18 Dec 2026 21:12:38 GMT"
-      },
-      {
-        "title": "Government publishes data on foreign national convictions after legal challenge",
-        "url": "https://www.bbc.co.uk/news/articles/c6jd7d52y3v5o?at_medium=RSS&amp;at_campaign=rss",
-        "source": "world",
-        "time": "Fri, 18 Dec 2026 19:55:04 GMT"
       }
     ],
     "projects": [
