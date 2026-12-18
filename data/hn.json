@@ -4,18 +4,8 @@
     "label": "hn",
     "source_url": "https://hnrss.org/newest?points=1",
     "take": 2,
-    "built_at": "2026-12-18T10:02:42.378Z"
+    "built_at": "2026-12-18T11:02:35.880Z"
   },
-  "items": [
-    {
-      "title": "Avengers, Dune and Harry Potter Got a Pirate Site Blockade Before Their Release",
-      "url": "https://torrentfreak.com/avengers-dune-and-harry-potter-got-a-pirate-site-blockade-before-their-release/",
-      "date": "2026-12-18T10:02:28.000Z"
-    },
-    {
-      "title": "The Coming Technological Singularity:How to Survive in the Post-Human Era",
-      "url": "https://edoras.sdsu.edu/~vinge/misc/singularity.html",
-      "date": "2026-12-18T10:01:02.000Z"
-    }
-  ]
+  "error": "HTTP 502",
+  "items": []
 }
