@@ -1,8 +1,14 @@
 {
-  "updated_iso": "2026-12-18T17:05:12.794Z",
-  "updated_local": "12/18/2026, 5:05:12 PM",
+  "updated_iso": "2026-12-18T17:09:46.669Z",
+  "updated_local": "12/18/2026, 5:09:46 PM",
   "sections": {
     "crypto": [
+      {
+        "title": "Bitcoin Whale Moves $23 Million in BTC After 15 Years of Dormancy",
+        "url": "https://decrypt.co/385375/bitcoin-whale-moves-23-million-btc-15-years-dormancy",
+        "source": "crypto",
+        "time": "Fri, 18 Dec 2026 17:08:44 +0000"
+      },
       {
         "title": "North Korean Hackers Posed as Crypto Firm &#39;CITA Lab&#39; to Target DevOps Staff: FBI",
         "url": "https://decrypt.co/385371/north-korean-hackers-posed-as-crypto-firm-cita-lab-to-target-devops-staff-fbi",
@@ -26,26 +32,20 @@
         "url": "https://decrypt.co/385362/bitcoin-developers-drop-tripwire-in-revised-quantum-era-upgrade-plan-dubbed-waystone",
         "source": "crypto",
         "time": "Fri, 18 Dec 2026 11:40:30 +0000"
-      },
-      {
-        "title": "Lutnick Expects Indictment &#39;Very Soon&#39; for Alice Huang, Woman at Center of Nvidia Scandal",
-        "url": "https://decrypt.co/385359/lutnick-expects-indictment-very-soon-for-alice-huang-woman-at-center-of-nvidia-scandal",
-        "source": "crypto",
-        "time": "Fri, 18 Dec 2026 10:31:02 +0000"
       }
     ],
     "hacker": [
-      {
-        "title": "Gemini Helium",
-        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-        "source": "hn",
-        "time": "12/18/2026, 4:33:12 PM"
-      },
       {
         "title": "Long Live Anna's Archive",
         "url": "https://murugappan.com/long-live-annas-archive/",
         "source": "hn",
         "time": "12/18/2026, 1:33:32 PM"
+      },
+      {
+        "title": "Gemini Helium",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+        "source": "hn",
+        "time": "12/18/2026, 4:33:12 PM"
       },
       {
         "title": "GPT‑Live‑1.2 with full-duplex video",
@@ -86,16 +86,16 @@
         "time": "Fri, 18 Dec 2026 16:29:25 GMT"
       },
       {
-        "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
-        "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&amp;at_campaign=rss",
-        "source": "world",
-        "time": "Fri, 18 Dec 2026 16:43:38 GMT"
-      },
-      {
-        "title": "Analysis: Republican loyalty to Trump in Congress suddenly comes crashing down",
+        "title": "Analysis: Republican loyalty to Trump in Congress comes crashing down after Epstein veto",
         "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
         "time": "Fri, 18 Dec 2026 02:38:57 GMT"
+      },
+      {
+        "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+        "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&amp;at_campaign=rss",
+        "source": "world",
+        "time": "Fri, 18 Dec 2026 15:16:26 GMT"
       }
     ],
     "projects": [
