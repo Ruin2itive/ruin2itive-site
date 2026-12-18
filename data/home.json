@@ -1,6 +1,6 @@
 {
-  "updated_iso": "2026-12-18T05:11:01.874Z",
-  "updated_local": "12/18/2026, 5:11:01 AM",
+  "updated_iso": "2026-12-18T06:09:56.210Z",
+  "updated_local": "12/18/2026, 6:09:56 AM",
   "sections": {
     "crypto": [
       {
@@ -36,6 +36,12 @@
     ],
     "hacker": [
       {
+        "title": "The Hacker News community in your city",
+        "url": "https://meet.hn",
+        "source": "hn",
+        "time": "12/18/2026, 4:55:30 AM"
+      },
+      {
         "title": "Mistral 5 Nano and Flash",
         "url": "https://mistral.ai/news/mistral-5/",
         "source": "hn",
@@ -54,36 +60,30 @@
         "time": "12/17/2026, 6:42:36 AM"
       },
       {
-        "title": "Keycloak authentication bypass/account takeover vulnerability",
-        "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+        "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+        "url": "https://github.com/web-casa/divemakeup",
         "source": "hn",
-        "time": "12/17/2026, 8:44:55 PM"
-      },
-      {
-        "title": "Goodbye Electron: Native desktop and web on Rune",
-        "url": "https://opencode.ai/changelog/v2.6.0",
-        "source": "hn",
-        "time": "12/17/2026, 3:01:06 PM"
+        "time": "12/18/2026, 5:30:04 AM"
       }
     ],
     "world": [
       {
-        "title": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
-        "url": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&amp;at_campaign=rss",
+        "title": "'Consensual' path to reforming House of Lords exists, PM tells BBC",
+        "url": "https://www.bbc.co.uk/news/articles/c9p8334mr34mo?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Thu, 17 Dec 2026 20:47:12 GMT"
+        "time": "Fri, 18 Dec 2026 06:00:11 GMT"
       },
       {
-        "title": "What's in the prime minister's plan?",
-        "url": "https://www.bbc.co.uk/news/articles/cry866qv85q1o?at_medium=RSS&amp;at_campaign=rss",
+        "title": "'Judge me on the cost of living' says Burnham",
+        "url": "https://www.bbc.co.uk/news/videos/cr15eed3kzyeo?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Thu, 17 Dec 2026 14:24:29 GMT"
+        "time": "Fri, 18 Dec 2026 06:00:23 GMT"
       },
       {
-        "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+        "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
         "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Thu, 17 Dec 2026 23:57:19 GMT"
+        "time": "Fri, 18 Dec 2026 05:44:39 GMT"
       },
       {
         "title": "Analysis: Trump faces onslaught from Congress in preview of what's to come",
@@ -92,10 +92,10 @@
         "time": "Fri, 18 Dec 2026 02:38:57 GMT"
       },
       {
-        "title": "How MI5 stopped an Iran 'assassination' plot in London",
-        "url": "https://www.bbc.co.uk/news/articles/cqz0kvd457r4o?at_medium=RSS&amp;at_campaign=rss",
+        "title": "Drivers risking lives for online views at illegal street races and car meets, police warn",
+        "url": "https://www.bbc.co.uk/news/articles/cm8e08nerdz7o?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Thu, 17 Dec 2026 18:28:09 GMT"
+        "time": "Fri, 18 Dec 2026 06:04:01 GMT"
       }
     ],
     "projects": [
