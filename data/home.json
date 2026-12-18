@@ -1,8 +1,14 @@
 {
-  "updated_iso": "2026-12-18T17:09:46.669Z",
-  "updated_local": "12/18/2026, 5:09:46 PM",
+  "updated_iso": "2026-12-18T18:06:54.566Z",
+  "updated_local": "12/18/2026, 6:06:54 PM",
   "sections": {
     "crypto": [
+      {
+        "title": "Coinbase Drops Identity Verification Provider After Customer Data Breach",
+        "url": "https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach",
+        "source": "crypto",
+        "time": "Fri, 18 Dec 2026 17:52:03 +0000"
+      },
       {
         "title": "Bitcoin Whale Moves $23 Million in BTC After 15 Years of Dormancy",
         "url": "https://decrypt.co/385375/bitcoin-whale-moves-23-million-btc-15-years-dormancy",
@@ -26,12 +32,6 @@
         "url": "https://decrypt.co/385365/why-bitcoins-40k-zone-is-a-level-to-watch-rather-than-a-line-to-defend",
         "source": "crypto",
         "time": "Fri, 18 Dec 2026 12:55:58 +0000"
-      },
-      {
-        "title": "Bitcoin Developers Drop &#39;Tripwire&#39; in Revised Quantum-Era Upgrade Plan Dubbed &#39;Waystone&#39;",
-        "url": "https://decrypt.co/385362/bitcoin-developers-drop-tripwire-in-revised-quantum-era-upgrade-plan-dubbed-waystone",
-        "source": "crypto",
-        "time": "Fri, 18 Dec 2026 11:40:30 +0000"
       }
     ],
     "hacker": [
@@ -42,28 +42,28 @@
         "time": "12/18/2026, 1:33:32 PM"
       },
       {
-        "title": "Gemini Helium",
-        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-        "source": "hn",
-        "time": "12/18/2026, 4:33:12 PM"
-      },
-      {
         "title": "GPT‑Live‑1.2 with full-duplex video",
         "url": "https://openai.com/index/introducing-gpt-live-1-2/",
         "source": "hn",
         "time": "12/18/2026, 4:04:39 PM"
       },
       {
-        "title": "Anthropic's Rattle Language",
-        "url": "https://github.com/anthropics/rattle",
+        "title": "Gemini Helium",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
         "source": "hn",
-        "time": "12/18/2026, 4:15:01 PM"
+        "time": "12/18/2026, 4:33:12 PM"
       },
       {
         "title": "Contabo got pwned. How bad is it? They'd like to know too",
         "url": "https://chalmovsky.com/posts/contabo",
         "source": "hn",
         "time": "12/18/2026, 2:10:45 PM"
+      },
+      {
+        "title": "An attack with explosive drones in Colombia on Tuesday left more than 50 injured",
+        "url": "https://www.razon.com.mx/mundo/2026/12/15/ataque-con-drones-explosivos-hoy-martes-en-colombia-deja-mas-de-50-heridos/",
+        "source": "hn",
+        "time": "12/18/2026, 5:14:45 PM"
       }
     ],
     "world": [
