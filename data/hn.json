@@ -4,8 +4,18 @@
     "label": "hn",
     "source_url": "https://hnrss.org/newest?points=1",
     "take": 2,
-    "built_at": "2026-12-18T05:02:48.474Z"
+    "built_at": "2026-12-18T06:05:23.982Z"
   },
-  "error": "HTTP 502",
-  "items": []
+  "items": [
+    {
+      "title": "Kerbwise: Website Audit and SEO Checker",
+      "url": "https://chromewebstore.google.com/detail/kerbwise-website-audit-se/apgmkkhnppbkphghnohhmjcjdhdmkknb",
+      "date": "2026-12-18T06:02:51.000Z"
+    },
+    {
+      "title": "US State Dep takes some systems offline following potential security incident",
+      "url": "https://www.reuters.com/world/us/us-state-department-takes-some-systems-offline-following-potential-security-2026-12-17/",
+      "date": "2026-12-18T05:58:27.000Z"
+    }
+  ]
 }
