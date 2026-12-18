@@ -4,18 +4,8 @@
     "label": "hn",
     "source_url": "https://hnrss.org/newest?points=1",
     "take": 2,
-    "built_at": "2026-12-18T19:02:48.882Z"
+    "built_at": "2026-12-18T20:02:46.199Z"
   },
-  "items": [
-    {
-      "title": "Build a better search for your AI agent with DuckDB",
-      "url": "https://motherduck.com/blog/build-a-better-search-for-your-ai-agent-with-duckdb/",
-      "date": "2026-12-18T19:02:20.000Z"
-    },
-    {
-      "title": "Having Access to J.a.r.v.i.s. Does Not Suddenly Make You Tony Stark",
-      "url": "https://paveldanov.net/programmers-limbo/having-access-to-jarvis-does-not-make-you-tony-stark/",
-      "date": "2026-12-18T19:02:18.000Z"
-    }
-  ]
+  "error": "HTTP 502",
+  "items": []
 }
