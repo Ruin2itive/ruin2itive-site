@@ -1,6 +1,6 @@
 {
-  "updated_iso": "2026-12-19T08:06:51.042Z",
-  "updated_local": "12/19/2026, 8:06:51 AM",
+  "updated_iso": "2026-12-19T09:05:28.252Z",
+  "updated_local": "12/19/2026, 9:05:28 AM",
   "sections": {
     "crypto": [
       {
@@ -36,18 +36,6 @@
     ],
     "hacker": [
       {
-        "title": "42% of websites that accepted \"Reject all\" still loaded trackers",
-        "url": "https://opendingo.com/research/2026-11-popular-websites",
-        "source": "hn",
-        "time": "12/19/2026, 5:17:10 AM"
-      },
-      {
-        "title": "Expanding our safeguards on AI research",
-        "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-        "source": "hn",
-        "time": "12/19/2026, 1:45:19 AM"
-      },
-      {
         "title": "Anna's Archive Torrent Swarm Triage",
         "url": "https://project-elyx.github.io/ATor/",
         "source": "hn",
@@ -64,6 +52,12 @@
         "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
         "source": "hn",
         "time": "12/19/2026, 1:31:44 AM"
+      },
+      {
+        "title": "Gemini Helium",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+        "source": "hn",
+        "time": "12/18/2026, 4:33:12 PM"
       }
     ],
     "world": [
@@ -86,16 +80,16 @@
         "time": "Fri, 18 Dec 2026 23:54:54 GMT"
       },
       {
-        "title": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
-        "url": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&amp;at_campaign=rss",
-        "source": "world",
-        "time": "Sat, 19 Dec 2026 00:16:22 GMT"
-      },
-      {
         "title": "Married at First Sight UK cast members urge Ofcom to investigate show",
         "url": "https://www.bbc.co.uk/news/articles/cmlydvp4wdw5o?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
         "time": "Sat, 19 Dec 2026 00:27:37 GMT"
+      },
+      {
+        "title": "Chris Mason: Burnham seems determined to scrap the Lords - but can he deliver?",
+        "url": "https://www.bbc.co.uk/news/articles/cqn0d03ywprro?at_medium=RSS&amp;at_campaign=rss",
+        "source": "world",
+        "time": "Fri, 18 Dec 2026 16:36:56 GMT"
       }
     ],
     "projects": [
