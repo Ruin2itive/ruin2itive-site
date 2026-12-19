@@ -4,8 +4,18 @@
     "label": "hn",
     "source_url": "https://hnrss.org/newest?points=1",
     "take": 2,
-    "built_at": "2026-12-19T17:02:25.897Z"
+    "built_at": "2026-12-19T18:03:04.260Z"
   },
-  "error": "HTTP 502",
-  "items": []
+  "items": [
+    {
+      "title": "Aura v0.3.0: Shipping a Deterministic Guard for AI Agents as an NPM Package",
+      "url": "https://medium.com/@kate8382/aura-v0-3-0-shipping-a-deterministic-guard-for-ai-agents-as-an-npm-package-e5cdb5eba4b9",
+      "date": "2026-12-19T18:02:11.000Z"
+    },
+    {
+      "title": "Inert-UI: An HTML and CSS UI library for server-rendered apps",
+      "url": "https://inertui.dev/",
+      "date": "2026-12-19T17:58:59.000Z"
+    }
+  ]
 }
