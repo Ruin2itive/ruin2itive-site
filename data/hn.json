@@ -4,8 +4,18 @@
     "label": "hn",
     "source_url": "https://hnrss.org/newest?points=1",
     "take": 2,
-    "built_at": "2026-12-19T06:04:31.626Z"
+    "built_at": "2026-12-19T07:02:54.817Z"
   },
-  "error": "HTTP 502",
-  "items": []
+  "items": [
+    {
+      "title": "Bun 1.5 (AOT compilation for JavaScript)",
+      "url": "https://bun.com/blog/bun-v1.5",
+      "date": "2026-12-19T07:00:36.000Z"
+    },
+    {
+      "title": "Email writing in the age of AI: my paradox",
+      "url": "https://news.ycombinator.com/item?id=50962378",
+      "date": "2026-12-19T06:58:25.000Z"
+    }
+  ]
 }
