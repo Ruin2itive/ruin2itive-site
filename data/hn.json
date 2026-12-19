@@ -4,18 +4,8 @@
     "label": "hn",
     "source_url": "https://hnrss.org/newest?points=1",
     "take": 2,
-    "built_at": "2026-12-19T10:02:30.421Z"
+    "built_at": "2026-12-19T12:03:59.626Z"
   },
-  "items": [
-    {
-      "title": "GB Electricity – Batteries",
-      "url": "https://gbelectricity.uk/batteries",
-      "date": "2026-12-19T09:54:40.000Z"
-    },
-    {
-      "title": "What Is a CDN and How Does It Work",
-      "url": "https://www.red5.net/blog/what-is-a-cdn-and-how-does-it-work/",
-      "date": "2026-12-19T09:52:05.000Z"
-    }
-  ]
+  "error": "HTTP 502",
+  "items": []
 }
