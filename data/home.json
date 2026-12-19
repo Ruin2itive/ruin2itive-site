@@ -1,6 +1,6 @@
 {
-  "updated_iso": "2026-12-18T23:08:52.260Z",
-  "updated_local": "12/18/2026, 11:08:52 PM",
+  "updated_iso": "2026-12-19T00:14:13.754Z",
+  "updated_local": "12/19/2026, 12:14:13 AM",
   "sections": {
     "crypto": [
       {
@@ -36,13 +36,19 @@
     ],
     "hacker": [
       {
+        "title": "Three bugs in Anthropic's verified Rattle parser",
+        "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+        "source": "hn",
+        "time": "12/18/2026, 11:17:24 PM"
+      },
+      {
         "title": "Anna's Archive Torrent Swarm Triage",
         "url": "https://project-elyx.github.io/ATor/",
         "source": "hn",
         "time": "12/18/2026, 6:06:01 PM"
       },
       {
-        "title": "Muse Glimmer 30B",
+        "title": "Muse Glimmer 1.5",
         "url": "https://dev.meta.ai/models/muse-glimmer",
         "source": "hn",
         "time": "12/18/2026, 9:24:54 PM"
@@ -54,16 +60,10 @@
         "time": "12/18/2026, 8:56:56 PM"
       },
       {
-        "title": "New versions of CockroachDB are going to be closed source",
-        "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
+        "title": "GTA VI Now Playable at 30 FPS on Linux",
+        "url": "https://portwatch-vi.xyz/",
         "source": "hn",
-        "time": "12/18/2026, 8:50:26 PM"
-      },
-      {
-        "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
-        "url": "https://github.com/V3sr/chonk.cpp",
-        "source": "hn",
-        "time": "12/18/2026, 7:57:18 PM"
+        "time": "12/18/2026, 9:47:17 PM"
       }
     ],
     "world": [
@@ -71,7 +71,7 @@
         "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
         "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Fri, 18 Dec 2026 22:41:40 GMT"
+        "time": "Fri, 18 Dec 2026 23:54:54 GMT"
       },
       {
         "title": "Britain can't be a 'museum state', says Burnham on Lords plans",
