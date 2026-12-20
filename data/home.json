@@ -1,6 +1,6 @@
 {
-  "updated_iso": "2026-12-20T04:06:30.691Z",
-  "updated_local": "12/20/2026, 4:06:30 AM",
+  "updated_iso": "2026-12-20T04:11:55.255Z",
+  "updated_local": "12/20/2026, 4:11:55 AM",
   "sections": {
     "crypto": [
       {
@@ -36,12 +36,6 @@
     ],
     "hacker": [
       {
-        "title": "Claudnt: A chatbot that refuses every request",
-        "url": "https://www.daniellitt.com/research-preview/",
-        "source": "hn",
-        "time": "12/20/2026, 2:16:33 AM"
-      },
-      {
         "title": "Don't pay Claude API rates",
         "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
         "source": "hn",
@@ -58,6 +52,12 @@
         "url": "https://compute.cheap/models/deepseek-v4-1-flash",
         "source": "hn",
         "time": "12/20/2026, 2:44:21 AM"
+      },
+      {
+        "title": "What code looks like when you're blind",
+        "url": "https://quin.fyi/posts/what-code-looks-like.html",
+        "source": "hn",
+        "time": "12/19/2026, 2:10:05 PM"
       }
     ],
     "world": [
