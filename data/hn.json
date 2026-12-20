@@ -4,18 +4,8 @@
     "label": "hn",
     "source_url": "https://hnrss.org/newest?points=1",
     "take": 2,
-    "built_at": "2026-12-20T19:02:27.508Z"
+    "built_at": "2026-12-20T20:03:57.155Z"
   },
-  "items": [
-    {
-      "title": "A 26-Year-Old Thinks He's Solved the West's Water Crisis",
-      "url": "https://www.theatlantic.com/science/2026/12/cloud-seeding-utah-rainmaker/689803/",
-      "date": "2026-12-20T19:00:17.000Z"
-    },
-    {
-      "title": "An Astrophysical Explanation for the Wow Signal",
-      "url": "https://iopscience.iop.org/article/10.3847/1538-4357/ae8d24",
-      "date": "2026-12-20T19:00:04.000Z"
-    }
-  ]
+  "error": "HTTP 502",
+  "items": []
 }
