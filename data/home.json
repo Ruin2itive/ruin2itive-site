@@ -1,6 +1,6 @@
 {
-  "updated_iso": "2026-12-20T22:07:11.090Z",
-  "updated_local": "12/20/2026, 10:07:11 PM",
+  "updated_iso": "2026-12-20T23:06:29.546Z",
+  "updated_local": "12/20/2026, 11:06:29 PM",
   "sections": {
     "crypto": [
       {
@@ -36,16 +36,10 @@
     ],
     "hacker": [
       {
-        "title": "I Got a Live Feed of Everyone's Gemini Chat Titles",
+        "title": "I got a live feed of everyone's Gemini chat titles",
         "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
         "source": "hn",
         "time": "12/20/2026, 7:52:05 PM"
-      },
-      {
-        "title": "3FS: High Performance Distributed Filesystem",
-        "url": "https://github.com/deepseek-ai/3fs",
-        "source": "hn",
-        "time": "12/20/2026, 6:22:56 PM"
       },
       {
         "title": "Mistral 5 Architecture Notes",
@@ -54,10 +48,16 @@
         "time": "12/18/2026, 2:51:24 PM"
       },
       {
-        "title": "A 17 year old macOS bug",
-        "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
+        "title": "The Load Choker: An Australian Invention That Makes Tie-Down Faster and Safer",
+        "url": "https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer",
         "source": "hn",
-        "time": "12/20/2026, 6:11:16 PM"
+        "time": "12/17/2026, 2:00:17 PM"
+      },
+      {
+        "title": "Iskierka – programming language for synthetic data generation",
+        "url": "https://github.com/wojfil/iskierka",
+        "source": "hn",
+        "time": "12/20/2026, 8:53:11 PM"
       }
     ],
     "world": [
@@ -89,7 +89,7 @@
         "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
         "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Sun, 20 Dec 2026 15:50:30 GMT"
+        "time": "Sun, 20 Dec 2026 22:19:15 GMT"
       }
     ],
     "projects": [
