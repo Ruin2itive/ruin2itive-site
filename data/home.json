@@ -1,6 +1,6 @@
 {
-  "updated_iso": "2026-12-20T12:07:19.088Z",
-  "updated_local": "12/20/2026, 12:07:19 PM",
+  "updated_iso": "2026-12-20T13:04:52.703Z",
+  "updated_local": "12/20/2026, 1:04:52 PM",
   "sections": {
     "crypto": [
       {
@@ -36,6 +36,12 @@
     ],
     "hacker": [
       {
+        "title": "Block Anthropic traffic from your websites",
+        "url": "https://github.com/LEXUGE/robotic",
+        "source": "hn",
+        "time": "12/20/2026, 12:37:23 PM"
+      },
+      {
         "title": "TypeScript's new Content Mapper API is a big deal",
         "url": "https://colinhacks.com/essays/typescript-content-mappers",
         "source": "hn",
@@ -46,12 +52,6 @@
         "url": "https://www.dcaulfield.com/memorisation-chatgpt",
         "source": "hn",
         "time": "12/18/2026, 12:31:00 AM"
-      },
-      {
-        "title": "Show HN: Supergif – Rethinking GIF compression 38 years later",
-        "url": "https://github.com/jordanful/supergif",
-        "source": "hn",
-        "time": "12/18/2026, 1:13:40 PM"
       }
     ],
     "world": [
@@ -62,7 +62,7 @@
         "time": "Sun, 20 Dec 2026 11:56:22 GMT"
       },
       {
-        "title": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
+        "title": "Israeli PM Eisenkot says government 'will not surrender' as protests turn violent",
         "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
         "time": "Sun, 20 Dec 2026 11:14:22 GMT"
@@ -80,10 +80,10 @@
         "time": "Sun, 20 Dec 2026 02:00:53 GMT"
       },
       {
-        "title": "King's Christmas message to come from Highgrove for first time",
-        "url": "https://www.bbc.co.uk/news/articles/c617478zl2q8o?at_medium=RSS&amp;at_campaign=rss",
+        "title": "Strictly Come Dancing crowns its latest winner",
+        "url": "https://www.bbc.co.uk/news/articles/c6x2999jqdnzo?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Sat, 19 Dec 2026 22:02:29 GMT"
+        "time": "Sat, 19 Dec 2026 21:49:01 GMT"
       }
     ],
     "projects": [
