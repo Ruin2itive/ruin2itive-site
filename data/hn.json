@@ -4,8 +4,18 @@
     "label": "hn",
     "source_url": "https://hnrss.org/newest?points=1",
     "take": 2,
-    "built_at": "2026-12-20T04:03:54.566Z"
+    "built_at": "2026-12-20T05:02:39.882Z"
   },
-  "error": "This operation was aborted",
-  "items": []
+  "items": [
+    {
+      "title": "Show HN: Soundloom – Relaxing and Focus Sounds",
+      "url": "https://apps.apple.com/us/app/soundloom-ambient-sound-mixer/id6807318809",
+      "date": "2026-12-20T05:01:01.000Z"
+    },
+    {
+      "title": "Creating a Toy Programming Language with Actor-Based Parallelism",
+      "url": "https://pointersgonewild.com/2025-08-03-creating-a-toy-language-with-actor-based-parallelism/",
+      "date": "2026-12-20T04:59:59.000Z"
+    }
+  ]
 }
