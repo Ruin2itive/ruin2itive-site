@@ -4,8 +4,18 @@
     "label": "hn",
     "source_url": "https://hnrss.org/newest?points=1",
     "take": 2,
-    "built_at": "2026-12-20T07:02:54.244Z"
+    "built_at": "2026-12-20T08:03:46.524Z"
   },
-  "error": "This operation was aborted",
-  "items": []
+  "items": [
+    {
+      "title": "Hardening OAuth 2.1 for an MCP server on Workers across 11 red-team rounds",
+      "url": "https://enaxia.com/blog/oauth-2-1-routing-mcp-hardening/",
+      "date": "2026-12-20T08:00:33.000Z"
+    },
+    {
+      "title": "A Statement about Rattle",
+      "url": "https://twitter.com/VictorTaelin/status/2134005522604892604",
+      "date": "2026-12-20T07:58:36.000Z"
+    }
+  ]
 }
