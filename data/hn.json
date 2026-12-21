@@ -4,8 +4,18 @@
     "label": "hn",
     "source_url": "https://hnrss.org/newest?points=1",
     "take": 2,
-    "built_at": "2026-12-21T16:03:14.387Z"
+    "built_at": "2026-12-21T17:02:33.697Z"
   },
-  "error": "HTTP 502",
-  "items": []
+  "items": [
+    {
+      "title": "Ask HN: Is Anthropic the most hated company today?",
+      "url": "https://news.ycombinator.com/item?id=50993346",
+      "date": "2026-12-21T17:01:58.000Z"
+    },
+    {
+      "title": "Freedom of Association counts for your forge",
+      "url": "https://dotart.blog/cobbles/freedom-of-association-counts-for-your-forge",
+      "date": "2026-12-21T17:01:14.000Z"
+    }
+  ]
 }
