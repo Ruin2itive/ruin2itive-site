@@ -4,8 +4,18 @@
     "label": "hn",
     "source_url": "https://hnrss.org/newest?points=1",
     "take": 2,
-    "built_at": "2026-12-21T14:03:38.682Z"
+    "built_at": "2026-12-21T15:02:38.466Z"
   },
-  "error": "HTTP 502",
-  "items": []
+  "items": [
+    {
+      "title": "Show HN: I built a self-hosted encrypted chat that forgets everything",
+      "url": "https://github.com/TheGaf/GafChat",
+      "date": "2026-12-21T14:52:56.000Z"
+    },
+    {
+      "title": "\"BenchUp – Free 3D Woodworking and Furniture Design App",
+      "url": "https://benchup.io/",
+      "date": "2026-12-21T14:52:34.000Z"
+    }
+  ]
 }
