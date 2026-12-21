@@ -4,8 +4,18 @@
     "label": "hn",
     "source_url": "https://hnrss.org/newest?points=1",
     "take": 2,
-    "built_at": "2026-12-21T10:03:04.433Z"
+    "built_at": "2026-12-21T11:02:40.917Z"
   },
-  "error": "HTTP 502",
-  "items": []
+  "items": [
+    {
+      "title": "Ask HN: Describe the computer you would like to have",
+      "url": "https://news.ycombinator.com/item?id=50988827",
+      "date": "2026-12-21T11:00:24.000Z"
+    },
+    {
+      "title": "Show HN: A browser-based Civilization clone I've been working on over 10 years",
+      "url": "https://civ.one/",
+      "date": "2026-12-21T11:00:14.000Z"
+    }
+  ]
 }
