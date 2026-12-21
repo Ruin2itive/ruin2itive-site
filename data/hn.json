@@ -4,18 +4,8 @@
     "label": "hn",
     "source_url": "https://hnrss.org/newest?points=1",
     "take": 2,
-    "built_at": "2026-12-21T20:02:54.108Z"
+    "built_at": "2026-12-21T21:02:23.203Z"
   },
-  "items": [
-    {
-      "title": "Mistral yields ~10x more intelligence/Dollar invested than OpenAI or Anthropic",
-      "url": "https://twitter.com/0xAriAstra/status/2134591632817181071",
-      "date": "2026-12-21T20:02:12.000Z"
-    },
-    {
-      "title": "Show HN: Tiny-Grounder – Efficient cross-platform computer use for agents",
-      "url": "https://github.com/nhestrompia/tiny-grounder",
-      "date": "2026-12-21T20:01:33.000Z"
-    }
-  ]
+  "error": "HTTP 502",
+  "items": []
 }
