@@ -1,6 +1,6 @@
 {
-  "updated_iso": "2026-12-21T00:34:13.635Z",
-  "updated_local": "12/21/2026, 12:34:13 AM",
+  "updated_iso": "2026-12-21T01:11:00.900Z",
+  "updated_local": "12/21/2026, 1:11:00 AM",
   "sections": {
     "crypto": [
       {
@@ -36,16 +36,16 @@
     ],
     "hacker": [
       {
-        "title": "I got a live feed of everyone's Gemini chat titles",
-        "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-        "source": "hn",
-        "time": "12/20/2026, 7:52:05 PM"
-      },
-      {
         "title": "Hacks went exponential in 2026 – CVEs hit a 32x pace",
         "url": "https://www.petervijeh.com/projects/hacks-and-outages",
         "source": "hn",
         "time": "12/20/2026, 11:18:37 PM"
+      },
+      {
+        "title": "I got a live feed of everyone's Gemini chat titles",
+        "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+        "source": "hn",
+        "time": "12/20/2026, 7:52:05 PM"
       },
       {
         "title": "Mistral 5 Architecture Notes",
