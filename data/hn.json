@@ -4,18 +4,8 @@
     "label": "hn",
     "source_url": "https://hnrss.org/newest?points=1",
     "take": 2,
-    "built_at": "2026-12-21T08:04:31.103Z"
+    "built_at": "2026-12-21T09:04:11.402Z"
   },
-  "items": [
-    {
-      "title": "Show HN: DWS – A dynamic working set method for compressed sensing",
-      "url": "https://github.com/zzmartin/dws",
-      "date": "2026-12-21T08:01:31.000Z"
-    },
-    {
-      "title": "The Shadow and the Source IX-B – When a Live Check Is Denied",
-      "url": "https://github.com/ultranetcommand-neo/logos-invariant/tree/main/research/shadow-and-source-ix-b",
-      "date": "2026-12-21T07:59:36.000Z"
-    }
-  ]
+  "error": "HTTP 502",
+  "items": []
 }
