@@ -4,18 +4,8 @@
     "label": "hn",
     "source_url": "https://hnrss.org/newest?points=1",
     "take": 2,
-    "built_at": "2026-12-22T06:05:36.052Z"
+    "built_at": "2026-12-22T07:03:49.379Z"
   },
-  "items": [
-    {
-      "title": "250% More Concurrent Requests: Optimizing DeepSeek-v4.1-Flash on an AI Appliance",
-      "url": "https://neutree.ai/blog/neutree-deepseek-v41-flash-optimization",
-      "date": "2026-12-22T06:05:22.000Z"
-    },
-    {
-      "title": "Claude won't finish an XSS audit on my own website without \"Defense Access\"",
-      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-      "date": "2026-12-22T06:05:14.000Z"
-    }
-  ]
+  "error": "HTTP 502",
+  "items": []
 }
