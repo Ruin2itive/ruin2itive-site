@@ -4,18 +4,8 @@
     "label": "hn",
     "source_url": "https://hnrss.org/newest?points=1",
     "take": 2,
-    "built_at": "2026-12-21T23:02:40.928Z"
+    "built_at": "2026-12-22T00:08:17.216Z"
   },
-  "items": [
-    {
-      "title": "EFF's new browser extension strips Google and Bing down to Just the Links",
-      "url": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/",
-      "date": "2026-12-21T23:00:18.000Z"
-    },
-    {
-      "title": "Crypto Algorithm Migration",
-      "url": "https://passkeys.dev/docs/advanced/alg-migration/",
-      "date": "2026-12-21T22:59:38.000Z"
-    }
-  ]
+  "error": "This operation was aborted",
+  "items": []
 }
