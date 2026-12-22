@@ -4,18 +4,8 @@
     "label": "hn",
     "source_url": "https://hnrss.org/newest?points=1",
     "take": 2,
-    "built_at": "2026-12-22T15:02:47.175Z"
+    "built_at": "2026-12-22T16:03:19.035Z"
   },
-  "items": [
-    {
-      "title": "Deterministic GPU training and inference with integers instead of floats",
-      "url": "https://github.com/dj-haley/nocklayer",
-      "date": "2026-12-22T15:01:42.000Z"
-    },
-    {
-      "title": "Google Confirms: Far Fewer People Click Through to See the Source",
-      "url": "https://www.seroundtable.com/google-far-fewer-people-click-through-to-see-the-source-42804.html",
-      "date": "2026-12-22T15:00:40.000Z"
-    }
-  ]
+  "error": "HTTP 502",
+  "items": []
 }
