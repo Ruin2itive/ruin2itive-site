@@ -4,8 +4,18 @@
     "label": "hn",
     "source_url": "https://hnrss.org/newest?points=1",
     "take": 2,
-    "built_at": "2026-12-22T09:03:43.729Z"
+    "built_at": "2026-12-22T10:02:44.955Z"
   },
-  "error": "HTTP 502",
-  "items": []
+  "items": [
+    {
+      "title": "Personal data breach involving a service provider managing IKEA product reviews",
+      "url": "https://www.ikea.com/fi/en/customer-service/personal-data-breach-involving-a-service-provider-managing-ikea-product-reviews-pubac5a45e0/",
+      "date": "2026-12-22T10:01:13.000Z"
+    },
+    {
+      "title": "Does Software Architecture Still Matter When AI Writes All the Code",
+      "url": "https://rex.mindmeld360.com/blog/does-software-architecture-still-matter-when-ai-writes-all-the-code",
+      "date": "2026-12-22T10:00:52.000Z"
+    }
+  ]
 }
