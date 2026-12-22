@@ -4,18 +4,18 @@
     "label": "bbc",
     "source_url": "https://feeds.bbci.co.uk/news/rss.xml",
     "take": 2,
-    "built_at": "2026-12-22T02:04:29.652Z"
+    "built_at": "2026-12-22T03:04:09.715Z"
   },
   "items": [
+    {
+      "title": "US passes bill to ban prediction market bets on death and war",
+      "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-22T02:55:57.000Z"
+    },
     {
       "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
       "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-22T01:35:15.000Z"
-    },
-    {
-      "title": "Seven of the biggest scientific discoveries this year - and an exclusive reveal",
-      "url": "https://www.bbc.co.uk/news/articles/cwlym70y08n7o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-22T01:03:42.000Z"
     }
   ]
 }
