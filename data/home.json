@@ -1,6 +1,6 @@
 {
-  "updated_iso": "2026-12-21T23:09:41.129Z",
-  "updated_local": "12/21/2026, 11:09:41 PM",
+  "updated_iso": "2026-12-22T00:15:03.460Z",
+  "updated_local": "12/22/2026, 12:15:03 AM",
   "sections": {
     "crypto": [
       {
@@ -36,6 +36,12 @@
     ],
     "hacker": [
       {
+        "title": "Opus 5.6 can't write a tokenizer",
+        "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+        "source": "hn",
+        "time": "12/21/2026, 11:34:20 PM"
+      },
+      {
         "title": "Opus 5.6 and Sonnet 5.6",
         "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
         "source": "hn",
@@ -54,16 +60,10 @@
         "time": "12/21/2026, 7:52:37 PM"
       },
       {
-        "title": "Pi Roam",
-        "url": "https://pi.dev/roam",
+        "title": "Portugal's largest bank shuts website and app after cyberattack",
+        "url": "https://www.cgd.pt/",
         "source": "hn",
-        "time": "12/21/2026, 5:05:56 PM"
-      },
-      {
-        "title": "Starship Flight 16",
-        "url": "https://www.spacex.com/launches/starship-flight-16",
-        "source": "hn",
-        "time": "12/21/2026, 9:10:34 PM"
+        "time": "12/21/2026, 8:57:27 PM"
       }
     ],
     "world": [
@@ -80,22 +80,22 @@
         "time": "Mon, 21 Dec 2026 17:07:34 GMT"
       },
       {
-        "title": "Andrew Mountbatten-Windsor tells court man who ran towards car seemed like a 'hostile threat'",
-        "url": "https://www.bbc.co.uk/news/articles/cqwyy7vgjxkyo?at_medium=RSS&amp;at_campaign=rss",
+        "title": "Routine baby checks carried out by less qualified staff in parts of England, analysis finds",
+        "url": "https://www.bbc.co.uk/news/articles/cw1mm0y3rk24o?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Mon, 21 Dec 2026 21:13:41 GMT"
-      },
-      {
-        "title": "Listen: Andrew heard in background of 'hostile threat' 999 call",
-        "url": "https://www.bbc.co.uk/news/videos/cv0ll8r2wexpo?at_medium=RSS&amp;at_campaign=rss",
-        "source": "world",
-        "time": "Mon, 21 Dec 2026 17:55:02 GMT"
+        "time": "Tue, 22 Dec 2026 00:08:36 GMT"
       },
       {
         "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
         "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
         "time": "Mon, 21 Dec 2026 22:52:24 GMT"
+      },
+      {
+        "title": "Andrew Mountbatten-Windsor tells court man who ran towards car seemed like a 'hostile threat'",
+        "url": "https://www.bbc.co.uk/news/articles/cqwyy7vgjxkyo?at_medium=RSS&amp;at_campaign=rss",
+        "source": "world",
+        "time": "Mon, 21 Dec 2026 21:13:41 GMT"
       }
     ],
     "projects": [
