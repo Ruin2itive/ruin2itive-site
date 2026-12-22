@@ -4,8 +4,18 @@
     "label": "hn",
     "source_url": "https://hnrss.org/newest?points=1",
     "take": 2,
-    "built_at": "2026-12-22T21:02:28.731Z"
+    "built_at": "2026-12-22T22:02:45.999Z"
   },
-  "error": "HTTP 502",
-  "items": []
+  "items": [
+    {
+      "title": "Claude says this is the Ultimate Question (whose answer is 42)",
+      "url": "https://claude.ai/share/66d9c163-5bb5-45ec-a6c8-743a9f95635d",
+      "date": "2026-12-22T22:02:13.000Z"
+    },
+    {
+      "title": "The Loop: 400 F.03 robots in an RL feedback loop",
+      "url": "https://twitter.com/Figure_robot/status/2135405145169047564",
+      "date": "2026-12-22T22:00:31.000Z"
+    }
+  ]
 }
