@@ -1,6 +1,6 @@
 {
-  "updated_iso": "2026-12-22T14:11:41.424Z",
-  "updated_local": "12/22/2026, 2:11:41 PM",
+  "updated_iso": "2026-12-22T15:06:01.633Z",
+  "updated_local": "12/22/2026, 3:06:01 PM",
   "sections": {
     "crypto": [
       {
@@ -36,6 +36,18 @@
     ],
     "hacker": [
       {
+        "title": "Linux on Apple Silicon M1-M6",
+        "url": "https://aurorasilicon.org/",
+        "source": "hn",
+        "time": "12/22/2026, 1:38:26 PM"
+      },
+      {
+        "title": "Endometriosis: A Cancer-Like Phenomenon",
+        "url": "https://www.intechopen.com/chapters/1241764",
+        "source": "hn",
+        "time": "12/22/2026, 2:08:25 PM"
+      },
+      {
         "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
         "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
         "source": "hn",
@@ -46,18 +58,6 @@
         "url": "https://developer.bosch-homecomfortgroup.com/",
         "source": "hn",
         "time": "12/22/2026, 11:36:06 AM"
-      },
-      {
-        "title": "\"I can't give you that tokenizer\"",
-        "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
-        "source": "hn",
-        "time": "12/21/2026, 11:34:20 PM"
-      },
-      {
-        "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-        "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
-        "source": "hn",
-        "time": "12/22/2026, 2:18:16 AM"
       }
     ],
     "world": [
@@ -65,7 +65,7 @@
         "title": "Sixth man jailed for sexual abuse of Joanne Young",
         "url": "https://www.bbc.co.uk/news/articles/cjqllvyeql4yo?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Tue, 22 Dec 2026 11:43:52 GMT"
+        "time": "Tue, 22 Dec 2026 14:15:43 GMT"
       },
       {
         "title": "Burnham says men and boys need to call out abuse after Joanne Young case",
@@ -74,22 +74,22 @@
         "time": "Tue, 22 Dec 2026 13:31:04 GMT"
       },
       {
+        "title": "Man convicted of threatening Andrew Mountbatten-Windsor",
+        "url": "https://www.bbc.co.uk/news/articles/cw200mzxd5y2o?at_medium=RSS&amp;at_campaign=rss",
+        "source": "world",
+        "time": "Tue, 22 Dec 2026 15:02:29 GMT"
+      },
+      {
         "title": "Bodycam shows parents pleading with boy, 14, to talk about murdering teenager",
         "url": "https://www.bbc.co.uk/news/articles/cmeqq5wqy1jxo?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
         "time": "Tue, 22 Dec 2026 06:15:16 GMT"
       },
       {
-        "title": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
-        "url": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&amp;at_campaign=rss",
+        "title": "PM says smartphones for young children like giving them cigarettes",
+        "url": "https://www.bbc.co.uk/news/articles/crkgg98k2j7eo?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Tue, 22 Dec 2026 10:12:07 GMT"
-      },
-      {
-        "title": "Watch: Winter solstice sunrise celebrations at Stonehenge",
-        "url": "https://www.bbc.co.uk/news/videos/cwvgglpy4klko?at_medium=RSS&amp;at_campaign=rss",
-        "source": "world",
-        "time": "Tue, 22 Dec 2026 10:03:59 GMT"
+        "time": "Tue, 22 Dec 2026 11:33:04 GMT"
       }
     ],
     "projects": [
