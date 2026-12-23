@@ -1,6 +1,6 @@
 {
-  "updated_iso": "2026-12-23T08:14:18.651Z",
-  "updated_local": "12/23/2026, 8:14:18 AM",
+  "updated_iso": "2026-12-23T09:06:28.172Z",
+  "updated_local": "12/23/2026, 9:06:28 AM",
   "sections": {
     "crypto": [
       {
@@ -36,16 +36,10 @@
     ],
     "hacker": [
       {
-        "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
-        "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+        "title": "Moonshot Kimi 3.2 Flash",
+        "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
         "source": "hn",
-        "time": "12/23/2026, 6:40:37 AM"
-      },
-      {
-        "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
-        "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
-        "source": "hn",
-        "time": "12/23/2026, 4:44:21 AM"
+        "time": "12/23/2026, 6:27:34 AM"
       },
       {
         "title": "Starship Caught",
@@ -54,10 +48,16 @@
         "time": "12/22/2026, 7:46:26 PM"
       },
       {
-        "title": "Moonshot Kimi 3.2 Flash",
-        "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+        "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+        "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
         "source": "hn",
-        "time": "12/23/2026, 6:27:34 AM"
+        "time": "12/23/2026, 4:44:21 AM"
+      },
+      {
+        "title": "Microsoft's 1.4B Buildings",
+        "url": "https://tech.marksblogg.com/ms-buildings-2026-11.html",
+        "source": "hn",
+        "time": "12/23/2026, 7:44:01 AM"
       }
     ],
     "world": [
@@ -74,12 +74,6 @@
         "time": "Wed, 23 Dec 2026 07:21:26 GMT"
       },
       {
-        "title": "Trump confirms deal to sell historic property near White House to his library foundation",
-        "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&amp;at_campaign=rss",
-        "source": "world",
-        "time": "Wed, 23 Dec 2026 01:08:35 GMT"
-      },
-      {
         "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
         "url": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
@@ -90,6 +84,12 @@
         "url": "https://www.bbc.co.uk/news/articles/cqrkkd74gl1yo?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
         "time": "Tue, 22 Dec 2026 21:55:49 GMT"
+      },
+      {
+        "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+        "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&amp;at_campaign=rss",
+        "source": "world",
+        "time": "Wed, 23 Dec 2026 06:15:28 GMT"
       }
     ],
     "projects": [
