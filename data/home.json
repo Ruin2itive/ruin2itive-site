@@ -1,6 +1,6 @@
 {
-  "updated_iso": "2026-12-23T17:09:52.237Z",
-  "updated_local": "12/23/2026, 5:09:52 PM",
+  "updated_iso": "2026-12-23T18:06:59.401Z",
+  "updated_local": "12/23/2026, 6:06:59 PM",
   "sections": {
     "crypto": [
       {
@@ -36,10 +36,10 @@
     ],
     "hacker": [
       {
-        "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-        "url": "https://github.com/erfanzar/inferrex",
+        "title": "Shellvetica",
+        "url": "https://eieio.games/shellvetica/",
         "source": "hn",
-        "time": "12/23/2026, 1:43:24 PM"
+        "time": "12/23/2026, 5:13:48 PM"
       },
       {
         "title": "Beating optimized CUDA with ordinary Rust",
@@ -48,31 +48,19 @@
         "time": "12/23/2026, 4:29:20 PM"
       },
       {
-        "title": "Why Nobody Can Find a New Job",
-        "url": "https://www.derekthompson.org/p/why-nobody-you-know-can-find-a-new",
+        "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+        "url": "https://github.com/erfanzar/inferrex",
         "source": "hn",
-        "time": "12/23/2026, 4:58:23 PM"
+        "time": "12/23/2026, 1:43:24 PM"
       },
       {
-        "title": "Undocumented Hacker News Features",
-        "url": "https://github.com/minimaxir/hacker-news-undocumented",
+        "title": "OSS Scanner: Early results and updates",
+        "url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
         "source": "hn",
-        "time": "12/23/2026, 1:18:34 PM"
+        "time": "12/23/2026, 4:41:44 PM"
       }
     ],
     "world": [
-      {
-        "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
-        "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&amp;at_campaign=rss",
-        "source": "world",
-        "time": "Wed, 23 Dec 2026 16:02:19 GMT"
-      },
-      {
-        "title": "'Camera captures a lot if you allow it': Eastwood on being an introvert",
-        "url": "https://www.bbc.co.uk/news/videos/c8e33z3yg1d4o?at_medium=RSS&amp;at_campaign=rss",
-        "source": "world",
-        "time": "Wed, 23 Dec 2026 15:16:52 GMT"
-      },
       {
         "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
         "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&amp;at_campaign=rss",
@@ -86,10 +74,22 @@
         "time": "Wed, 23 Dec 2026 14:08:12 GMT"
       },
       {
+        "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+        "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&amp;at_campaign=rss",
+        "source": "world",
+        "time": "Wed, 23 Dec 2026 16:02:19 GMT"
+      },
+      {
+        "title": "'Camera captures a lot if you allow it': Eastwood on being an introvert",
+        "url": "https://www.bbc.co.uk/news/videos/c8e33z3yg1d4o?at_medium=RSS&amp;at_campaign=rss",
+        "source": "world",
+        "time": "Wed, 23 Dec 2026 15:16:52 GMT"
+      },
+      {
         "title": "Medals stolen from ex armed forces minister",
         "url": "https://www.bbc.co.uk/news/articles/cv5yy3y80l40o?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Wed, 23 Dec 2026 16:57:04 GMT"
+        "time": "Wed, 23 Dec 2026 17:41:21 GMT"
       }
     ],
     "projects": [
