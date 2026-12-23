@@ -1,8 +1,14 @@
 {
-  "updated_iso": "2026-12-23T19:09:22.868Z",
-  "updated_local": "12/23/2026, 7:09:22 PM",
+  "updated_iso": "2026-12-23T20:05:53.459Z",
+  "updated_local": "12/23/2026, 8:05:53 PM",
   "sections": {
     "crypto": [
+      {
+        "title": "The Year in Bitcoin 2026: War and Cryptography Threats Scare Investors",
+        "url": "https://decrypt.co/385031/the-year-in-bitcoin-2026-war-and-cryptography-threats-scare-investors",
+        "source": "crypto",
+        "time": "Wed, 23 Dec 2026 20:01:02 +0000"
+      },
       {
         "title": "From Screen Price to Wallet: How a Tokenized Stock Swap Actually Works",
         "url": "https://decrypt.co/385634/from-screen-price-to-wallet-how-a-tokenized-stock-swap-actually-works",
@@ -26,12 +32,6 @@
         "url": "https://decrypt.co/385626/emirati-royal-gives-away-49-stake-in-trump-backed-world-liberty-financial",
         "source": "crypto",
         "time": "Wed, 23 Dec 2026 11:38:12 +0000"
-      },
-      {
-        "title": "Zcash, Bitcoin Surge As Anthropic Highlights Post-Quantum Cryptography Efforts",
-        "url": "https://decrypt.co/385624/zcash-bitcoin-surge-as-anthropic-highlights-post-quantum-cryptography-efforts",
-        "source": "crypto",
-        "time": "Wed, 23 Dec 2026 10:43:50 +0000"
       }
     ],
     "hacker": [
@@ -54,10 +54,16 @@
         "time": "12/23/2026, 4:29:20 PM"
       },
       {
-        "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-        "url": "https://github.com/erfanzar/inferrex",
+        "title": "Is the booming of 2nd hand GPU market a sign that AI demand is stalling?",
+        "url": "https://gpumart.com/listings",
         "source": "hn",
-        "time": "12/23/2026, 1:43:24 PM"
+        "time": "12/23/2026, 7:34:22 PM"
+      },
+      {
+        "title": "No human or AI has collected our security bounty yet",
+        "url": "https://blog.okturtles.org/2026/12/chelonia-bounty/",
+        "source": "hn",
+        "time": "12/23/2026, 6:20:05 PM"
       }
     ],
     "world": [
@@ -86,10 +92,10 @@
         "time": "Wed, 23 Dec 2026 15:16:52 GMT"
       },
       {
-        "title": "Medals stolen from ex armed forces minister",
+        "title": "Charity offers £50k for ex-minister's stolen medals",
         "url": "https://www.bbc.co.uk/news/articles/cv5yy3y80l40o?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Wed, 23 Dec 2026 17:41:21 GMT"
+        "time": "Wed, 23 Dec 2026 20:04:41 GMT"
       }
     ],
     "projects": [
