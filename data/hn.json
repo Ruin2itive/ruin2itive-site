@@ -4,18 +4,8 @@
     "label": "hn",
     "source_url": "https://hnrss.org/newest?points=1",
     "take": 2,
-    "built_at": "2026-12-23T02:04:29.701Z"
+    "built_at": "2026-12-23T03:03:50.748Z"
   },
-  "items": [
-    {
-      "title": "Parallelizing Test-Time Training Layers with Deep Memories",
-      "url": "https://arxiv.org/abs/2610.38255",
-      "date": "2026-12-23T01:56:50.000Z"
-    },
-    {
-      "title": "Secret Santa and gift exchange draw with client-side encrypted links",
-      "url": "https://secretgiftdraw.com/",
-      "date": "2026-12-23T01:54:28.000Z"
-    }
-  ]
+  "error": "HTTP 502",
+  "items": []
 }
