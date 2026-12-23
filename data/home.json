@@ -1,6 +1,6 @@
 {
-  "updated_iso": "2026-12-23T05:11:38.475Z",
-  "updated_local": "12/23/2026, 5:11:38 AM",
+  "updated_iso": "2026-12-23T06:10:01.861Z",
+  "updated_local": "12/23/2026, 6:10:01 AM",
   "sections": {
     "crypto": [
       {
@@ -35,6 +35,12 @@
       }
     ],
     "hacker": [
+      {
+        "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+        "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
+        "source": "hn",
+        "time": "12/23/2026, 4:44:21 AM"
+      },
       {
         "title": "Starship Caught",
         "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
