@@ -4,8 +4,18 @@
     "label": "hn",
     "source_url": "https://hnrss.org/newest?points=1",
     "take": 2,
-    "built_at": "2026-12-23T15:02:55.600Z"
+    "built_at": "2026-12-23T16:03:25.948Z"
   },
-  "error": "This operation was aborted",
-  "items": []
+  "items": [
+    {
+      "title": "Midnight in Hanoi",
+      "url": "https://vincecoppola.substack.com/p/midnight-in-hanoi",
+      "date": "2026-12-23T16:02:12.000Z"
+    },
+    {
+      "title": "Go-ape: build-once, run-anywhere portable executables for go",
+      "url": "https://go-ape.jairus.dev/",
+      "date": "2026-12-23T16:01:38.000Z"
+    }
+  ]
 }
