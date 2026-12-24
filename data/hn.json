@@ -4,8 +4,18 @@
     "label": "hn",
     "source_url": "https://hnrss.org/newest?points=1",
     "take": 2,
-    "built_at": "2026-12-24T15:02:32.331Z"
+    "built_at": "2026-12-24T16:03:07.226Z"
   },
-  "error": "HTTP 502",
-  "items": []
+  "items": [
+    {
+      "title": "Show HN: Aman Check – An honest condition report for a used Mac",
+      "url": "https://github.com/MidZai/aman_check",
+      "date": "2026-12-24T15:36:18.000Z"
+    },
+    {
+      "title": "Show HN: See why any line on GitHub is there, by changing the URL",
+      "url": "https://ctrlwhy.web.app/try",
+      "date": "2026-12-24T15:35:14.000Z"
+    }
+  ]
 }
