@@ -1,6 +1,6 @@
 {
-  "updated_iso": "2026-12-24T02:08:14.227Z",
-  "updated_local": "12/24/2026, 2:08:14 AM",
+  "updated_iso": "2026-12-24T02:15:16.050Z",
+  "updated_local": "12/24/2026, 2:15:16 AM",
   "sections": {
     "crypto": [
       {
@@ -36,18 +36,6 @@
     ],
     "hacker": [
       {
-        "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
-        "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
-        "source": "hn",
-        "time": "12/23/2026, 11:53:32 PM"
-      },
-      {
-        "title": "Nvidia Nemotron Dory2.0 4B: looped 4B competitive with Gemma 4 26B, Qwen 3.6 35B",
-        "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
-        "source": "hn",
-        "time": "12/24/2026, 12:49:37 AM"
-      },
-      {
         "title": "We are entering the software singularity",
         "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
         "source": "hn",
@@ -60,10 +48,22 @@
         "time": "12/23/2026, 5:13:48 PM"
       },
       {
+        "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+        "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+        "source": "hn",
+        "time": "12/23/2026, 11:53:32 PM"
+      },
+      {
         "title": "I Stand with ASML",
         "url": "https://lithowar.com/stand-with-asml/",
         "source": "hn",
         "time": "12/23/2026, 11:10:10 PM"
+      },
+      {
+        "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+        "url": "https://devin.ai/blog/neon-vs-opus",
+        "source": "hn",
+        "time": "12/23/2026, 11:51:07 PM"
       }
     ],
     "world": [
