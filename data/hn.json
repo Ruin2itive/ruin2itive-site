@@ -4,8 +4,18 @@
     "label": "hn",
     "source_url": "https://hnrss.org/newest?points=1",
     "take": 2,
-    "built_at": "2026-12-24T05:03:19.594Z"
+    "built_at": "2026-12-24T06:05:30.246Z"
   },
-  "error": "HTTP 502",
-  "items": []
+  "items": [
+    {
+      "title": "Embedding Lua in Nim",
+      "url": "https://lambdacreate.com/posts/embedding-lua-in-nim",
+      "date": "2026-12-24T06:04:30.000Z"
+    },
+    {
+      "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+      "url": "https://www.fermionresearch.com/research/neutrino-2/",
+      "date": "2026-12-24T06:01:58.000Z"
+    }
+  ]
 }
