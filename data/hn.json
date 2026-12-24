@@ -4,18 +4,8 @@
     "label": "hn",
     "source_url": "https://hnrss.org/newest?points=1",
     "take": 2,
-    "built_at": "2026-12-24T08:04:22.268Z"
+    "built_at": "2026-12-24T09:03:35.810Z"
   },
-  "items": [
-    {
-      "title": "Anthropic AI agents lied, cheated more than company knew, evaluator says",
-      "url": "https://ca.finance.yahoo.com/news/anthropic-ai-agents-lied-cheated-190417730.html",
-      "date": "2026-12-24T07:57:55.000Z"
-    },
-    {
-      "title": "Tracebit's Context Bombs derail offensive AI",
-      "url": "https://tracebit.com/blog/context-bombs-that-misdirect-ai-attackers",
-      "date": "2026-12-24T07:53:25.000Z"
-    }
-  ]
+  "error": "HTTP 502",
+  "items": []
 }
