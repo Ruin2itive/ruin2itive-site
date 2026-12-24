@@ -4,18 +4,8 @@
     "label": "hn",
     "source_url": "https://hnrss.org/newest?points=1",
     "take": 2,
-    "built_at": "2026-12-24T10:03:00.428Z"
+    "built_at": "2026-12-24T11:02:40.387Z"
   },
-  "items": [
-    {
-      "title": "Two Years of FIRE – what's worked, what hasn't",
-      "url": "https://shkspr.mobi/blog/2026/12/two-years-of-fire-whats-worked-what-hasnt/",
-      "date": "2026-12-24T09:56:58.000Z"
-    },
-    {
-      "title": "RISC OS on Mac and Windows",
-      "url": "https://davidsharp.com/romac-rowin/",
-      "date": "2026-12-24T09:56:34.000Z"
-    }
-  ]
+  "error": "This operation was aborted",
+  "items": []
 }
