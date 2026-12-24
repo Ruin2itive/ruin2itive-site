@@ -1,6 +1,6 @@
 {
-  "updated_iso": "2026-12-24T04:12:59.326Z",
-  "updated_local": "12/24/2026, 4:12:59 AM",
+  "updated_iso": "2026-12-24T05:06:13.520Z",
+  "updated_local": "12/24/2026, 5:06:13 AM",
   "sections": {
     "crypto": [
       {
@@ -36,6 +36,12 @@
     ],
     "hacker": [
       {
+        "title": "A sonnet for another machine",
+        "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+        "source": "hn",
+        "time": "12/24/2026, 2:13:48 AM"
+      },
+      {
         "title": "We are entering the software singularity",
         "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
         "source": "hn",
@@ -58,12 +64,6 @@
         "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
         "source": "hn",
         "time": "12/23/2026, 11:53:32 PM"
-      },
-      {
-        "title": "I Stand with ASML",
-        "url": "https://lithowar.com/stand-with-asml/",
-        "source": "hn",
-        "time": "12/23/2026, 11:10:10 PM"
       }
     ],
     "world": [
@@ -80,22 +80,22 @@
         "time": "Thu, 24 Dec 2026 00:00:08 GMT"
       },
       {
-        "title": "The complicated politics of Clint Eastwood",
-        "url": "https://www.bbc.co.uk/news/videos/crlyyg4q7xd2o?at_medium=RSS&amp;at_campaign=rss",
-        "source": "world",
-        "time": "Wed, 23 Dec 2026 22:56:45 GMT"
-      },
-      {
         "title": "Who died in 2026? Notable deaths of the year",
         "url": "https://www.bbc.co.uk/news/articles/cm1j6e1w00pko?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
         "time": "Thu, 24 Dec 2026 00:09:06 GMT"
       },
       {
+        "title": "The complicated politics of Clint Eastwood",
+        "url": "https://www.bbc.co.uk/news/videos/crlyyg4q7xd2o?at_medium=RSS&amp;at_campaign=rss",
+        "source": "world",
+        "time": "Wed, 23 Dec 2026 22:56:45 GMT"
+      },
+      {
         "title": "US and China agree to extend trade truce by six months",
         "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Thu, 24 Dec 2026 00:39:29 GMT"
+        "time": "Thu, 24 Dec 2026 04:50:47 GMT"
       }
     ],
     "projects": [
