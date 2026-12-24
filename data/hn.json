@@ -4,8 +4,18 @@
     "label": "hn",
     "source_url": "https://hnrss.org/newest?points=1",
     "take": 2,
-    "built_at": "2026-12-24T18:03:55.552Z"
+    "built_at": "2026-12-24T19:02:35.743Z"
   },
-  "error": "HTTP 502",
-  "items": []
+  "items": [
+    {
+      "title": "I'm an engineering student designing a chip with AI and zero fab experience",
+      "url": "https://news.ycombinator.com/item?id=51041382",
+      "date": "2026-12-24T19:00:53.000Z"
+    },
+    {
+      "title": "Using Codex for echolocation on a Pixel 8",
+      "url": "https://corlin.io/echo-orbit",
+      "date": "2026-12-24T19:00:05.000Z"
+    }
+  ]
 }
