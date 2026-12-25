@@ -4,18 +4,8 @@
     "label": "hn",
     "source_url": "https://hnrss.org/newest?points=1",
     "take": 2,
-    "built_at": "2026-12-25T05:03:23.095Z"
+    "built_at": "2026-12-25T06:05:29.117Z"
   },
-  "items": [
-    {
-      "title": "Writing an ASan Runtime in Zig #0",
-      "url": "https://dzfrias.dev/blog/asan-zig-0/",
-      "date": "2026-12-25T05:01:21.000Z"
-    },
-    {
-      "title": "TalkTrace – Self-Hosted Voice and DOM Feedback SDK with Coding Agent Fix Prompts",
-      "url": "https://github.com/vivekrajanna/talktrace",
-      "date": "2026-12-25T05:01:19.000Z"
-    }
-  ]
+  "error": "HTTP 502",
+  "items": []
 }
