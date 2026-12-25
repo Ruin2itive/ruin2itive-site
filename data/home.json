@@ -1,8 +1,14 @@
 {
-  "updated_iso": "2026-12-25T15:05:07.806Z",
-  "updated_local": "12/25/2026, 3:05:07 PM",
+  "updated_iso": "2026-12-25T16:06:01.835Z",
+  "updated_local": "12/25/2026, 4:06:01 PM",
   "sections": {
     "crypto": [
+      {
+        "title": "The Year in AI Security 2026: The Machines Start Hacking on Their Own",
+        "url": "https://decrypt.co/385399/year-ai-security-2026-machines-start-hacking",
+        "source": "crypto",
+        "time": "Fri, 25 Dec 2026 16:01:04 +0000"
+      },
       {
         "title": "The Year in Dogecoin 2026: DOGE Gets Wall Street&#39;s Stamp—And a Cold Shoulder",
         "url": "https://decrypt.co/385522/year-in-dogecoin-2026-doge-gets-wall-street-stamp",
@@ -26,26 +32,20 @@
         "url": "https://decrypt.co/385516/year-in-solana-2026-faster-than-ever-brutal-market",
         "source": "crypto",
         "time": "Thu, 24 Dec 2026 14:01:03 +0000"
-      },
-      {
-        "title": "The Year in Ethereum 2026: A Smaller &#39;Ship of Theseus&#39; Races Quantum and AI Threats",
-        "url": "https://decrypt.co/385622/the-year-in-ethereum-2026-a-smaller-ship-of-theseus-races-quantum-and-ai-threats",
-        "source": "crypto",
-        "time": "Wed, 23 Dec 2026 21:01:03 +0000"
       }
     ],
     "hacker": [
       {
-        "title": "The Grug Brained Developer",
+        "title": "Found a backdoor on my NixOS laptop",
+        "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+        "source": "hn",
+        "time": "12/25/2026, 2:59:10 PM"
+      },
+      {
+        "title": "The Grug Brained Developer (2022)",
         "url": "https://grugbrain.dev/",
         "source": "hn",
         "time": "12/25/2026, 1:35:44 PM"
-      },
-      {
-        "title": "Ruby 4.1.0 Released",
-        "url": "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/",
-        "source": "hn",
-        "time": "12/25/2026, 1:10:21 PM"
       },
       {
         "title": "KFC Japan breach exposes up to 17.45M app accounts",
@@ -54,30 +54,30 @@
         "time": "12/25/2026, 11:12:12 AM"
       },
       {
-        "title": "Opus disagreed with my decisions changed my project and lied about it",
-        "url": "https://twitter.com/ky__zo/status/2136193907243286847",
+        "title": "The Grug Brained AI-Developer: An LLM Appendix",
+        "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
         "source": "hn",
-        "time": "12/25/2026, 12:45:18 PM"
-      },
-      {
-        "title": "Open-source AI backers are organizing for a Washington fight",
-        "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-        "source": "hn",
-        "time": "12/23/2026, 7:17:45 PM"
+        "time": "12/25/2026, 2:59:14 PM"
       }
     ],
     "world": [
+      {
+        "title": "Technology must never eclipse light of humanity, King says in Christmas broadcast",
+        "url": "https://www.bbc.co.uk/news/articles/c9m2201g30l7o?at_medium=RSS&amp;at_campaign=rss",
+        "source": "world",
+        "time": "Fri, 25 Dec 2026 15:33:54 GMT"
+      },
+      {
+        "title": "Watch: The King's Christmas message in full",
+        "url": "https://www.bbc.co.uk/news/videos/cmjrr240nz4wo?at_medium=RSS&amp;at_campaign=rss",
+        "source": "world",
+        "time": "Fri, 25 Dec 2026 15:10:04 GMT"
+      },
       {
         "title": "Camilla misses traditional service at Sandringham due to flu",
         "url": "https://www.bbc.co.uk/news/articles/crz66j8wze87o?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
         "time": "Fri, 25 Dec 2026 14:18:05 GMT"
-      },
-      {
-        "title": "Watch: Royals attend Christmas Day church service without Queen Camilla",
-        "url": "https://www.bbc.co.uk/news/videos/c6wyyded9k8vo?at_medium=RSS&amp;at_campaign=rss",
-        "source": "world",
-        "time": "Fri, 25 Dec 2026 12:35:46 GMT"
       },
       {
         "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
@@ -86,16 +86,10 @@
         "time": "Fri, 25 Dec 2026 13:03:48 GMT"
       },
       {
-        "title": "China warns of global economic chaos over US chip law",
-        "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&amp;at_campaign=rss",
+        "title": "Wham's Last Christmas makes history as the 75th Christmas number one",
+        "url": "https://www.bbc.co.uk/news/articles/cqy778zkn448o?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Fri, 25 Dec 2026 14:01:20 GMT"
-      },
-      {
-        "title": "UK records its mildest Christmas Day morning on record",
-        "url": "https://www.bbc.co.uk/weather/articles/cq74482xkpgzo?at_medium=RSS&amp;at_campaign=rss",
-        "source": "world",
-        "time": "Fri, 25 Dec 2026 10:48:04 GMT"
+        "time": "Fri, 25 Dec 2026 15:19:36 GMT"
       }
     ],
     "projects": [
