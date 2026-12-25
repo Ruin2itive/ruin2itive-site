@@ -4,8 +4,18 @@
     "label": "hn",
     "source_url": "https://hnrss.org/newest?points=1",
     "take": 2,
-    "built_at": "2026-12-25T19:02:30.903Z"
+    "built_at": "2026-12-25T20:02:59.030Z"
   },
-  "error": "fetch failed",
-  "items": []
+  "items": [
+    {
+      "title": "Weird Little Guys of FOSS",
+      "url": "https://drewdevault.com/weird-guys/",
+      "date": "2026-12-25T20:02:11.000Z"
+    },
+    {
+      "title": "Swearing in leaked Windows 3.1 source code [video]",
+      "url": "https://www.youtube.com/watch?v=wSiP0xD5wA0",
+      "date": "2026-12-25T20:01:47.000Z"
+    }
+  ]
 }
