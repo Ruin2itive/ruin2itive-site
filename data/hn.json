@@ -4,8 +4,18 @@
     "label": "hn",
     "source_url": "https://hnrss.org/newest?points=1",
     "take": 2,
-    "built_at": "2026-12-26T13:02:38.023Z"
+    "built_at": "2026-12-26T14:02:29.486Z"
   },
-  "error": "fetch failed",
-  "items": []
+  "items": [
+    {
+      "title": "A Protocol for Malleable Software",
+      "url": "https://stevekrouse.com/fabric",
+      "date": "2026-12-26T13:56:09.000Z"
+    },
+    {
+      "title": "Curing all cancer would add 2.5 years to US life expectancy",
+      "url": "https://lynchlab.net/life-expectancy",
+      "date": "2026-12-26T13:55:57.000Z"
+    }
+  ]
 }
