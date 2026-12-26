@@ -4,18 +4,8 @@
     "label": "hn",
     "source_url": "https://hnrss.org/newest?points=1",
     "take": 2,
-    "built_at": "2026-12-26T19:02:20.832Z"
+    "built_at": "2026-12-26T20:02:37.306Z"
   },
-  "items": [
-    {
-      "title": "galaxy.ansible.com Is Down / Unavailable",
-      "url": "https://status.eng.ansible.com/status/galaxy",
-      "date": "2026-12-26T18:59:29.000Z"
-    },
-    {
-      "title": "Show HN: NYC Overworld – a 1:1 free-roam Manhattan in the browser",
-      "url": "https://nycoverworld.volkopat.me",
-      "date": "2026-12-26T18:58:43.000Z"
-    }
-  ]
+  "error": "This operation was aborted",
+  "items": []
 }
