@@ -1,6 +1,6 @@
 {
-  "updated_iso": "2026-12-26T13:08:51.327Z",
-  "updated_local": "12/26/2026, 1:08:51 PM",
+  "updated_iso": "2026-12-26T14:05:02.521Z",
+  "updated_local": "12/26/2026, 2:05:02 PM",
   "sections": {
     "crypto": [
       {
@@ -36,6 +36,12 @@
     ],
     "hacker": [
       {
+        "title": "Simpler, Faster, Alternative to Nix",
+        "url": "https://namios.dev/#",
+        "source": "hn",
+        "time": "12/26/2026, 1:08:10 PM"
+      },
+      {
         "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
         "url": "https://github.com/MaxGramser/homeassistant_espscreen",
         "source": "hn",
@@ -52,12 +58,6 @@
         "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
         "source": "hn",
         "time": "12/25/2026, 9:29:57 PM"
-      },
-      {
-        "title": "Happy Eyeballs v3 in Firefox",
-        "url": "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00",
-        "source": "hn",
-        "time": "12/26/2026, 6:49:32 AM"
       }
     ],
     "world": [
@@ -65,7 +65,7 @@
         "title": "Police investigating double murderer Simon Levy over new sexual assault reports",
         "url": "https://www.bbc.co.uk/news/articles/cj4ggx43ek5po?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Sat, 26 Dec 2026 12:54:42 GMT"
+        "time": "Sat, 26 Dec 2026 13:35:20 GMT"
       },
       {
         "title": "Russia resumes strikes across Ukraine after ceasefire ends",
@@ -74,22 +74,22 @@
         "time": "Sat, 26 Dec 2026 13:05:14 GMT"
       },
       {
+        "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+        "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&amp;at_campaign=rss",
+        "source": "world",
+        "time": "Sat, 26 Dec 2026 13:50:26 GMT"
+      },
+      {
         "title": "Heavy rain and strong winds to disrupt Boxing Day plans",
         "url": "https://www.bbc.co.uk/weather/articles/cq1kkelz982mo?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
         "time": "Sat, 26 Dec 2026 10:09:42 GMT"
       },
       {
-        "title": "Man arrested on suspicion of Christmas Day murder",
-        "url": "https://www.bbc.co.uk/news/articles/c35yydj582kvo?at_medium=RSS&amp;at_campaign=rss",
+        "title": "Boxing Day sales off to steady start, early data suggests",
+        "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Sat, 26 Dec 2026 08:08:05 GMT"
-      },
-      {
-        "title": "Unlicensed betting sponsors to be banned from Premier League",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cr5yyxjyqgppo?at_medium=RSS&amp;at_campaign=rss",
-        "source": "world",
-        "time": "Sat, 26 Dec 2026 06:07:10 GMT"
+        "time": "Sat, 26 Dec 2026 13:45:48 GMT"
       }
     ],
     "projects": [
