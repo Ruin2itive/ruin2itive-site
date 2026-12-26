@@ -4,8 +4,18 @@
     "label": "hn",
     "source_url": "https://hnrss.org/newest?points=1",
     "take": 2,
-    "built_at": "2026-12-26T08:04:03.397Z"
+    "built_at": "2026-12-26T09:02:42.700Z"
   },
-  "error": "HTTP 502",
-  "items": []
+  "items": [
+    {
+      "title": "I have a dream, for the energy in our homes",
+      "url": "https://ameetdesh.github.io/writeups/i-have-a-dream-home-energy/",
+      "date": "2026-12-26T08:59:53.000Z"
+    },
+    {
+      "title": "If you must vibe code, here are some projects we'd like to see",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/26/an-amiga-workbench-like-desktop-for-linux-would-be-great-fun-and-other-cool-llm-ideas/5308528",
+      "date": "2026-12-26T08:58:56.000Z"
+    }
+  ]
 }
