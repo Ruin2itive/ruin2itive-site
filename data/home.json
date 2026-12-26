@@ -1,45 +1,51 @@
 {
-  "updated_iso": "2026-12-26T16:10:14.130Z",
-  "updated_local": "12/26/2026, 4:10:14 PM",
+  "updated_iso": "2026-12-26T17:04:25.080Z",
+  "updated_local": "12/26/2026, 5:04:25 PM",
   "sections": {
     "crypto": [
       {
-        "title": "Every AI Tool You Need in 2027",
-        "url": "https://decrypt.co/385526/every-ai-tool-you-need-2027",
+        "title": "Visit Decrypt - Crypto News",
+        "url": "https://decrypt.co/",
         "source": "crypto",
-        "time": "Sat, 26 Dec 2026 15:01:03 +0000"
+        "time": ""
       },
       {
-        "title": "The 10 Most-Hyped Crypto Projects of 2026",
-        "url": "https://decrypt.co/385405/10-most-hyped-crypto-projects-2026",
+        "title": "Bitcoin News",
+        "url": "https://decrypt.co/price/bitcoin",
         "source": "crypto",
-        "time": "Fri, 25 Dec 2026 18:01:02 +0000"
+        "time": ""
       },
       {
-        "title": "The Year in AI Security 2026: The Machines Start Hacking on Their Own",
-        "url": "https://decrypt.co/385399/year-ai-security-2026-machines-start-hacking",
+        "title": "Ethereum News",
+        "url": "https://decrypt.co/price/ethereum",
         "source": "crypto",
-        "time": "Fri, 25 Dec 2026 16:01:04 +0000"
+        "time": ""
       },
       {
-        "title": "The Year in Dogecoin 2026: DOGE Gets Wall Street&#39;s Stamp—And a Cold Shoulder",
-        "url": "https://decrypt.co/385522/year-in-dogecoin-2026-doge-gets-wall-street-stamp",
+        "title": "NFT News",
+        "url": "https://decrypt.co/learn/what-are-nfts-non-fungible-tokens",
         "source": "crypto",
-        "time": "Fri, 25 Dec 2026 14:01:03 +0000"
+        "time": ""
       },
       {
-        "title": "The Best AI Large Language Models of 2026",
-        "url": "https://decrypt.co/385403/best-ai-large-language-models-2026",
+        "title": "DeFi News",
+        "url": "https://decrypt.co/learn/what-is-defi",
         "source": "crypto",
-        "time": "Thu, 24 Dec 2026 18:01:03 +0000"
+        "time": ""
       }
     ],
     "hacker": [
       {
-        "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
-        "url": "https://github.com/CyberTofue/Superintelligence-1",
+        "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+        "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
         "source": "hn",
-        "time": "12/26/2026, 3:29:30 PM"
+        "time": "12/26/2026, 4:19:19 PM"
+      },
+      {
+        "title": "Global Blackboard service outage due to security incident",
+        "url": "https://status.blackboard.com/incidents/c35ypdd8l8zq",
+        "source": "hn",
+        "time": "12/26/2026, 4:09:16 PM"
       },
       {
         "title": "We are investigating a security incident affecting the Gem platform",
@@ -52,12 +58,6 @@
         "url": "https://namios.dev/#",
         "source": "hn",
         "time": "12/26/2026, 1:08:10 PM"
-      },
-      {
-        "title": "Turns Out OpenAI's Agents Going Rogue and Creating a Daughter Was Bologna",
-        "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
-        "source": "hn",
-        "time": "12/26/2026, 3:20:23 PM"
       }
     ],
     "world": [
@@ -71,13 +71,13 @@
         "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
         "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Sat, 26 Dec 2026 13:50:26 GMT"
+        "time": "Sat, 26 Dec 2026 16:48:08 GMT"
       },
       {
-        "title": "Heavy rain and strong winds to disrupt Boxing Day plans",
-        "url": "https://www.bbc.co.uk/weather/articles/cq1kkelz982mo?at_medium=RSS&amp;at_campaign=rss",
+        "title": "Harry Potter streamed by 2.7m on day one as UK Christmas viewing falls on TV channels",
+        "url": "https://www.bbc.co.uk/news/articles/cm3ee3xqj5l3o?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Sat, 26 Dec 2026 14:29:33 GMT"
+        "time": "Sat, 26 Dec 2026 16:34:51 GMT"
       },
       {
         "title": "Russia resumes strikes across Ukraine after ceasefire ends",
@@ -86,10 +86,10 @@
         "time": "Sat, 26 Dec 2026 13:05:14 GMT"
       },
       {
-        "title": "Boxing Day sales off to steady start, early data suggests",
-        "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&amp;at_campaign=rss",
+        "title": "Watch: Are Boxing Day sales as popular as they used to be?",
+        "url": "https://www.bbc.co.uk/news/videos/c39wwl2kqvyqo?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Sat, 26 Dec 2026 13:45:48 GMT"
+        "time": "Sat, 26 Dec 2026 16:45:35 GMT"
       }
     ],
     "projects": [
