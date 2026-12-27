@@ -4,8 +4,18 @@
     "label": "hn",
     "source_url": "https://hnrss.org/newest?points=1",
     "take": 2,
-    "built_at": "2026-12-27T03:04:04.375Z"
+    "built_at": "2026-12-27T04:03:49.695Z"
   },
-  "error": "HTTP 502",
-  "items": []
+  "items": [
+    {
+      "title": "Koma: OSS, agent-first, minimalist photo editing on Mac",
+      "url": "https://github.com/nichochar/koma",
+      "date": "2026-12-27T04:01:48.000Z"
+    },
+    {
+      "title": "Dither is a programming language for creative coding",
+      "url": "https://dither-lang.netlify.app/",
+      "date": "2026-12-27T03:57:34.000Z"
+    }
+  ]
 }
