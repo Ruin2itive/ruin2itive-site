@@ -1,6 +1,6 @@
 {
-  "updated_iso": "2026-12-27T22:05:11.050Z",
-  "updated_local": "12/27/2026, 10:05:11 PM",
+  "updated_iso": "2026-12-27T22:09:22.260Z",
+  "updated_local": "12/27/2026, 10:09:22 PM",
   "sections": {
     "crypto": [
       {
@@ -54,16 +54,16 @@
         "time": "12/27/2026, 1:29:24 PM"
       },
       {
-        "title": "New Collision Attacks on SHA-512",
-        "url": "https://eprint.iacr.org/2026/3595",
-        "source": "hn",
-        "time": "12/27/2026, 11:10:56 AM"
-      },
-      {
         "title": "Everything I know about arithmetic tensor geometry",
         "url": "http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html",
         "source": "hn",
         "time": "12/25/2026, 2:05:02 AM"
+      },
+      {
+        "title": "New Collision Attacks on SHA-512",
+        "url": "https://eprint.iacr.org/2026/3595",
+        "source": "hn",
+        "time": "12/27/2026, 11:10:56 AM"
       }
     ],
     "world": [
