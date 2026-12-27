@@ -4,18 +4,8 @@
     "label": "hn",
     "source_url": "https://hnrss.org/newest?points=1",
     "take": 2,
-    "built_at": "2026-12-26T23:02:31.777Z"
+    "built_at": "2026-12-27T00:08:41.062Z"
   },
-  "items": [
-    {
-      "title": "Amazon strikes AI deal with Instinct, ending ban on outside bots",
-      "url": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
-      "date": "2026-12-26T23:01:31.000Z"
-    },
-    {
-      "title": "Gandhi Was a Racist Who Forced Young Girls to Sleep in Bed with Him",
-      "url": "https://www.vice.com/en/article/gandhi-was-a-racist-who-forced-young-girls-to-sleep-in-bed-with-him/",
-      "date": "2026-12-26T22:58:31.000Z"
-    }
-  ]
+  "error": "HTTP 502",
+  "items": []
 }
