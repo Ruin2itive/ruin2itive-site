@@ -1,6 +1,6 @@
 {
-  "updated_iso": "2026-12-27T21:09:13.380Z",
-  "updated_local": "12/27/2026, 9:09:13 PM",
+  "updated_iso": "2026-12-27T22:05:11.050Z",
+  "updated_local": "12/27/2026, 10:05:11 PM",
   "sections": {
     "crypto": [
       {
@@ -36,16 +36,16 @@
     ],
     "hacker": [
       {
-        "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
-        "url": "http://chunkofcoal.com/posts/gpu-json/",
-        "source": "hn",
-        "time": "12/27/2026, 4:51:00 PM"
-      },
-      {
         "title": "Pulling Up the Ladder, Locking Down the Future",
         "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
         "source": "hn",
         "time": "12/27/2026, 3:02:38 PM"
+      },
+      {
+        "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+        "url": "http://chunkofcoal.com/posts/gpu-json/",
+        "source": "hn",
+        "time": "12/27/2026, 4:51:00 PM"
       },
       {
         "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
@@ -60,10 +60,10 @@
         "time": "12/27/2026, 11:10:56 AM"
       },
       {
-        "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
-        "url": "https://tinyapps.org/",
+        "title": "Everything I know about arithmetic tensor geometry",
+        "url": "http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html",
         "source": "hn",
-        "time": "12/27/2026, 1:45:12 PM"
+        "time": "12/25/2026, 2:05:02 AM"
       }
     ],
     "world": [
@@ -86,16 +86,16 @@
         "time": "Sun, 27 Dec 2026 19:07:14 GMT"
       },
       {
-        "title": "Two police motorcyclists seriously injured in M40 crash",
-        "url": "https://www.bbc.co.uk/news/articles/cm4gg7p8y42yo?at_medium=RSS&amp;at_campaign=rss",
-        "source": "world",
-        "time": "Sun, 27 Dec 2026 19:55:12 GMT"
-      },
-      {
         "title": "Serbia's student-led movement declares victory in presidential election",
         "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
         "time": "Sun, 27 Dec 2026 21:08:48 GMT"
+      },
+      {
+        "title": "Trump says he plans to ban US cash transfers to Somalia",
+        "url": "https://www.bbc.co.uk/news/articles/cqm223kp3py8o?at_medium=RSS&amp;at_campaign=rss",
+        "source": "world",
+        "time": "Sun, 27 Dec 2026 21:44:15 GMT"
       }
     ],
     "projects": [
