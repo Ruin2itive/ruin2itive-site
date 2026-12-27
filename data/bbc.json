@@ -4,18 +4,18 @@
     "label": "bbc",
     "source_url": "https://feeds.bbci.co.uk/news/rss.xml",
     "take": 2,
-    "built_at": "2026-12-27T02:04:36.921Z"
+    "built_at": "2026-12-27T03:04:06.399Z"
   },
   "items": [
+    {
+      "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+      "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-27T02:07:06.000Z"
+    },
     {
       "title": "Hezbollah's top military commander targeted in air strike, Israel says",
       "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-27T00:38:41.000Z"
-    },
-    {
-      "title": "The Papers: 'Pope Leo plans historic visit' and 'Russia hacks GPS of UK flights'",
-      "url": "https://www.bbc.co.uk/news/articles/c6x22ywwq58eo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-27T00:30:37.000Z"
     }
   ]
 }
