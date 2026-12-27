@@ -1,6 +1,6 @@
 {
-  "updated_iso": "2026-12-27T11:10:21.993Z",
-  "updated_local": "12/27/2026, 11:10:21 AM",
+  "updated_iso": "2026-12-27T12:08:01.097Z",
+  "updated_local": "12/27/2026, 12:08:01 PM",
   "sections": {
     "crypto": [
       {
@@ -36,16 +36,22 @@
     ],
     "hacker": [
       {
-        "title": "Dav1d 1.6.0 Concorde",
-        "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
+        "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
+        "url": "https://eprint.iacr.org/2026/3595",
         "source": "hn",
-        "time": "12/27/2026, 6:48:48 AM"
+        "time": "12/27/2026, 11:10:56 AM"
       },
       {
         "title": "Asahi Linux Progress Linux 7.4",
         "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
         "source": "hn",
         "time": "12/27/2026, 10:13:54 AM"
+      },
+      {
+        "title": "Dav1d 1.6.0 Concorde",
+        "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
+        "source": "hn",
+        "time": "12/27/2026, 6:48:48 AM"
       },
       {
         "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
@@ -58,12 +64,6 @@
         "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
         "source": "hn",
         "time": "12/26/2026, 8:01:22 PM"
-      },
-      {
-        "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-        "url": "https://www.nippon.com/en/articles/-/58275",
-        "source": "hn",
-        "time": "12/27/2026, 9:16:39 AM"
       }
     ],
     "world": [
@@ -81,15 +81,15 @@
       },
       {
         "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
-        "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&amp;at_campaign=rss",
-        "source": "world",
-        "time": "Sun, 27 Dec 2026 09:13:58 GMT"
-      },
-      {
-        "title": "Police use stun grenades and water cannon to disperse demonstrators in Tel Aviv",
         "url": "https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
         "time": "Sun, 27 Dec 2026 07:58:57 GMT"
+      },
+      {
+        "title": "Rail passengers urged not to travel as 'extremely busy' services expected",
+        "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&amp;at_campaign=rss",
+        "source": "world",
+        "time": "Sun, 27 Dec 2026 11:17:00 GMT"
       },
       {
         "title": "Man charged with murdering woman on Christmas Day",
