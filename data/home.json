@@ -1,6 +1,6 @@
 {
-  "updated_iso": "2026-12-27T18:06:13.135Z",
-  "updated_local": "12/27/2026, 6:06:13 PM",
+  "updated_iso": "2026-12-27T18:11:42.693Z",
+  "updated_local": "12/27/2026, 6:11:42 PM",
   "sections": {
     "crypto": [
       {
@@ -48,6 +48,12 @@
         "time": "12/27/2026, 3:02:38 PM"
       },
       {
+        "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+        "url": "http://chunkofcoal.com/posts/gpu-json/",
+        "source": "hn",
+        "time": "12/27/2026, 4:51:00 PM"
+      },
+      {
         "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
         "url": "https://eprint.iacr.org/2026/3595",
         "source": "hn",
@@ -58,12 +64,6 @@
         "url": "https://tinyapps.org/",
         "source": "hn",
         "time": "12/27/2026, 1:45:12 PM"
-      },
-      {
-        "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
-        "url": "http://chunkofcoal.com/posts/gpu-json/",
-        "source": "hn",
-        "time": "12/27/2026, 4:51:00 PM"
       }
     ],
     "world": [
