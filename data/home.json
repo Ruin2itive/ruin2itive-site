@@ -1,6 +1,6 @@
 {
-  "updated_iso": "2026-12-27T07:10:48.351Z",
-  "updated_local": "12/27/2026, 7:10:48 AM",
+  "updated_iso": "2026-12-27T08:07:09.819Z",
+  "updated_local": "12/27/2026, 8:07:09 AM",
   "sections": {
     "crypto": [
       {
@@ -36,16 +36,16 @@
     ],
     "hacker": [
       {
+        "title": "Dav1d 1.6.0 Concorde",
+        "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
+        "source": "hn",
+        "time": "12/27/2026, 6:48:48 AM"
+      },
+      {
         "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
         "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
         "source": "hn",
         "time": "12/26/2026, 4:19:19 PM"
-      },
-      {
-        "title": "OSAI Defense: AI You Control, Not AI That Controls You",
-        "url": "https://osaidefense.org/",
-        "source": "hn",
-        "time": "12/27/2026, 4:16:32 AM"
       },
       {
         "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
@@ -54,16 +54,16 @@
         "time": "12/26/2026, 8:01:22 PM"
       },
       {
-        "title": "Revisiting Windows NT circa April 1991",
-        "url": "https://www.pcjs.org/blog/2026/12/21/",
+        "title": "Stryker – What is mutation testing?",
+        "url": "https://stryker-mutator.io/docs/",
         "source": "hn",
-        "time": "12/24/2026, 5:09:37 AM"
+        "time": "12/27/2026, 6:47:44 AM"
       },
       {
-        "title": "Dither is a programming language for creative coding",
-        "url": "https://dither-lang.netlify.app/",
+        "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
+        "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
         "source": "hn",
-        "time": "12/27/2026, 3:57:34 AM"
+        "time": "12/27/2026, 3:47:52 AM"
       }
     ],
     "world": [
@@ -83,19 +83,19 @@
         "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
         "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Sun, 27 Dec 2026 00:40:13 GMT"
+        "time": "Sun, 27 Dec 2026 07:45:52 GMT"
+      },
+      {
+        "title": "Demonstrators clash with police at Tel Aviv protest",
+        "url": "https://www.bbc.co.uk/programmes/p0pw863m?at_medium=RSS&amp;at_campaign=rss",
+        "source": "world",
+        "time": "Sun, 27 Dec 2026 00:26:59 GMT"
       },
       {
         "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
         "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
         "time": "Sun, 27 Dec 2026 02:07:06 GMT"
-      },
-      {
-        "title": "People killed in crush at Cameroon stadium before Tiakola concert",
-        "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&amp;at_campaign=rss",
-        "source": "world",
-        "time": "Sun, 27 Dec 2026 05:20:03 GMT"
       }
     ],
     "projects": [
