@@ -4,18 +4,8 @@
     "label": "hn",
     "source_url": "https://hnrss.org/newest?points=1",
     "take": 2,
-    "built_at": "2026-12-27T09:02:56.474Z"
+    "built_at": "2026-12-27T11:02:33.564Z"
   },
-  "items": [
-    {
-      "title": "Bloodwright: Low-RAM browser automation with diff-only ARIA CLI and MCP",
-      "url": "https://github.com/raihankhan-rk/bloodwright",
-      "date": "2026-12-27T09:00:12.000Z"
-    },
-    {
-      "title": "Ask HN: Writing a Book",
-      "url": "https://news.ycombinator.com/item?id=51071910",
-      "date": "2026-12-27T09:00:01.000Z"
-    }
-  ]
+  "error": "This operation was aborted",
+  "items": []
 }
