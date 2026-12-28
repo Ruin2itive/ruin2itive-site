@@ -4,18 +4,8 @@
     "label": "hn",
     "source_url": "https://hnrss.org/newest?points=1",
     "take": 2,
-    "built_at": "2026-12-28T07:04:58.847Z"
+    "built_at": "2026-12-28T08:04:24.643Z"
   },
-  "items": [
-    {
-      "title": "Is it still worth spending years learning something when AI learns it faster?",
-      "url": "https://news.ycombinator.com/item?id=51083017",
-      "date": "2026-12-28T07:00:34.000Z"
-    },
-    {
-      "title": "Show HN: Referry MCP – Zero-auth remote MCP server for 1,440 live remote jobs",
-      "url": "https://referry.io/ai-connector",
-      "date": "2026-12-28T06:58:05.000Z"
-    }
-  ]
+  "error": "HTTP 502",
+  "items": []
 }
