@@ -1,8 +1,14 @@
 {
-  "updated_iso": "2026-12-28T17:09:51.220Z",
-  "updated_local": "12/28/2026, 5:09:51 PM",
+  "updated_iso": "2026-12-28T18:07:14.683Z",
+  "updated_local": "12/28/2026, 6:07:14 PM",
   "sections": {
     "crypto": [
+      {
+        "title": "Trump Drops Bombs on Cuba, Bitcoin Drops Below $48,000",
+        "url": "https://decrypt.co/385682/trump-drops-bombs-cuba-bitcoin-drops-below",
+        "source": "crypto",
+        "time": "Mon, 28 Dec 2026 17:50:47 +0000"
+      },
       {
         "title": "Mt. Gox Wallets Move $1.66 Billion in Bitcoin, Nearly Emptying the Defunct Exchange&#39;s Stash",
         "url": "https://decrypt.co/385679/mt-gox-wallets-move-billion-bitcoin-nearly-emptying-stash",
@@ -26,20 +32,26 @@
         "url": "https://decrypt.co/385639/the-year-in-stablecoins-2026-wall-street-moves-in-as-supply-shrinks",
         "source": "crypto",
         "time": "Mon, 28 Dec 2026 12:01:03 +0000"
-      },
-      {
-        "title": "The Year in Gaming 2026: AI Changes the Game",
-        "url": "https://decrypt.co/385032/the-year-in-gaming-2026-ai-changes-the-game",
-        "source": "crypto",
-        "time": "Sun, 27 Dec 2026 18:01:03 +0000"
       }
     ],
     "hacker": [
+      {
+        "title": "Claymation with Three.js",
+        "url": "https://github.com/fournarin/claymation",
+        "source": "hn",
+        "time": "12/28/2026, 4:52:49 PM"
+      },
       {
         "title": "OpenSSH 10.7",
         "url": "https://www.openssh.org/releasenotes.html",
         "source": "hn",
         "time": "12/28/2026, 1:41:43 PM"
+      },
+      {
+        "title": "Major Breach of Ansible's Official Registry",
+        "url": "https://lava.security/blog/ansible-galaxy-compromise",
+        "source": "hn",
+        "time": "12/28/2026, 5:00:54 PM"
       },
       {
         "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
@@ -52,23 +64,11 @@
         "url": "https://twitter.com/centendwiz/status/2137249654743941211",
         "source": "hn",
         "time": "12/28/2026, 12:36:17 PM"
-      },
-      {
-        "title": "Claymation with Three.js",
-        "url": "https://github.com/fournarin/claymation",
-        "source": "hn",
-        "time": "12/28/2026, 4:52:49 PM"
-      },
-      {
-        "title": "A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test",
-        "url": "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html",
-        "source": "hn",
-        "time": "12/24/2026, 12:23:51 PM"
       }
     ],
     "world": [
       {
-        "title": "'It's bombs, not thunder': Cubans at home and abroad react to US attack",
+        "title": "'It's bombs, not thunder': Cubans at home and abroad react",
         "url": "https://www.bbc.co.uk/news/articles/ckn88ye6e4v5o?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
         "time": "Mon, 28 Dec 2026 16:53:59 GMT"
@@ -78,6 +78,12 @@
         "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
         "time": "Mon, 28 Dec 2026 16:36:02 GMT"
+      },
+      {
+        "title": "Macron and UN say US strikes on Cuba violated international law",
+        "url": "https://www.bbc.co.uk/news/articles/ckeddn7gq3d1o?at_medium=RSS&amp;at_campaign=rss",
+        "source": "world",
+        "time": "Mon, 28 Dec 2026 17:05:14 GMT"
       },
       {
         "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
@@ -90,12 +96,6 @@
         "url": "https://www.bbc.co.uk/news/articles/ckgee7gjp3j9o?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
         "time": "Mon, 28 Dec 2026 09:09:15 GMT"
-      },
-      {
-        "title": "Why the pressure on Burnham to deliver will ratchet up in 2027",
-        "url": "https://www.bbc.co.uk/news/articles/c6702ldj0r45o?at_medium=RSS&amp;at_campaign=rss",
-        "source": "world",
-        "time": "Mon, 28 Dec 2026 14:56:00 GMT"
       }
     ],
     "projects": [
