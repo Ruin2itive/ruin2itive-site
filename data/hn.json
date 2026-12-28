@@ -4,8 +4,8 @@
     "label": "hn",
     "source_url": "https://hnrss.org/newest?points=1",
     "take": 2,
-    "built_at": "2026-12-28T13:03:59.759Z"
+    "built_at": "2026-12-28T14:03:55.127Z"
   },
-  "error": "fetch failed",
+  "error": "HTTP 502",
   "items": []
 }
