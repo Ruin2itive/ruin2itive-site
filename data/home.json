@@ -1,8 +1,14 @@
 {
-  "updated_iso": "2026-12-28T18:13:02.163Z",
-  "updated_local": "12/28/2026, 6:13:02 PM",
+  "updated_iso": "2026-12-28T19:04:47.419Z",
+  "updated_local": "12/28/2026, 7:04:47 PM",
   "sections": {
     "crypto": [
+      {
+        "title": "Users Find &#39;Spyware&#39; in Claude Desktop. Anthropic Calls It a Test",
+        "url": "https://decrypt.co/385700/claude-desktop-spyware-keystrokes-scan-pc-anthropic",
+        "source": "crypto",
+        "time": "Mon, 28 Dec 2026 18:56:30 +0000"
+      },
       {
         "title": "Trump Drops Bombs on Cuba, Bitcoin Drops Below $48,000",
         "url": "https://decrypt.co/385682/trump-drops-bombs-cuba-bitcoin-drops-below",
@@ -26,12 +32,6 @@
         "url": "https://decrypt.co/385036/the-year-in-quantum-computing-2026-forcing-cryptos-hand",
         "source": "crypto",
         "time": "Mon, 28 Dec 2026 15:01:03 +0000"
-      },
-      {
-        "title": "The Year in Stablecoins 2026: Wall Street Moves In as Supply Shrinks",
-        "url": "https://decrypt.co/385639/the-year-in-stablecoins-2026-wall-street-moves-in-as-supply-shrinks",
-        "source": "crypto",
-        "time": "Mon, 28 Dec 2026 12:01:03 +0000"
       }
     ],
     "hacker": [
@@ -42,16 +42,16 @@
         "time": "12/28/2026, 4:52:49 PM"
       },
       {
+        "title": "Major breach of Ansible's official registry",
+        "url": "https://lava.security/blog/ansible-galaxy-compromise",
+        "source": "hn",
+        "time": "12/28/2026, 5:00:54 PM"
+      },
+      {
         "title": "OpenSSH 10.7",
         "url": "https://www.openssh.org/releasenotes.html",
         "source": "hn",
         "time": "12/28/2026, 1:41:43 PM"
-      },
-      {
-        "title": "Major Breach of Ansible's Official Registry",
-        "url": "https://lava.security/blog/ansible-galaxy-compromise",
-        "source": "hn",
-        "time": "12/28/2026, 5:00:54 PM"
       },
       {
         "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
@@ -60,13 +60,19 @@
         "time": "12/28/2026, 1:07:00 PM"
       },
       {
-        "title": "Anthropic is stealing researchers' work and banning their accounts?",
-        "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+        "title": "A new A.I. find in a 1968 photo from space: The flash of a nuclear test",
+        "url": "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html",
         "source": "hn",
-        "time": "12/28/2026, 12:36:17 PM"
+        "time": "12/24/2026, 12:23:51 PM"
       }
     ],
     "world": [
+      {
+        "title": "Trump chose a limited strike on Cuba - but what comes next is unclear",
+        "url": "https://www.bbc.co.uk/news/articles/c3lyyerrvewqo?at_medium=RSS&amp;at_campaign=rss",
+        "source": "world",
+        "time": "Mon, 28 Dec 2026 18:15:46 GMT"
+      },
       {
         "title": "'It's bombs, not thunder': Cubans at home and abroad react",
         "url": "https://www.bbc.co.uk/news/articles/ckn88ye6e4v5o?at_medium=RSS&amp;at_campaign=rss",
@@ -90,12 +96,6 @@
         "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
         "time": "Mon, 28 Dec 2026 10:58:53 GMT"
-      },
-      {
-        "title": "Alcohol-related liver disease surges in over-60s in England, requiring more hospital care",
-        "url": "https://www.bbc.co.uk/news/articles/ckgee7gjp3j9o?at_medium=RSS&amp;at_campaign=rss",
-        "source": "world",
-        "time": "Mon, 28 Dec 2026 09:09:15 GMT"
       }
     ],
     "projects": [
