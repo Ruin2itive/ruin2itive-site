@@ -1,6 +1,6 @@
 {
-  "updated_iso": "2026-12-28T01:12:03.181Z",
-  "updated_local": "12/28/2026, 1:12:03 AM",
+  "updated_iso": "2026-12-28T02:09:03.342Z",
+  "updated_local": "12/28/2026, 2:09:03 AM",
   "sections": {
     "crypto": [
       {
@@ -36,7 +36,19 @@
     ],
     "hacker": [
       {
-        "title": "Pulling Up the Ladder, Locking Down the Future",
+        "title": "M4 Max on Linux: up to 2.8× the battery life",
+        "url": "https://axxzywastaken.github.io/aurora-feed/",
+        "source": "hn",
+        "time": "12/28/2026, 12:56:44 AM"
+      },
+      {
+        "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
+        "url": "https://status.ansible.community",
+        "source": "hn",
+        "time": "12/28/2026, 12:46:43 AM"
+      },
+      {
+        "title": "Pulling up the ladder, locking down the future",
         "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
         "source": "hn",
         "time": "12/27/2026, 3:02:38 PM"
@@ -48,22 +60,10 @@
         "time": "12/27/2026, 4:51:00 PM"
       },
       {
-        "title": "Everything I know about arithmetic tensor geometry",
-        "url": "http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html",
+        "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
+        "url": "https://echo.ls/smb1-ace/",
         "source": "hn",
-        "time": "12/25/2026, 2:05:02 AM"
-      },
-      {
-        "title": "New Collision Attacks on SHA-512",
-        "url": "https://eprint.iacr.org/2026/3595",
-        "source": "hn",
-        "time": "12/27/2026, 11:10:56 AM"
-      },
-      {
-        "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-        "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-        "source": "hn",
-        "time": "12/27/2026, 1:29:24 PM"
+        "time": "12/28/2026, 12:21:13 AM"
       }
     ],
     "world": [
