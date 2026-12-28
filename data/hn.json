@@ -4,8 +4,18 @@
     "label": "hn",
     "source_url": "https://hnrss.org/newest?points=1",
     "take": 2,
-    "built_at": "2026-12-28T01:03:42.633Z"
+    "built_at": "2026-12-28T02:04:49.540Z"
   },
-  "error": "HTTP 502",
-  "items": []
+  "items": [
+    {
+      "title": "NASA fixes Voyager 1 after onboard computer glitch caused mysterious month-long",
+      "url": "https://www.unilad.com/technology/nasa-fixes-voyager-one-after-onboard-computer-glitch-419869-20261227",
+      "date": "2026-12-28T02:01:11.000Z"
+    },
+    {
+      "title": "Ask HN: Forward AI Deploy Engineer. How to Get Ready?",
+      "url": "https://news.ycombinator.com/item?id=51080572",
+      "date": "2026-12-28T02:00:00.000Z"
+    }
+  ]
 }
