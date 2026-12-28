@@ -1,6 +1,6 @@
 {
-  "updated_iso": "2026-12-28T05:13:26.750Z",
-  "updated_local": "12/28/2026, 5:13:26 AM",
+  "updated_iso": "2026-12-28T06:14:08.885Z",
+  "updated_local": "12/28/2026, 6:14:08 AM",
   "sections": {
     "crypto": [
       {
@@ -54,19 +54,25 @@
         "time": "12/27/2026, 3:02:38 PM"
       },
       {
+        "title": "University of Arizona Systems Down After Cybersecurity Incident",
+        "url": "https://it.arizona.edu/incident",
+        "source": "hn",
+        "time": "12/28/2026, 3:45:35 AM"
+      },
+      {
         "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
         "url": "https://twitter.com/addyosmani/status/2137276318526148657",
         "source": "hn",
         "time": "12/28/2026, 2:32:15 AM"
-      },
-      {
-        "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
-        "url": "https://status.ansible.community",
-        "source": "hn",
-        "time": "12/28/2026, 12:46:43 AM"
       }
     ],
     "world": [
+      {
+        "title": "Alcohol-related liver disease surges in over-60s in England, requiring more hospital care",
+        "url": "https://www.bbc.co.uk/news/articles/ckgee7gjp3j9o?at_medium=RSS&amp;at_campaign=rss",
+        "source": "world",
+        "time": "Mon, 28 Dec 2026 05:25:21 GMT"
+      },
       {
         "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
         "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&amp;at_campaign=rss",
@@ -80,22 +86,16 @@
         "time": "Sun, 27 Dec 2026 23:05:52 GMT"
       },
       {
-        "title": "Beau Greaves makes history as first woman to reach last 16 of World Darts Championship",
-        "url": "https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo?at_medium=RSS&amp;at_campaign=rss",
-        "source": "world",
-        "time": "Sun, 27 Dec 2026 23:45:03 GMT"
-      },
-      {
         "title": "Why the pressure on Burnham to deliver will ratchet up in 2027",
         "url": "https://www.bbc.co.uk/news/articles/c6702ldj0r45o?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
         "time": "Mon, 28 Dec 2026 03:49:15 GMT"
       },
       {
-        "title": "Funeral held for Hezbollah commander killed in Israeli strike",
-        "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&amp;at_campaign=rss",
+        "title": "Beau Greaves makes history as first woman to reach last 16 of World Darts Championship",
+        "url": "https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Sun, 27 Dec 2026 17:51:10 GMT"
+        "time": "Sun, 27 Dec 2026 23:45:03 GMT"
       }
     ],
     "projects": [
