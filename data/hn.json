@@ -4,8 +4,18 @@
     "label": "hn",
     "source_url": "https://hnrss.org/newest?points=1",
     "take": 2,
-    "built_at": "2026-12-28T18:03:52.146Z"
+    "built_at": "2026-12-28T19:02:26.076Z"
   },
-  "error": "HTTP 502",
-  "items": []
+  "items": [
+    {
+      "title": "Suspected PRC drone found near Taiwan's Penghu archipelago",
+      "url": "https://www.cna.com.tw/news/asoc/202612270112.aspx",
+      "date": "2026-12-28T18:57:06.000Z"
+    },
+    {
+      "title": "Agents leave me wondering what code will do. Haskell solved it 20 years ago",
+      "url": "https://kellerai.io/resources/coding-agents-haskell",
+      "date": "2026-12-28T18:56:59.000Z"
+    }
+  ]
 }
