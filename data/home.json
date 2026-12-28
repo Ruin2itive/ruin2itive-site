@@ -1,6 +1,6 @@
 {
-  "updated_iso": "2026-12-28T02:17:46.039Z",
-  "updated_local": "12/28/2026, 2:17:46 AM",
+  "updated_iso": "2026-12-28T03:08:20.100Z",
+  "updated_local": "12/28/2026, 3:08:20 AM",
   "sections": {
     "crypto": [
       {
@@ -42,28 +42,22 @@
         "time": "12/28/2026, 12:56:44 AM"
       },
       {
-        "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
-        "url": "https://status.ansible.community",
-        "source": "hn",
-        "time": "12/28/2026, 12:46:43 AM"
-      },
-      {
         "title": "Pulling up the ladder, locking down the future",
         "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
         "source": "hn",
         "time": "12/27/2026, 3:02:38 PM"
       },
       {
+        "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
+        "url": "https://status.ansible.community",
+        "source": "hn",
+        "time": "12/28/2026, 12:46:43 AM"
+      },
+      {
         "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
         "url": "http://chunkofcoal.com/posts/gpu-json/",
         "source": "hn",
         "time": "12/27/2026, 4:51:00 PM"
-      },
-      {
-        "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
-        "url": "https://echo.ls/smb1-ace/",
-        "source": "hn",
-        "time": "12/28/2026, 12:21:13 AM"
       }
     ],
     "world": [
