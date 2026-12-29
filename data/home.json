@@ -1,8 +1,14 @@
 {
-  "updated_iso": "2026-12-29T16:12:00.847Z",
-  "updated_local": "12/29/2026, 4:12:00 PM",
+  "updated_iso": "2026-12-29T17:05:29.981Z",
+  "updated_local": "12/29/2026, 5:05:29 PM",
   "sections": {
     "crypto": [
+      {
+        "title": "Bitmine Leans on Buybacks, Yield as Ethereum Buying Streak Ends After 76 Weeks",
+        "url": "https://decrypt.co/385752/bitmine-buybacks-yield-ethereum-buying-streak-ends",
+        "source": "crypto",
+        "time": "Tue, 29 Dec 2026 16:34:37 +0000"
+      },
       {
         "title": "The Year in Crypto Policy 2026: Clarity Act Stalls as Washington Braces for Change",
         "url": "https://decrypt.co/384816/the-year-in-crypto-policy-2026-clarity-act-stalls-as-washington-braces-for-change",
@@ -26,12 +32,6 @@
         "url": "https://decrypt.co/385708/china-ai-law-safety-liability-rules",
         "source": "crypto",
         "time": "Mon, 28 Dec 2026 20:29:52 +0000"
-      },
-      {
-        "title": "Users Find &#39;Spyware&#39; in Claude Desktop. Anthropic Calls It a Test",
-        "url": "https://decrypt.co/385700/claude-desktop-spyware-keystrokes-scan-pc-anthropic",
-        "source": "crypto",
-        "time": "Mon, 28 Dec 2026 18:56:30 +0000"
       }
     ],
     "hacker": [
@@ -42,16 +42,16 @@
         "time": "12/29/2026, 2:16:35 PM"
       },
       {
+        "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+        "url": "https://github.com/simeronAI/marlin",
+        "source": "hn",
+        "time": "12/29/2026, 3:45:09 PM"
+      },
+      {
         "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
         "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
         "source": "hn",
         "time": "12/29/2026, 11:37:46 AM"
-      },
-      {
-        "title": "Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc.",
-        "url": "https://github.com/constantterm/gln/tree/main",
-        "source": "hn",
-        "time": "12/29/2026, 1:22:29 PM"
       },
       {
         "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
@@ -60,10 +60,10 @@
         "time": "12/29/2026, 2:34:56 PM"
       },
       {
-        "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-        "url": "https://github.com/simeronAI/marlin",
+        "title": "Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis",
+        "url": "https://github.com/constantterm/gln",
         "source": "hn",
-        "time": "12/29/2026, 3:45:09 PM"
+        "time": "12/29/2026, 11:58:22 AM"
       }
     ],
     "world": [
@@ -74,16 +74,16 @@
         "time": "Tue, 29 Dec 2026 15:51:58 GMT"
       },
       {
-        "title": "Bombs and severed ties: What's next after US strikes on Cuba?",
-        "url": "https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&amp;at_campaign=rss",
+        "title": "Snow and ice warnings for parts of UK as colder weather set to arrive",
+        "url": "https://www.bbc.co.uk/weather/articles/cwe88v2qr2y5o?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Tue, 29 Dec 2026 01:01:47 GMT"
+        "time": "Tue, 29 Dec 2026 16:09:29 GMT"
       },
       {
-        "title": "Discount retailer Poundstretcher on brink of administration",
-        "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&amp;at_campaign=rss",
+        "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
+        "url": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Tue, 29 Dec 2026 15:27:43 GMT"
+        "time": "Tue, 29 Dec 2026 16:44:33 GMT"
       },
       {
         "title": "Small boat arrivals fell in 2026 - what might be behind the drop?",
@@ -92,10 +92,10 @@
         "time": "Tue, 29 Dec 2026 05:48:49 GMT"
       },
       {
-        "title": "Be vigilant for end-of-year heart attack spike, NHS warns",
-        "url": "https://www.bbc.co.uk/news/articles/c6kgg9vv94jgo?at_medium=RSS&amp;at_campaign=rss",
+        "title": "Discount retailer Poundstretcher on brink of administration",
+        "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Tue, 29 Dec 2026 03:21:17 GMT"
+        "time": "Tue, 29 Dec 2026 16:18:28 GMT"
       }
     ],
     "projects": [
