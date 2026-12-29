@@ -4,18 +4,8 @@
     "label": "hn",
     "source_url": "https://hnrss.org/newest?points=1",
     "take": 2,
-    "built_at": "2026-12-29T11:03:28.236Z"
+    "built_at": "2026-12-29T12:04:23.117Z"
   },
-  "items": [
-    {
-      "title": "Local AI: coding, completion, writing",
-      "url": "https://blog.ziade.org/2026/12/28/local-ai-coding-completion-writing/",
-      "date": "2026-12-29T11:02:38.000Z"
-    },
-    {
-      "title": "AI-Generated Writing Is Infiltrating the Op-Ed",
-      "url": "https://gptzero.me/news/ai-generated-writing-is-infiltrating-the-op-ed",
-      "date": "2026-12-29T11:01:42.000Z"
-    }
-  ]
+  "error": "HTTP 502",
+  "items": []
 }
