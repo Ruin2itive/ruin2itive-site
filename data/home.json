@@ -1,8 +1,14 @@
 {
-  "updated_iso": "2026-12-29T18:13:03.722Z",
-  "updated_local": "12/29/2026, 6:13:03 PM",
+  "updated_iso": "2026-12-29T19:05:06.130Z",
+  "updated_local": "12/29/2026, 7:05:06 PM",
   "sections": {
     "crypto": [
+      {
+        "title": "Would You Let an AI Agent Trade Without Asking? One in Eight Brits Say Yes",
+        "url": "https://decrypt.co/385758/fca-uk-adults-ai-agents-invest-without-approving-trade",
+        "source": "crypto",
+        "time": "Tue, 29 Dec 2026 18:31:02 +0000"
+      },
       {
         "title": "Anthropic Admits &#39;Spyware&#39; in Claude Desktop Was on Your Smartphone Too",
         "url": "https://decrypt.co/385755/anthropic-spyware-claude-desktop-smartphone-too",
@@ -26,12 +32,6 @@
         "url": "https://decrypt.co/resources/who-are-lazarus-group-and-tradertraitor-inside-north-koreas-hacking-groups",
         "source": "crypto",
         "time": "Tue, 29 Dec 2026 12:01:04 +0000"
-      },
-      {
-        "title": "Google Moves to Stop Gemini From Helping Users Break Encryption",
-        "url": "https://decrypt.co/385712/google-stop-gemini-helping-users-break-encryption",
-        "source": "crypto",
-        "time": "Mon, 28 Dec 2026 22:12:01 +0000"
       }
     ],
     "hacker": [
@@ -42,16 +42,16 @@
         "time": "12/29/2026, 2:16:35 PM"
       },
       {
-        "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-        "url": "https://github.com/simeronAI/marlin",
-        "source": "hn",
-        "time": "12/29/2026, 3:45:09 PM"
-      },
-      {
         "title": "Europe's Electricity, Live",
         "url": "https://380kv.eu/",
         "source": "hn",
         "time": "12/29/2026, 4:56:17 PM"
+      },
+      {
+        "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+        "url": "https://github.com/simeronAI/marlin",
+        "source": "hn",
+        "time": "12/29/2026, 3:45:09 PM"
       },
       {
         "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
