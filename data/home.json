@@ -1,8 +1,20 @@
 {
-  "updated_iso": "2026-12-29T20:11:09.893Z",
-  "updated_local": "12/29/2026, 8:11:09 PM",
+  "updated_iso": "2026-12-29T21:05:25.913Z",
+  "updated_local": "12/29/2026, 9:05:25 PM",
   "sections": {
     "crypto": [
+      {
+        "title": "FBI Investigates Hack That Stole Code From Google’s Most Powerful AI Model",
+        "url": "https://decrypt.co/385781/fbi-investigates-hack-stole-code-google-most-powerful-ai-model",
+        "source": "crypto",
+        "time": "Tue, 29 Dec 2026 20:34:57 +0000"
+      },
+      {
+        "title": "CFTC Overstepped in Approving Stock Perps, Judge Rules, Halting Kalshi and Coinbase Bets",
+        "url": "https://decrypt.co/385762/cftc-overstepped-approving-stock-perps-kalshi-coinbase",
+        "source": "crypto",
+        "time": "Tue, 29 Dec 2026 20:08:10 +0000"
+      },
       {
         "title": "One of the World&#39;s Top Bitcoin Mining Nations Is Now Mining for the State",
         "url": "https://decrypt.co/385760/kazakhstan-bitcoin-mining-state-crypto-reserve",
@@ -20,18 +32,6 @@
         "url": "https://decrypt.co/385755/anthropic-spyware-claude-desktop-smartphone-too",
         "source": "crypto",
         "time": "Tue, 29 Dec 2026 17:30:20 +0000"
-      },
-      {
-        "title": "Bitmine Leans on Buybacks, Yield as Ethereum Buying Streak Ends After 76 Weeks",
-        "url": "https://decrypt.co/385752/bitmine-buybacks-yield-ethereum-buying-streak-ends",
-        "source": "crypto",
-        "time": "Tue, 29 Dec 2026 16:34:37 +0000"
-      },
-      {
-        "title": "The Year in Crypto Policy 2026: Clarity Act Stalls as Washington Braces for Change",
-        "url": "https://decrypt.co/384816/the-year-in-crypto-policy-2026-clarity-act-stalls-as-washington-braces-for-change",
-        "source": "crypto",
-        "time": "Tue, 29 Dec 2026 12:01:46 +0000"
       }
     ],
     "hacker": [
@@ -42,16 +42,16 @@
         "time": "12/29/2026, 2:16:35 PM"
       },
       {
+        "title": "A 26-year-old glibc bug that gives you root without a password",
+        "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+        "source": "hn",
+        "time": "12/29/2026, 8:01:30 PM"
+      },
+      {
         "title": "Europe's Electricity, Live",
         "url": "https://380kv.eu/",
         "source": "hn",
         "time": "12/29/2026, 4:56:17 PM"
-      },
-      {
-        "title": "SBCL 2.7.0 Released",
-        "url": "https://sbcl.org/news.html#2.7.0",
-        "source": "hn",
-        "time": "12/29/2026, 7:14:39 PM"
       },
       {
         "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
@@ -71,7 +71,7 @@
         "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
         "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Tue, 29 Dec 2026 19:53:33 GMT"
+        "time": "Tue, 29 Dec 2026 20:40:58 GMT"
       },
       {
         "title": "UK 'can't support' US strikes on Cuba, says Burnham",
