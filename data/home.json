@@ -1,8 +1,14 @@
 {
-  "updated_iso": "2026-12-29T21:09:40.103Z",
-  "updated_local": "12/29/2026, 9:09:40 PM",
+  "updated_iso": "2026-12-29T22:05:06.357Z",
+  "updated_local": "12/29/2026, 10:05:06 PM",
   "sections": {
     "crypto": [
+      {
+        "title": "Coinbase Hacker Prepped for 19 Months, Stole $87 Million, Analysts Say",
+        "url": "https://decrypt.co/385765/coinbase-hacker-19-months-preparations-estimates-loss",
+        "source": "crypto",
+        "time": "Tue, 29 Dec 2026 21:36:03 +0000"
+      },
       {
         "title": "FBI Investigates Hack That Stole Code From Google’s Most Powerful AI Model",
         "url": "https://decrypt.co/385781/fbi-investigates-hack-stole-code-google-most-powerful-ai-model",
@@ -26,26 +32,20 @@
         "url": "https://decrypt.co/385758/fca-uk-adults-ai-agents-invest-without-approving-trade",
         "source": "crypto",
         "time": "Tue, 29 Dec 2026 18:31:02 +0000"
-      },
-      {
-        "title": "Anthropic Admits &#39;Spyware&#39; in Claude Desktop Was on Your Smartphone Too",
-        "url": "https://decrypt.co/385755/anthropic-spyware-claude-desktop-smartphone-too",
-        "source": "crypto",
-        "time": "Tue, 29 Dec 2026 17:30:20 +0000"
       }
     ],
     "hacker": [
-      {
-        "title": "Unauthorized exfiltration from a testing environment",
-        "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
-        "source": "hn",
-        "time": "12/29/2026, 2:16:35 PM"
-      },
       {
         "title": "A 26-year-old glibc bug that gives you root without a password",
         "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
         "source": "hn",
         "time": "12/29/2026, 8:01:30 PM"
+      },
+      {
+        "title": "Unauthorized exfiltration from a testing environment",
+        "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+        "source": "hn",
+        "time": "12/29/2026, 2:16:35 PM"
       },
       {
         "title": "Europe's Electricity, Live",
@@ -54,16 +54,10 @@
         "time": "12/29/2026, 4:56:17 PM"
       },
       {
-        "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-        "url": "https://github.com/simeronAI/marlin",
+        "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+        "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
         "source": "hn",
-        "time": "12/29/2026, 3:45:09 PM"
-      },
-      {
-        "title": "Six Polls Say Americans Have Lost Confidence in Food Safety",
-        "url": "https://www.marlerblog.com/case-news/six-polls-say-americans-have-lost-confidence-in-food-safety-project-2027-is-what-policymakers-can-do-about-it/",
-        "source": "hn",
-        "time": "12/29/2026, 8:40:10 PM"
+        "time": "12/29/2026, 8:17:47 PM"
       }
     ],
     "world": [
