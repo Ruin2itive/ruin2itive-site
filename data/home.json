@@ -1,6 +1,6 @@
 {
-  "updated_iso": "2026-12-29T04:22:01.957Z",
-  "updated_local": "12/29/2026, 4:22:01 AM",
+  "updated_iso": "2026-12-29T05:10:09.233Z",
+  "updated_local": "12/29/2026, 5:10:09 AM",
   "sections": {
     "crypto": [
       {
@@ -36,6 +36,18 @@
     ],
     "hacker": [
       {
+        "title": "Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue",
+        "url": "https://emeraldbook.org/news/dec-2526-2/",
+        "source": "hn",
+        "time": "12/29/2026, 4:13:21 AM"
+      },
+      {
+        "title": "Removing a fraud prevention test from Claude",
+        "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+        "source": "hn",
+        "time": "12/29/2026, 1:18:53 AM"
+      },
+      {
         "title": "Humane",
         "url": "https://www.yanirnulman.com/humane",
         "source": "hn",
@@ -48,22 +60,10 @@
         "time": "12/28/2026, 4:52:49 PM"
       },
       {
-        "title": "What will enter the public domain in 2027?",
-        "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+        "title": "A rare look inside the shuttered San Francisco Centre mall",
+        "url": "https://www.mrericsir.com/blog/local/its-christmas-lets-visit-the-westfield-san-francisco-centre-mall/",
         "source": "hn",
-        "time": "12/28/2026, 7:39:32 PM"
-      },
-      {
-        "title": "Major breach of Ansible's official registry",
-        "url": "https://lava.security/blog/ansible-galaxy-compromise",
-        "source": "hn",
-        "time": "12/28/2026, 5:00:54 PM"
-      },
-      {
-        "title": "The Mind of a DeepSeek Engineer",
-        "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
-        "source": "hn",
-        "time": "12/28/2026, 7:51:59 PM"
+        "time": "12/29/2026, 3:28:32 AM"
       }
     ],
     "world": [
@@ -74,28 +74,28 @@
         "time": "Tue, 29 Dec 2026 02:49:28 GMT"
       },
       {
-        "title": "'It's bombs, not thunder': Cubans at home and abroad react",
-        "url": "https://www.bbc.co.uk/news/articles/ckn88ye6e4v5o?at_medium=RSS&amp;at_campaign=rss",
+        "title": "Bombs and severed ties: What's next after US strikes on Cuba?",
+        "url": "https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Mon, 28 Dec 2026 20:14:24 GMT"
+        "time": "Tue, 29 Dec 2026 01:01:47 GMT"
       },
       {
-        "title": "Trump chose a limited strike on Cuba - but what comes next is unclear",
-        "url": "https://www.bbc.co.uk/news/articles/c3lyyerrvewqo?at_medium=RSS&amp;at_campaign=rss",
+        "title": "Putin admits Russian cruise missile entered Finnish airspace",
+        "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Tue, 29 Dec 2026 02:51:30 GMT"
+        "time": "Mon, 28 Dec 2026 20:03:17 GMT"
       },
       {
-        "title": "What we know so far about US attack on Cuba",
-        "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&amp;at_campaign=rss",
+        "title": "Special educational needs reform rollout 'patchy', minister says",
+        "url": "https://www.bbc.co.uk/news/articles/cqn00l7z008zo?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Tue, 29 Dec 2026 02:58:07 GMT"
+        "time": "Tue, 29 Dec 2026 03:11:34 GMT"
       },
       {
-        "title": "Cross-party MPs urge Burnham to condemn US strike on Cuba",
-        "url": "https://www.bbc.co.uk/news/articles/cm1wweylqrpvo?at_medium=RSS&amp;at_campaign=rss",
+        "title": "Be vigilant for end-of-year heart attack spike, NHS warns",
+        "url": "https://www.bbc.co.uk/news/articles/c6kgg9vv94jgo?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Mon, 28 Dec 2026 21:49:34 GMT"
+        "time": "Tue, 29 Dec 2026 03:21:17 GMT"
       }
     ],
     "projects": [
