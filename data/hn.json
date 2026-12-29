@@ -4,18 +4,8 @@
     "label": "hn",
     "source_url": "https://hnrss.org/newest?points=1",
     "take": 2,
-    "built_at": "2026-12-29T22:02:51.641Z"
+    "built_at": "2026-12-29T23:02:46.347Z"
   },
-  "items": [
-    {
-      "title": "Preprint: \"Economic Democracy and Artificial Intelligence\"",
-      "url": "https://osf.io/preprints/mediarxiv/th2fe_v1",
-      "date": "2026-12-29T22:02:20.000Z"
-    },
-    {
-      "title": "DMD Compiler for Windows",
-      "url": "https://dlang.org/dmd-windows.html",
-      "date": "2026-12-29T22:00:05.000Z"
-    }
-  ]
+  "error": "HTTP 502",
+  "items": []
 }
