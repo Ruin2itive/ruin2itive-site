@@ -1,8 +1,20 @@
 {
-  "updated_iso": "2026-12-30T16:11:48.723Z",
-  "updated_local": "12/30/2026, 4:11:48 PM",
+  "updated_iso": "2026-12-30T17:05:09.805Z",
+  "updated_local": "12/30/2026, 5:05:09 PM",
   "sections": {
     "crypto": [
+      {
+        "title": "21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs",
+        "url": "https://decrypt.co/385812/21shares-closing-dogecoin-ethereum-solana-etfs",
+        "source": "crypto",
+        "time": "Wed, 30 Dec 2026 17:01:02 +0000"
+      },
+      {
+        "title": "Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Bug",
+        "url": "https://decrypt.co/385809/coinbase-hack-cost-87-5-million-solana-bug",
+        "source": "crypto",
+        "time": "Wed, 30 Dec 2026 16:36:58 +0000"
+      },
       {
         "title": "The Year in Crypto ETFs 2026: Wall Street Built More Doors as Investors Headed for the Exits",
         "url": "https://decrypt.co/385785/year-crypto-etfs-2026-wall-street-built-more-doors-investors-head-exits",
@@ -20,21 +32,15 @@
         "url": "https://decrypt.co/385781/fbi-investigates-hack-stole-code-google-most-powerful-ai-model",
         "source": "crypto",
         "time": "Tue, 29 Dec 2026 20:34:57 +0000"
-      },
-      {
-        "title": "CFTC Overstepped in Approving Stock Perps, Judge Rules, Halting Kalshi and Coinbase Bets",
-        "url": "https://decrypt.co/385762/cftc-overstepped-approving-stock-perps-kalshi-coinbase",
-        "source": "crypto",
-        "time": "Tue, 29 Dec 2026 20:08:10 +0000"
-      },
-      {
-        "title": "One of the World&#39;s Top Bitcoin Mining Nations Is Now Mining for the State",
-        "url": "https://decrypt.co/385760/kazakhstan-bitcoin-mining-state-crypto-reserve",
-        "source": "crypto",
-        "time": "Tue, 29 Dec 2026 19:16:03 +0000"
       }
     ],
     "hacker": [
+      {
+        "title": "Ladybird is now available for Windows",
+        "url": "https://ladybird.org/posts/windows-alpha/",
+        "source": "hn",
+        "time": "12/30/2026, 4:50:14 PM"
+      },
       {
         "title": "Show HN: Websites that closed for the holidays for security reasons",
         "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
@@ -42,36 +48,30 @@
         "time": "12/30/2026, 10:37:45 AM"
       },
       {
-        "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
-        "url": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
+        "title": "How LLMs work, an intuitive and visual guide",
+        "url": "https://www.jonathanlhuang.com/llms/",
         "source": "hn",
-        "time": "12/30/2026, 1:37:33 PM"
+        "time": "12/30/2026, 4:38:29 PM"
       },
       {
         "title": "Debunking the cats vs. snakes response time myth",
         "url": "https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/",
         "source": "hn",
         "time": "12/30/2026, 2:28:52 PM"
-      },
-      {
-        "title": "A 26-year-old glibc bug that gives you root without a password",
-        "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
-        "source": "hn",
-        "time": "12/29/2026, 8:01:30 PM"
       }
     ],
     "world": [
       {
-        "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
-        "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&amp;at_campaign=rss",
+        "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+        "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Wed, 30 Dec 2026 07:34:28 GMT"
+        "time": "Wed, 30 Dec 2026 16:12:12 GMT"
       },
       {
         "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
         "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Wed, 30 Dec 2026 13:14:06 GMT"
+        "time": "Wed, 30 Dec 2026 16:25:19 GMT"
       },
       {
         "title": "Watch: Combining life on Kyiv's front line and backstage at the ballet",
@@ -80,16 +80,16 @@
         "time": "Wed, 30 Dec 2026 13:02:34 GMT"
       },
       {
-        "title": "New UK-funded French task force to target small boat crossings from remote spots",
-        "url": "https://www.bbc.co.uk/news/articles/cky887z36686o?at_medium=RSS&amp;at_campaign=rss",
+        "title": "Storm Eric to bring New Year's Day snow to parts of England and Wales",
+        "url": "https://www.bbc.co.uk/weather/articles/c5744kppl7l8o?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Wed, 30 Dec 2026 08:27:38 GMT"
+        "time": "Wed, 30 Dec 2026 13:29:04 GMT"
       },
       {
         "title": "Family sentenced for keeping 84 dogs in squalid house likened to 'horror film'",
         "url": "https://www.bbc.co.uk/news/articles/c9vg2z41vn68o?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Wed, 30 Dec 2026 13:37:22 GMT"
+        "time": "Wed, 30 Dec 2026 16:55:03 GMT"
       }
     ],
     "projects": [
