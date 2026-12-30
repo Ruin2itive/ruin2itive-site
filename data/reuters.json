@@ -4,8 +4,18 @@
     "label": "reuters",
     "source_url": "https://news.google.com/rss/search?q=site%3Areuters.com%20when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
     "take": 2,
-    "built_at": "2026-12-30T12:04:48.831Z"
+    "built_at": "2026-12-30T13:02:48.943Z"
   },
-  "error": "HTTP 503",
-  "items": []
+  "items": [
+    {
+      "title": "Nasdaq, S&P 500 futures steady as chip stocks recover; Fed minutes in focus - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTWZ0LUpLNE11bGl0Qm1kLUktMUhORGNkUERseUJkdTJHc0ZmZERaOHQzMThScE9ZeFZRbXdEWnQtU0l0a2N1NnlkU0w4aENmX0ZVN0FsZjNIaDJNNFlYTzAwUDlZUTYtY1puSHdZWWVUOE9Ic19Qb0VGZnByVTl1WEhmNHEzUTNWRF9QWklkU3VwRVVLenVuaVJ2M0hlS09fVjI5SGZGQXIzLVNrYTlURQ?oc=5",
+      "date": "2026-12-30T12:47:35.000Z"
+    },
+    {
+      "title": "Belgian and Dutch banks continue to limit services due to cyber threats - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSGw4QVJaNjQxS00tVkQ1YnhOd1R6d3o2cWx5WC1zaVRXR0VacDhJNUttMXBRVmJ6SGphXzFJcUlzdXd5NGQtT3dvVWJIaXBGUVBCOWxmeEFnMjRQOUprdEVIWDY2T3pUdUtOMUhFNFJTX1dwWXZlYnpyWkNXVWhQN3JWLWVBdkxEMHVRZ09lM2ZCcDY4SXVoemU3OXZJeTZXalRRSENSbnAtZFpS?oc=5",
+      "date": "2026-12-30T12:35:09.000Z"
+    }
+  ]
 }
