@@ -4,18 +4,8 @@
     "label": "hn",
     "source_url": "https://hnrss.org/newest?points=1",
     "take": 2,
-    "built_at": "2026-12-30T17:02:39.346Z"
+    "built_at": "2026-12-30T18:03:51.989Z"
   },
-  "items": [
-    {
-      "title": "Show HN: A fake company network for your AI agent to break into",
-      "url": "https://agent-gym.olib.dev/",
-      "date": "2026-12-30T17:01:26.000Z"
-    },
-    {
-      "title": "Paper claims an exact solution to the three-dimensional Ising model",
-      "url": "https://arxiv.org/abs/2612.31314",
-      "date": "2026-12-30T17:00:23.000Z"
-    }
-  ]
+  "error": "HTTP 502",
+  "items": []
 }
