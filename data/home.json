@@ -1,8 +1,14 @@
 {
-  "updated_iso": "2026-12-30T17:09:51.716Z",
-  "updated_local": "12/30/2026, 5:09:51 PM",
+  "updated_iso": "2026-12-30T18:06:54.414Z",
+  "updated_local": "12/30/2026, 6:06:54 PM",
   "sections": {
     "crypto": [
+      {
+        "title": "SpaceX Stock Sinks After Musk’s Engineers Get Caught Secretly Using Claude to Train Grok",
+        "url": "https://decrypt.co/385814/spacex-stock-sinks-musk-engineers-secretly-using-claude-train-grok",
+        "source": "crypto",
+        "time": "Wed, 30 Dec 2026 17:46:32 +0000"
+      },
       {
         "title": "21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs",
         "url": "https://decrypt.co/385812/21shares-closing-dogecoin-ethereum-solana-etfs",
@@ -26,12 +32,6 @@
         "url": "https://decrypt.co/385765/coinbase-hacker-19-months-preparations-estimates-loss",
         "source": "crypto",
         "time": "Tue, 29 Dec 2026 21:36:03 +0000"
-      },
-      {
-        "title": "FBI Investigates Hack That Stole Code From Google’s Most Powerful AI Model",
-        "url": "https://decrypt.co/385781/fbi-investigates-hack-stole-code-google-most-powerful-ai-model",
-        "source": "crypto",
-        "time": "Tue, 29 Dec 2026 20:34:57 +0000"
       }
     ],
     "hacker": [
@@ -48,16 +48,16 @@
         "time": "12/30/2026, 4:38:29 PM"
       },
       {
+        "title": "Embracing USB-C",
+        "url": "https://chuck.is/usb-c/",
+        "source": "hn",
+        "time": "12/30/2026, 5:21:28 PM"
+      },
+      {
         "title": "Show HN: Websites that closed for the holidays for security reasons",
         "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
         "source": "hn",
         "time": "12/30/2026, 10:37:45 AM"
-      },
-      {
-        "title": "Debunking the cats vs. snakes response time myth",
-        "url": "https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/",
-        "source": "hn",
-        "time": "12/30/2026, 2:28:52 PM"
       }
     ],
     "world": [
@@ -68,10 +68,16 @@
         "time": "Wed, 30 Dec 2026 16:12:12 GMT"
       },
       {
+        "title": "Analysis: Vance and Rubio navigate 2028 tightrope after Cuba attack",
+        "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&amp;at_campaign=rss",
+        "source": "world",
+        "time": "Wed, 30 Dec 2026 17:35:51 GMT"
+      },
+      {
         "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
         "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Wed, 30 Dec 2026 16:25:19 GMT"
+        "time": "Wed, 30 Dec 2026 17:46:28 GMT"
       },
       {
         "title": "Watch: Combining life on Kyiv's front line and backstage at the ballet",
@@ -84,12 +90,6 @@
         "url": "https://www.bbc.co.uk/weather/articles/c5744kppl7l8o?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
         "time": "Wed, 30 Dec 2026 13:29:04 GMT"
-      },
-      {
-        "title": "Family sentenced for keeping 84 dogs in squalid house likened to 'horror film'",
-        "url": "https://www.bbc.co.uk/news/articles/c9vg2z41vn68o?at_medium=RSS&amp;at_campaign=rss",
-        "source": "world",
-        "time": "Wed, 30 Dec 2026 16:55:03 GMT"
       }
     ],
     "projects": [
