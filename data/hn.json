@@ -4,18 +4,8 @@
     "label": "hn",
     "source_url": "https://hnrss.org/newest?points=1",
     "take": 2,
-    "built_at": "2026-12-30T06:05:36.879Z"
+    "built_at": "2026-12-30T07:03:45.450Z"
   },
-  "items": [
-    {
-      "title": "Blitz-1",
-      "url": "https://x.com/nipuxx/status/2138103526446231882",
-      "date": "2026-12-30T05:55:31.000Z"
-    },
-    {
-      "title": "Show HN: Earn cash for seeding our AI music",
-      "url": "https://bittorrented.com/free-music/seed",
-      "date": "2026-12-30T05:55:09.000Z"
-    }
-  ]
+  "error": "HTTP 502",
+  "items": []
 }
