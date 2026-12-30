@@ -4,8 +4,18 @@
     "label": "hn",
     "source_url": "https://hnrss.org/newest?points=1",
     "take": 2,
-    "built_at": "2026-12-30T22:02:34.962Z"
+    "built_at": "2026-12-30T23:02:49.421Z"
   },
-  "error": "HTTP 502",
-  "items": []
+  "items": [
+    {
+      "title": "Forest Trail",
+      "url": "https://foresttrail.pages.dev/",
+      "date": "2026-12-30T23:01:17.000Z"
+    },
+    {
+      "title": "How to Install Anubis on SteamOS",
+      "url": "https://xeiaso.net/blog/2026/anubis-steam-deck/",
+      "date": "2026-12-30T23:00:52.000Z"
+    }
+  ]
 }
