@@ -1,6 +1,6 @@
 {
-  "updated_iso": "2026-12-30T22:09:34.597Z",
-  "updated_local": "12/30/2026, 10:09:34 PM",
+  "updated_iso": "2026-12-30T23:05:08.745Z",
+  "updated_local": "12/30/2026, 11:05:08 PM",
   "sections": {
     "crypto": [
       {
@@ -42,6 +42,18 @@
         "time": "12/30/2026, 4:50:14 PM"
       },
       {
+        "title": "NIST – Cryptographic Algorithm Transitions",
+        "url": "https://csrc.nist.gov/projects/crypto-transitions",
+        "source": "hn",
+        "time": "12/30/2026, 10:47:32 PM"
+      },
+      {
+        "title": "Cryptography's Main-Character-Syndrome Problem",
+        "url": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html",
+        "source": "hn",
+        "time": "12/30/2026, 9:55:29 PM"
+      },
+      {
         "title": "How LLMs work, an intuitive and visual guide",
         "url": "https://www.jonathanlhuang.com/llms/",
         "source": "hn",
@@ -52,15 +64,21 @@
         "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
         "source": "hn",
         "time": "12/30/2026, 8:12:23 PM"
-      },
-      {
-        "title": "Shrooms.md – recreational drugs for your agent",
-        "url": "https://github.com/xraymemory/shrooms.md",
-        "source": "hn",
-        "time": "12/30/2026, 4:34:35 PM"
       }
     ],
     "world": [
+      {
+        "title": "Wallace & Gromit's Nick Park, Strictly's Shirley Ballas and F1 star Lando Norris lead New Year Honours list",
+        "url": "https://www.bbc.co.uk/news/articles/cqx22g7npx1go?at_medium=RSS&amp;at_campaign=rss",
+        "source": "world",
+        "time": "Wed, 30 Dec 2026 22:30:05 GMT"
+      },
+      {
+        "title": "Mums who pushed for online safety changes get New Year Honours",
+        "url": "https://www.bbc.co.uk/news/articles/c6qxx0z7x84xo?at_medium=RSS&amp;at_campaign=rss",
+        "source": "world",
+        "time": "Wed, 30 Dec 2026 22:32:39 GMT"
+      },
       {
         "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
         "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&amp;at_campaign=rss",
@@ -78,18 +96,6 @@
         "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
         "time": "Wed, 30 Dec 2026 16:12:12 GMT"
-      },
-      {
-        "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
-        "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&amp;at_campaign=rss",
-        "source": "world",
-        "time": "Wed, 30 Dec 2026 18:49:24 GMT"
-      },
-      {
-        "title": "Storm Eric to bring New Year's Day snow to parts of England and Wales",
-        "url": "https://www.bbc.co.uk/weather/articles/c5744kppl7l8o?at_medium=RSS&amp;at_campaign=rss",
-        "source": "world",
-        "time": "Wed, 30 Dec 2026 20:19:05 GMT"
       }
     ],
     "projects": [
