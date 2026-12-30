@@ -4,18 +4,8 @@
     "label": "hn",
     "source_url": "https://hnrss.org/newest?points=1",
     "take": 2,
-    "built_at": "2026-12-30T21:02:50.309Z"
+    "built_at": "2026-12-30T22:02:34.962Z"
   },
-  "items": [
-    {
-      "title": "Whodis – See which agents visit your site and where they get stuck",
-      "url": "https://news.ycombinator.com/item?id=51124342",
-      "date": "2026-12-30T21:02:44.000Z"
-    },
-    {
-      "title": "Mobile spyware used to target 2 POLITICO journalists",
-      "url": "https://www.politico.eu/article/mobile-spyware-used-to-target-2-politico-journalists/",
-      "date": "2026-12-30T21:02:35.000Z"
-    }
-  ]
+  "error": "HTTP 502",
+  "items": []
 }
