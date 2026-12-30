@@ -1,6 +1,6 @@
 {
-  "updated_iso": "2026-12-30T13:10:25.789Z",
-  "updated_local": "12/30/2026, 1:10:25 PM",
+  "updated_iso": "2026-12-30T14:06:44.562Z",
+  "updated_local": "12/30/2026, 2:06:44 PM",
   "sections": {
     "crypto": [
       {
@@ -36,28 +36,28 @@
     ],
     "hacker": [
       {
-        "title": "A 26-year-old glibc bug that gives you root without a password",
-        "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
-        "source": "hn",
-        "time": "12/29/2026, 8:01:30 PM"
-      },
-      {
         "title": "Show HN: Websites that closed for the holidays for security reasons",
         "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
         "source": "hn",
         "time": "12/30/2026, 10:37:45 AM"
       },
       {
+        "title": "A 26-year-old glibc bug that gives you root without a password",
+        "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+        "source": "hn",
+        "time": "12/29/2026, 8:01:30 PM"
+      },
+      {
+        "title": "Why is it so hard to buy things that work? (2022)",
+        "url": "https://danluu.com/nothing-works/",
+        "source": "hn",
+        "time": "12/29/2026, 11:16:11 AM"
+      },
+      {
         "title": "A fast, formally verified, and trustworthy Wasm compiler",
         "url": "https://arxiv.org/abs/2612.42643",
         "source": "hn",
         "time": "12/30/2026, 7:55:12 AM"
-      },
-      {
-        "title": "Why is it so hard to buy things that work?",
-        "url": "https://danluu.com/nothing-works/",
-        "source": "hn",
-        "time": "12/29/2026, 11:16:11 AM"
       }
     ],
     "world": [
@@ -68,16 +68,16 @@
         "time": "Wed, 30 Dec 2026 07:34:28 GMT"
       },
       {
-        "title": "Watch: How people in Cuba feel after US attack",
-        "url": "https://www.bbc.co.uk/news/videos/c3qjjd9y514eo?at_medium=RSS&amp;at_campaign=rss",
-        "source": "world",
-        "time": "Tue, 29 Dec 2026 23:54:28 GMT"
-      },
-      {
         "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
         "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Wed, 30 Dec 2026 11:29:11 GMT"
+        "time": "Wed, 30 Dec 2026 13:14:06 GMT"
+      },
+      {
+        "title": "Watch: Combining life on Kyiv's front line and backstage at the ballet",
+        "url": "https://www.bbc.co.uk/news/videos/cr7443w7kyp7o?at_medium=RSS&amp;at_campaign=rss",
+        "source": "world",
+        "time": "Wed, 30 Dec 2026 13:02:34 GMT"
       },
       {
         "title": "New UK-funded French task force to target small boat crossings from remote spots",
@@ -86,10 +86,10 @@
         "time": "Wed, 30 Dec 2026 08:27:38 GMT"
       },
       {
-        "title": "Google says cutting-edge AI code stolen in Christmas hack",
-        "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&amp;at_campaign=rss",
+        "title": "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
+        "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Wed, 30 Dec 2026 10:47:35 GMT"
+        "time": "Wed, 30 Dec 2026 13:03:45 GMT"
       }
     ],
     "projects": [
