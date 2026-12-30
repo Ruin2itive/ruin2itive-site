@@ -1,6 +1,6 @@
 {
-  "updated_iso": "2026-12-30T12:15:10.438Z",
-  "updated_local": "12/30/2026, 12:15:10 PM",
+  "updated_iso": "2026-12-30T13:05:33.117Z",
+  "updated_local": "12/30/2026, 1:05:33 PM",
   "sections": {
     "crypto": [
       {
@@ -36,16 +36,22 @@
     ],
     "hacker": [
       {
+        "title": "A 26-year-old glibc bug that gives you root without a password",
+        "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+        "source": "hn",
+        "time": "12/29/2026, 8:01:30 PM"
+      },
+      {
         "title": "Show HN: Websites that closed for the holidays for security reasons",
         "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
         "source": "hn",
         "time": "12/30/2026, 10:37:45 AM"
       },
       {
-        "title": "A 26-year-old glibc bug that gives you root without a password",
-        "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+        "title": "Why is it so hard to buy things that work?",
+        "url": "https://danluu.com/nothing-works/",
         "source": "hn",
-        "time": "12/29/2026, 8:01:30 PM"
+        "time": "12/29/2026, 11:16:11 AM"
       },
       {
         "title": "A fast, formally verified, and trustworthy Wasm compiler",
@@ -62,7 +68,7 @@
         "time": "Wed, 30 Dec 2026 07:34:28 GMT"
       },
       {
-        "title": "Watch: How people in Cuba feel after US strikes",
+        "title": "Watch: How people in Cuba feel after US attack",
         "url": "https://www.bbc.co.uk/news/videos/c3qjjd9y514eo?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
         "time": "Tue, 29 Dec 2026 23:54:28 GMT"
