@@ -4,8 +4,18 @@
     "label": "hn",
     "source_url": "https://hnrss.org/newest?points=1",
     "take": 2,
-    "built_at": "2026-12-31T15:02:47.862Z"
+    "built_at": "2026-12-31T16:03:00.984Z"
   },
-  "error": "This operation was aborted",
-  "items": []
+  "items": [
+    {
+      "title": "Reading the workspace of language models via directed modulation",
+      "url": "https://ja.ck.ac/modulation-lens/",
+      "date": "2026-12-31T16:01:47.000Z"
+    },
+    {
+      "title": "Web search made up 77% of my Kagi Assistant query cost on an Unlimited Search",
+      "url": "https://gist.github.com/loorke/ec195a14ca6337ef62b71b05af80f616",
+      "date": "2026-12-31T16:01:45.000Z"
+    }
+  ]
 }
