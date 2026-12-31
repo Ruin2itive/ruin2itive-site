@@ -1,6 +1,6 @@
 {
-  "updated_iso": "2026-12-31T22:09:47.353Z",
-  "updated_local": "12/31/2026, 10:09:47 PM",
+  "updated_iso": "2026-12-31T23:05:11.819Z",
+  "updated_local": "12/31/2026, 11:05:11 PM",
   "sections": {
     "crypto": [
       {
@@ -48,25 +48,31 @@
         "time": "12/31/2026, 4:22:24 PM"
       },
       {
+        "title": "Open Problems in History",
+        "url": "https://historyproblems.com/about",
+        "source": "hn",
+        "time": "12/31/2026, 10:28:34 PM"
+      },
+      {
+        "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+        "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+        "source": "hn",
+        "time": "12/31/2026, 10:05:10 PM"
+      },
+      {
         "title": "Grok 5",
         "url": "https://spacexsi.com/news/grok-5",
         "source": "hn",
         "time": "12/31/2026, 8:43:39 PM"
-      },
-      {
-        "title": "Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf] (2023)",
-        "url": "https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf",
-        "source": "hn",
-        "time": "12/31/2026, 8:11:10 PM"
-      },
-      {
-        "title": "ChatGPT Desktop uploads local code with training and analytics off",
-        "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-        "source": "hn",
-        "time": "12/31/2026, 3:01:25 PM"
       }
     ],
     "world": [
+      {
+        "title": "Watch: Fireworks, drones and bell tolling at new year celebrations across the world",
+        "url": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&amp;at_campaign=rss",
+        "source": "world",
+        "time": "Thu, 31 Dec 2026 22:01:34 GMT"
+      },
       {
         "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
         "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&amp;at_campaign=rss",
@@ -90,12 +96,6 @@
         "url": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
         "time": "Thu, 31 Dec 2026 10:11:44 GMT"
-      },
-      {
-        "title": "Storm Eric to bring snow and strong winds in new year as warnings issued for parts of UK",
-        "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&amp;at_campaign=rss",
-        "source": "world",
-        "time": "Thu, 31 Dec 2026 12:34:04 GMT"
       }
     ],
     "projects": [
