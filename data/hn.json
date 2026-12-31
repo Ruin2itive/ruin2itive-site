@@ -4,8 +4,18 @@
     "label": "hn",
     "source_url": "https://hnrss.org/newest?points=1",
     "take": 2,
-    "built_at": "2026-12-31T02:04:21.930Z"
+    "built_at": "2026-12-31T03:03:55.066Z"
   },
-  "error": "HTTP 502",
-  "items": []
+  "items": [
+    {
+      "title": "Enforcing read-only AI code reviewers on Linux with bubblewrap and frozen Git",
+      "url": "https://gitverdict.dev/notes/bubblewrap-ai-review/",
+      "date": "2026-12-31T02:59:40.000Z"
+    },
+    {
+      "title": "Linux kernel and driver development [pdf]",
+      "url": "https://bootlin.com/doc/training/linux-kernel/linux-kernel-slides.pdf",
+      "date": "2026-12-31T02:56:06.000Z"
+    }
+  ]
 }
