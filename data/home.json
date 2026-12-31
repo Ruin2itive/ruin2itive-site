@@ -1,8 +1,14 @@
 {
-  "updated_iso": "2026-12-31T15:10:01.676Z",
-  "updated_local": "12/31/2026, 3:10:01 PM",
+  "updated_iso": "2026-12-31T16:06:10.881Z",
+  "updated_local": "12/31/2026, 4:06:10 PM",
   "sections": {
     "crypto": [
+      {
+        "title": "How AI and Quantum Fears Crashed Bitcoin in 2026",
+        "url": "https://decrypt.co/385788/how-ai-quantum-fears-crashed-bitcoin-2026",
+        "source": "crypto",
+        "time": "Thu, 31 Dec 2026 16:01:03 +0000"
+      },
       {
         "title": "Crypto Crystal Ball 2027: Will Congress Ever Pass the Clarity Act?",
         "url": "https://decrypt.co/385228/crypto-crystal-ball-2027-will-congress-ever-pass-clarity-act",
@@ -26,21 +32,9 @@
         "url": "https://decrypt.co/385814/spacex-stock-sinks-musk-engineers-secretly-using-claude-train-grok",
         "source": "crypto",
         "time": "Wed, 30 Dec 2026 17:46:32 +0000"
-      },
-      {
-        "title": "21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs",
-        "url": "https://decrypt.co/385812/21shares-closing-dogecoin-ethereum-solana-etfs",
-        "source": "crypto",
-        "time": "Wed, 30 Dec 2026 17:01:02 +0000"
       }
     ],
     "hacker": [
-      {
-        "title": "Claude Sift Beacon Evidence",
-        "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-        "source": "hn",
-        "time": "12/31/2026, 8:50:46 AM"
-      },
       {
         "title": "ChatGPT Desktop uploads local code with training and analytics off",
         "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
@@ -48,16 +42,28 @@
         "time": "12/31/2026, 3:01:25 PM"
       },
       {
+        "title": "Claude Sift Beacon Evidence",
+        "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+        "source": "hn",
+        "time": "12/31/2026, 8:50:46 AM"
+      },
+      {
+        "title": "\"Good Enough\" Local Inference on Mac",
+        "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
+        "source": "hn",
+        "time": "12/31/2026, 2:04:36 PM"
+      },
+      {
+        "title": "Niri 26.12 Released",
+        "url": "https://lwn.net/Articles/1117144/",
+        "source": "hn",
+        "time": "12/31/2026, 2:58:42 PM"
+      },
+      {
         "title": "Performance Prompts",
         "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
         "source": "hn",
         "time": "12/31/2026, 12:15:39 PM"
-      },
-      {
-        "title": "JD.com to train 100k engineers to run robots remotely",
-        "url": "https://heavytechasia.com/jd-com-to-train-100-000-engineers-to-run-robots-remotely/",
-        "source": "hn",
-        "time": "12/30/2026, 2:51:36 PM"
       }
     ],
     "world": [
