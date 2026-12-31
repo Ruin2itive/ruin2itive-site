@@ -1,6 +1,6 @@
 {
-  "updated_iso": "2026-12-31T09:11:43.092Z",
-  "updated_local": "12/31/2026, 9:11:43 AM",
+  "updated_iso": "2026-12-31T10:05:45.476Z",
+  "updated_local": "12/31/2026, 10:05:45 AM",
   "sections": {
     "crypto": [
       {
@@ -36,16 +36,22 @@
     ],
     "hacker": [
       {
+        "title": "Claude Sift Beacon Evidence",
+        "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+        "source": "hn",
+        "time": "12/31/2026, 8:50:46 AM"
+      },
+      {
+        "title": "ARTEX attacks and how to stop them",
+        "url": "https://stopartex.com/ttps",
+        "source": "hn",
+        "time": "12/31/2026, 9:42:04 AM"
+      },
+      {
         "title": "Cryptographic Algorithm Transitions",
         "url": "https://csrc.nist.gov/projects/crypto-transitions",
         "source": "hn",
         "time": "12/30/2026, 10:47:32 PM"
-      },
-      {
-        "title": "WhatsApp's metadata collection undermines end-to-end encryption",
-        "url": "https://symbolic.software/blog/2026-12-30-whatsapp/",
-        "source": "hn",
-        "time": "12/31/2026, 6:05:35 AM"
       },
       {
         "title": "Ladybird is now available for Windows",
@@ -54,16 +60,10 @@
         "time": "12/30/2026, 4:50:14 PM"
       },
       {
-        "title": "Computer, Please",
-        "url": "https://computerplease.dev/",
+        "title": "WhatsApp's metadata collection undermines end-to-end encryption",
+        "url": "https://symbolic.software/blog/2026-12-30-whatsapp/",
         "source": "hn",
-        "time": "12/31/2026, 1:19:32 AM"
-      },
-      {
-        "title": "California outlaws free AI tools that won't tag your pictures",
-        "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
-        "source": "hn",
-        "time": "12/31/2026, 8:00:01 AM"
+        "time": "12/31/2026, 6:05:35 AM"
       }
     ],
     "world": [
@@ -77,7 +77,7 @@
         "title": "Dozens feared dead after avalanche buries Kashmir village",
         "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Thu, 31 Dec 2026 09:06:05 GMT"
+        "time": "Thu, 31 Dec 2026 09:34:08 GMT"
       },
       {
         "title": "Trump signs legislation to ban Chinese cars from US market",
@@ -86,7 +86,7 @@
         "time": "Thu, 31 Dec 2026 07:20:23 GMT"
       },
       {
-        "title": "Exhausted Cubans want lives to improve but question whether US strikes will help",
+        "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
         "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
         "time": "Thu, 31 Dec 2026 08:35:33 GMT"
