@@ -1,6 +1,6 @@
 {
-  "updated_iso": "2026-12-31T12:15:22.968Z",
-  "updated_local": "12/31/2026, 12:15:22 PM",
+  "updated_iso": "2026-12-31T13:05:27.822Z",
+  "updated_local": "12/31/2026, 1:05:27 PM",
   "sections": {
     "crypto": [
       {
@@ -42,31 +42,25 @@
         "time": "12/31/2026, 8:50:46 AM"
       },
       {
-        "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
-        "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+        "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
+        "url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
         "source": "hn",
-        "time": "12/31/2026, 9:16:33 AM"
+        "time": "12/31/2026, 7:49:12 AM"
+      },
+      {
+        "title": "Performance Prompts",
+        "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+        "source": "hn",
+        "time": "12/31/2026, 12:15:39 PM"
       },
       {
         "title": "Cryptographic Algorithm Transitions",
         "url": "https://csrc.nist.gov/projects/crypto-transitions",
         "source": "hn",
         "time": "12/30/2026, 10:47:32 PM"
-      },
-      {
-        "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
-        "url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
-        "source": "hn",
-        "time": "12/31/2026, 7:49:12 AM"
       }
     ],
     "world": [
-      {
-        "title": "Wallace & Gromit's Nick Park, Strictly's Shirley Ballas and F1 star Lando Norris lead New Year Honours list",
-        "url": "https://www.bbc.co.uk/news/articles/cqx22g7npx1go?at_medium=RSS&amp;at_campaign=rss",
-        "source": "world",
-        "time": "Wed, 30 Dec 2026 23:56:58 GMT"
-      },
       {
         "title": "At least 28 dead and dozens missing after avalanche buries Kashmir village",
         "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&amp;at_campaign=rss",
@@ -90,6 +84,12 @@
         "url": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
         "time": "Thu, 31 Dec 2026 10:11:44 GMT"
+      },
+      {
+        "title": "Storm Eric to bring snow and strong winds in new year as warnings issued for parts of UK",
+        "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&amp;at_campaign=rss",
+        "source": "world",
+        "time": "Thu, 31 Dec 2026 12:34:04 GMT"
       }
     ],
     "projects": [
