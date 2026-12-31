@@ -1,6 +1,6 @@
 {
-  "updated_iso": "2026-12-31T19:08:50.863Z",
-  "updated_local": "12/31/2026, 7:08:50 PM",
+  "updated_iso": "2026-12-31T20:05:36.352Z",
+  "updated_local": "12/31/2026, 8:05:36 PM",
   "sections": {
     "crypto": [
       {
@@ -36,22 +36,22 @@
     ],
     "hacker": [
       {
+        "title": "Claude Sift Beacon Evidence",
+        "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+        "source": "hn",
+        "time": "12/31/2026, 4:22:24 PM"
+      },
+      {
+        "title": "River-1-Base: 2.66T-parameter open-weight model",
+        "url": "https://river.ai/river-1-base",
+        "source": "hn",
+        "time": "12/31/2026, 6:35:42 PM"
+      },
+      {
         "title": "ChatGPT Desktop uploads local code with training and analytics off",
         "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
         "source": "hn",
         "time": "12/31/2026, 3:01:25 PM"
-      },
-      {
-        "title": "Most frontier labs are tracking you, and you cannot stop them",
-        "url": "https://awfulaitools.com/blog",
-        "source": "hn",
-        "time": "12/31/2026, 5:22:05 PM"
-      },
-      {
-        "title": "Claude Sift Beacon Evidence",
-        "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-        "source": "hn",
-        "time": "12/31/2026, 8:50:46 AM"
       },
       {
         "title": "Nimony 6.0.0 – The final evolution of Nim",
@@ -60,10 +60,10 @@
         "time": "12/31/2026, 4:39:45 PM"
       },
       {
-        "title": "Niri 26.12 Released",
-        "url": "https://lwn.net/Articles/1117144/",
+        "title": "Anchorsort: Simple Stable In-Place O(n log n) Sorting",
+        "url": "https://orlp.net/blog/anchorsort/",
         "source": "hn",
-        "time": "12/31/2026, 2:58:42 PM"
+        "time": "12/31/2026, 7:20:25 PM"
       }
     ],
     "world": [
@@ -74,16 +74,16 @@
         "time": "Thu, 31 Dec 2026 17:53:40 GMT"
       },
       {
-        "title": "Trump signs legislation to ban Chinese cars from US market",
-        "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&amp;at_campaign=rss",
+        "title": "'This is no way to live': Cubans call for change after US strikes",
+        "url": "https://www.bbc.co.uk/news/videos/cqe882jrwwweo?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Thu, 31 Dec 2026 07:20:23 GMT"
+        "time": "Thu, 31 Dec 2026 17:51:20 GMT"
       },
       {
-        "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
-        "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&amp;at_campaign=rss",
+        "title": "Child killer Mary Bell has died, BBC understands",
+        "url": "https://www.bbc.co.uk/news/articles/c5wyy0elmz9yo?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Thu, 31 Dec 2026 08:35:33 GMT"
+        "time": "Thu, 31 Dec 2026 20:04:20 GMT"
       },
       {
         "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
