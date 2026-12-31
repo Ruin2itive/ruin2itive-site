@@ -4,18 +4,18 @@
     "label": "bbc",
     "source_url": "https://feeds.bbci.co.uk/news/rss.xml",
     "take": 2,
-    "built_at": "2026-12-31T03:04:00.413Z"
+    "built_at": "2026-12-31T04:04:05.712Z"
   },
   "items": [
+    {
+      "title": "The Papers: 'Risk of winter blackout' and 'Cracking news, Gromit'",
+      "url": "https://www.bbc.co.uk/news/articles/c60mm917zvlxo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-31T03:00:20.000Z"
+    },
     {
       "title": "California's Rose Parade postponed for first time ever over relentless storm",
       "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-31T02:19:56.000Z"
-    },
-    {
-      "title": "What to line your stomach with if you're drinking tonight - from a hangover scientist",
-      "url": "https://www.bbc.co.uk/news/articles/cq23jm3lde5vo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-31T02:10:25.000Z"
     }
   ]
 }
