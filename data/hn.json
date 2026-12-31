@@ -4,8 +4,18 @@
     "label": "hn",
     "source_url": "https://hnrss.org/newest?points=1",
     "take": 2,
-    "built_at": "2026-12-31T09:03:37.051Z"
+    "built_at": "2026-12-31T10:02:56.165Z"
   },
-  "error": "HTTP 502",
-  "items": []
+  "items": [
+    {
+      "title": "Math's 'grand unified theory' may be partly solved thanks to AI",
+      "url": "https://www.scientificamerican.com/article/was-maths-grand-unified-theory-just-solved-by-ai/",
+      "date": "2026-12-31T10:01:24.000Z"
+    },
+    {
+      "title": "Show HN: BPMDrop – Zero-upload browser BPM, musical key, and Camelot analyzer",
+      "url": "https://bpmdrop.com/",
+      "date": "2026-12-31T10:00:45.000Z"
+    }
+  ]
 }
