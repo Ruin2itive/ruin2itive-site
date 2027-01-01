@@ -4,18 +4,8 @@
     "label": "hn",
     "source_url": "https://hnrss.org/newest?points=1",
     "take": 2,
-    "built_at": "2027-01-01T00:09:41.857Z"
+    "built_at": "2027-01-01T01:03:09.937Z"
   },
-  "items": [
-    {
-      "title": "Mechanics and Relativity",
-      "url": "https://open.umn.edu/opentextbooks/textbooks/mechanics-and-relativity",
-      "date": "2027-01-01T00:09:21.000Z"
-    },
-    {
-      "title": "Ukizone, a site to play daily (and other) games",
-      "url": "https://ukizone.com/",
-      "date": "2027-01-01T00:05:52.000Z"
-    }
-  ]
+  "error": "HTTP 502",
+  "items": []
 }
