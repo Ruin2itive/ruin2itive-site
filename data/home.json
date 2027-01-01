@@ -1,8 +1,26 @@
 {
-  "updated_iso": "2027-01-01T13:29:55.113Z",
-  "updated_local": "1/1/2027, 1:29:55 PM",
+  "updated_iso": "2027-01-01T21:08:27.165Z",
+  "updated_local": "1/1/2027, 9:08:27 PM",
   "sections": {
     "crypto": [
+      {
+        "title": "Satoshi-Era Wallets Keep Waking Up. Here&#39;s Who Moved Their Bitcoin in 2026",
+        "url": "https://decrypt.co/385838/satoshi-era-wallets-waking-up-who-moved-bitcoin-2026",
+        "source": "crypto",
+        "time": "Fri, 01 Jan 2027 18:01:03 +0000"
+      },
+      {
+        "title": "Is Your Bitcoin Exposed to Quantum Computers? Here&#39;s How to Check",
+        "url": "https://decrypt.co/385787/is-your-bitcoin-exposed-quantum-computers-how-to-check",
+        "source": "crypto",
+        "time": "Fri, 01 Jan 2027 16:01:04 +0000"
+      },
+      {
+        "title": "Crypto Crystal Ball 2027: Can Crypto Make a Comeback?",
+        "url": "https://decrypt.co/385226/crypto-crystal-ball-2027-can-crypto-make-comeback",
+        "source": "crypto",
+        "time": "Fri, 01 Jan 2027 14:01:03 +0000"
+      },
       {
         "title": "Out of Crypto, Into AI: Why Treasury Firms Swapped Tokens for Data Centers",
         "url": "https://decrypt.co/385830/crypto-ai-why-treasury-firms-swapped-tokens-data-centers",
@@ -14,32 +32,20 @@
         "url": "https://decrypt.co/385788/how-ai-quantum-fears-crashed-bitcoin-2026",
         "source": "crypto",
         "time": "Thu, 31 Dec 2026 16:01:03 +0000"
-      },
-      {
-        "title": "Crypto Crystal Ball 2027: Will Congress Ever Pass the Clarity Act?",
-        "url": "https://decrypt.co/385228/crypto-crystal-ball-2027-will-congress-ever-pass-clarity-act",
-        "source": "crypto",
-        "time": "Thu, 31 Dec 2026 14:01:02 +0000"
-      },
-      {
-        "title": "Meta’s AI Chief Apologizes After Leaked Audio Reveals What He Thinks of Human Workers",
-        "url": "https://decrypt.co/385846/meta-ai-chief-apologizes-leaked-audio-reveals",
-        "source": "crypto",
-        "time": "Wed, 30 Dec 2026 20:56:52 +0000"
-      },
-      {
-        "title": "An Anonymous GitHub User May Have Solved One of Math’s Biggest Problems With Claude",
-        "url": "https://decrypt.co/385827/anonymous-github-user-solved-math-biggest-problems-claude",
-        "source": "crypto",
-        "time": "Wed, 30 Dec 2026 18:46:04 +0000"
       }
     ],
     "hacker": [
       {
-        "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
-        "url": "https://github.com/openai/codex/issues/71902",
+        "title": "TRELLIS.3",
+        "url": "https://microsoft.github.io/TRELLIS.3/",
         "source": "hn",
-        "time": "1/1/2027, 7:21:10 AM"
+        "time": "1/1/2027, 5:06:58 PM"
+      },
+      {
+        "title": "OoOpsie: A new project from Matt Godbolt",
+        "url": "https://ooopsie.dev/#program=sum-array",
+        "source": "hn",
+        "time": "1/1/2027, 6:32:25 PM"
       },
       {
         "title": "localhost has automatic subdomains",
@@ -48,25 +54,19 @@
         "time": "1/1/2027, 12:46:10 PM"
       },
       {
-        "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
-        "url": "https://thelastshelf.org/",
+        "title": "What if the bottleneck is software demand, not supply?",
+        "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
         "source": "hn",
-        "time": "12/31/2026, 7:19:02 PM"
-      },
-      {
-        "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
-        "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
-        "source": "hn",
-        "time": "1/1/2027, 8:13:18 AM"
-      },
-      {
-        "title": "How not to release historic source code",
-        "url": "https://www.os2museum.com/wp/how-not-to-release-historic-source-code/",
-        "source": "hn",
-        "time": "1/1/2027, 12:23:28 PM"
+        "time": "1/1/2027, 3:43:02 PM"
       }
     ],
     "world": [
+      {
+        "title": "Storm Eric brings snow and ice for parts of the UK",
+        "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&amp;at_campaign=rss",
+        "source": "world",
+        "time": "Fri, 01 Jan 2027 19:31:21 GMT"
+      },
       {
         "title": "Energy bills rise for millions as price cap jumps by 26%",
         "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&amp;at_campaign=rss",
@@ -74,28 +74,22 @@
         "time": "Fri, 01 Jan 2027 10:43:50 GMT"
       },
       {
-        "title": "In pictures: World rings in new year with spectacular celebrations",
-        "url": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&amp;at_campaign=rss",
+        "title": "Inside the Havana shipyard targeted by US strikes",
+        "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Fri, 01 Jan 2027 11:47:07 GMT"
+        "time": "Fri, 01 Jan 2027 17:12:38 GMT"
       },
       {
-        "title": "Watch: Fireworks, drones and bell tolling at new year celebrations across the world",
-        "url": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&amp;at_campaign=rss",
+        "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+        "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Thu, 31 Dec 2026 22:01:34 GMT"
+        "time": "Fri, 01 Jan 2027 18:18:02 GMT"
       },
       {
-        "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
-        "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&amp;at_campaign=rss",
+        "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+        "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Fri, 01 Jan 2027 10:41:37 GMT"
-      },
-      {
-        "title": "Lifelong smoking ban for under-18s starts in UK",
-        "url": "https://www.bbc.co.uk/news/articles/cvy0ee88rwpxo?at_medium=RSS&amp;at_campaign=rss",
-        "source": "world",
-        "time": "Fri, 01 Jan 2027 00:03:29 GMT"
+        "time": "Fri, 01 Jan 2027 20:52:08 GMT"
       }
     ],
     "projects": [
