@@ -4,18 +4,18 @@
     "label": "bbc",
     "source_url": "https://feeds.bbci.co.uk/news/rss.xml",
     "take": 2,
-    "built_at": "2027-01-01T03:04:11.743Z"
+    "built_at": "2027-01-01T04:03:57.401Z"
   },
   "items": [
+    {
+      "title": "Storm Eric to bring snow and strong winds as warnings issued for parts of UK on New Year's Day",
+      "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
+      "date": "2027-01-01T04:01:24.000Z"
+    },
     {
       "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
       "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
       "date": "2027-01-01T02:52:11.000Z"
-    },
-    {
-      "title": "Poker player, pilot and part-time wrestler among new Traitors contestants",
-      "url": "https://www.bbc.co.uk/news/articles/cxlyyqglyr4jo?at_medium=RSS&at_campaign=rss",
-      "date": "2027-01-01T02:07:11.000Z"
     }
   ]
 }
