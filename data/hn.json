@@ -4,18 +4,8 @@
     "label": "hn",
     "source_url": "https://hnrss.org/newest?points=1",
     "take": 2,
-    "built_at": "2027-01-02T09:46:59.758Z"
+    "built_at": "2027-01-02T16:42:48.959Z"
   },
-  "items": [
-    {
-      "title": "AI swarm for testing ideas with synthetic customers",
-      "url": "https://github.com/alexisvalentino/CrucibleFishSwarm",
-      "date": "2027-01-02T09:46:36.000Z"
-    },
-    {
-      "title": "TUI accessibility offers a fix for the terminal's text search usability flaws",
-      "url": "https://osc508.github.io/blog/tui-accessibility-offers-a-fix-for-the-terminals-text-search-usability-flaws/",
-      "date": "2027-01-02T09:43:06.000Z"
-    }
-  ]
+  "error": "HTTP 502",
+  "items": []
 }
