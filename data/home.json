@@ -1,6 +1,6 @@
 {
-  "updated_iso": "2027-01-01T21:14:29.202Z",
-  "updated_local": "1/1/2027, 9:14:29 PM",
+  "updated_iso": "2027-01-02T02:24:16.828Z",
+  "updated_local": "1/2/2027, 2:24:16 AM",
   "sections": {
     "crypto": [
       {
@@ -42,30 +42,42 @@
         "time": "1/1/2027, 5:06:58 PM"
       },
       {
-        "title": "OoOpsie: A new project from Matt Godbolt",
-        "url": "https://ooopsie.dev/#program=sum-array",
+        "title": "OpenAudible has been discontinued",
+        "url": "https://openaudible.org/",
         "source": "hn",
-        "time": "1/1/2027, 6:32:25 PM"
+        "time": "1/2/2027, 12:52:42 AM"
       },
       {
-        "title": "localhost has automatic subdomains",
-        "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+        "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+        "url": "https://ooopsie.dev/",
         "source": "hn",
-        "time": "1/1/2027, 12:46:10 PM"
+        "time": "1/1/2027, 1:29:19 PM"
       },
       {
-        "title": "What if the bottleneck is software demand, not supply?",
-        "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+        "title": "Vim flaw allows Linux, macOS command execution when opening files",
+        "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
         "source": "hn",
-        "time": "1/1/2027, 3:43:02 PM"
+        "time": "12/28/2026, 7:09:21 PM"
       }
     ],
     "world": [
       {
+        "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+        "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&amp;at_campaign=rss",
+        "source": "world",
+        "time": "Fri, 01 Jan 2027 23:42:46 GMT"
+      },
+      {
+        "title": "'We're hearing sirens sound' - BBC reporter in Jerusalem",
+        "url": "https://www.bbc.co.uk/news/videos/cw8dd17gjn0jo?at_medium=RSS&amp;at_campaign=rss",
+        "source": "world",
+        "time": "Sat, 02 Jan 2027 00:42:46 GMT"
+      },
+      {
         "title": "Storm Eric brings snow and ice for parts of the UK",
         "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Fri, 01 Jan 2027 19:31:21 GMT"
+        "time": "Sat, 02 Jan 2027 00:36:58 GMT"
       },
       {
         "title": "Energy bills rise for millions as price cap jumps by 26%",
@@ -78,18 +90,6 @@
         "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
         "time": "Fri, 01 Jan 2027 17:12:38 GMT"
-      },
-      {
-        "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
-        "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&amp;at_campaign=rss",
-        "source": "world",
-        "time": "Fri, 01 Jan 2027 18:18:02 GMT"
-      },
-      {
-        "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
-        "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&amp;at_campaign=rss",
-        "source": "world",
-        "time": "Fri, 01 Jan 2027 20:52:08 GMT"
       }
     ],
     "projects": [
