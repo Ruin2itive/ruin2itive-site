@@ -1,6 +1,6 @@
 {
-  "updated_iso": "2027-01-02T02:33:59.710Z",
-  "updated_local": "1/2/2027, 2:33:59 AM",
+  "updated_iso": "2027-01-02T09:53:03.686Z",
+  "updated_local": "1/2/2027, 9:53:03 AM",
   "sections": {
     "crypto": [
       {
@@ -36,60 +36,60 @@
     ],
     "hacker": [
       {
-        "title": "TRELLIS.3",
-        "url": "https://microsoft.github.io/TRELLIS.3/",
+        "title": "Stewart Brand has died",
+        "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
         "source": "hn",
-        "time": "1/1/2027, 5:06:58 PM"
+        "time": "1/2/2027, 2:42:33 AM"
       },
       {
-        "title": "OpenAudible has been discontinued",
-        "url": "https://openaudible.org/",
+        "title": "Blood language: More sweat and tears than proper benchmarking",
+        "url": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
         "source": "hn",
-        "time": "1/2/2027, 12:52:42 AM"
+        "time": "1/2/2027, 5:49:21 AM"
       },
       {
-        "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
-        "url": "https://ooopsie.dev/",
+        "title": "StarCraft Ghost Full Game Restored (Mostly)",
+        "url": "https://ghost.hack.build",
         "source": "hn",
-        "time": "1/1/2027, 1:29:19 PM"
+        "time": "1/2/2027, 4:13:42 AM"
       },
       {
-        "title": "Vim flaw allows Linux, macOS command execution when opening files",
-        "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
+        "title": "3D printing: How we print our own server parts",
+        "url": "https://www.hetzner.com/blog/3-d-printing-how-we-print-our-own-server-parts/",
         "source": "hn",
-        "time": "12/28/2026, 7:09:21 PM"
+        "time": "12/30/2026, 6:55:50 PM"
       }
     ],
     "world": [
       {
+        "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+        "url": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&amp;at_campaign=rss",
+        "source": "world",
+        "time": "Sat, 02 Jan 2027 03:28:53 GMT"
+      },
+      {
+        "title": "What we know about US and Israel's latest strikes on Iran",
+        "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&amp;at_campaign=rss",
+        "source": "world",
+        "time": "Sat, 02 Jan 2027 09:33:32 GMT"
+      },
+      {
         "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
         "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Fri, 01 Jan 2027 23:42:46 GMT"
+        "time": "Sat, 02 Jan 2027 07:31:51 GMT"
       },
       {
-        "title": "'We're hearing sirens sound' - BBC reporter in Jerusalem",
+        "title": "We're hearing sirens and seeing flares:  BBC reporter in Jerusalem",
         "url": "https://www.bbc.co.uk/news/videos/cw8dd17gjn0jo?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Sat, 02 Jan 2027 00:42:46 GMT"
+        "time": "Sat, 02 Jan 2027 05:01:01 GMT"
       },
       {
         "title": "Storm Eric brings snow and ice for parts of the UK",
         "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&amp;at_campaign=rss",
         "source": "world",
-        "time": "Sat, 02 Jan 2027 00:36:58 GMT"
-      },
-      {
-        "title": "Energy bills rise for millions as price cap jumps by 26%",
-        "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&amp;at_campaign=rss",
-        "source": "world",
-        "time": "Fri, 01 Jan 2027 10:43:50 GMT"
-      },
-      {
-        "title": "Inside the Havana shipyard targeted by US strikes",
-        "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&amp;at_campaign=rss",
-        "source": "world",
-        "time": "Fri, 01 Jan 2027 17:12:38 GMT"
+        "time": "Sat, 02 Jan 2027 07:05:48 GMT"
       }
     ],
     "projects": [
