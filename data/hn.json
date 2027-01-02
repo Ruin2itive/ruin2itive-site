@@ -4,18 +4,8 @@
     "label": "hn",
     "source_url": "https://hnrss.org/newest?points=1",
     "take": 2,
-    "built_at": "2027-01-01T21:05:50.079Z"
+    "built_at": "2027-01-02T02:20:38.449Z"
   },
-  "items": [
-    {
-      "title": "Show HN: Pivot Bench – Give your AI agent a puzzle with a known optimal solution",
-      "url": "https://pivotthegame.com/bench/",
-      "date": "2027-01-01T21:04:46.000Z"
-    },
-    {
-      "title": "New York's AI law: report critical incidents within 72 hours",
-      "url": "https://www.reuters.com/legal/litigation/new-yorks-ai-safety-law-takes-effect-requiring-developers-report-critical-2027-01-01/",
-      "date": "2027-01-01T21:02:07.000Z"
-    }
-  ]
+  "error": "This operation was aborted",
+  "items": []
 }
